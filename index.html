@@ -6,17 +6,17 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#291934">
-<title>달결 · 오늘 운세와 이번 주 운세</title>
+<title>달결 · 운세 결과</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="달결">
-<meta property="og:title" content="달결 ✨ 오늘 운세와 이번 주 운세">
-<meta property="og:description" content="오늘의 흐름과 이번 주 운세를 달결에서 함께 확인하세요.">
+<meta property="og:title" content="달결 ✨ 운세 결과">
+<meta property="og:description" content="친구가 공유한 달결 운세를 확인하세요.">
 <meta property="og:url" content="https://lolhtkorea-svg.github.io/dalgeul-share/">
 <meta property="og:image" content="https://lolhtkorea-svg.github.io/dalgeul-share/preview.png">
 <meta property="og:image:width" content="512">
 <meta property="og:image:height" content="512">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="달결 ✨ 오늘 운세 · 이번 주 운세">
+<meta name="twitter:title" content="달결 ✨ 운세 결과">
 <meta name="twitter:image" content="https://lolhtkorea-svg.github.io/dalgeul-share/preview.png">
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(150deg,#160f26,#392445 68%,#24162c);color:#fff2d9;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;display:grid;place-items:center;padding:24px}
@@ -29,7 +29,7 @@ button{appearance:none;border:0;border-radius:14px;background:linear-gradient(12
 <body>
 <main>
 <img class="intro-logo" src="preview.png" alt="달결 공식 아이콘">
-<h1>달결 · 오늘과 이번 주 운세</h1>
+<h1>달결 · 운세 결과</h1>
 <p class="sub" id="lead">친구가 보낸 달결 결과를 확인하세요.</p>
 <button id="open" type="button" disabled>달결 앱에서 결과 보기</button>
 <p class="note"><a id="install" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next">Google Play에서 달결 설치</a> · <a href="testers/">비공개 테스트 참여 안내</a><br>설치한 뒤 이 카드로 돌아오면 친구가 보낸 결과를 열 수 있어요.</p>
@@ -57,10 +57,10 @@ try{
   const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
   const obj=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
   if(!["personal","couple"].includes(obj.kind)||typeof obj.headline!=="string"||typeof obj.summary!=="string"||obj.headline.length>100||obj.summary.length>220)throw Error("bad preview");
-  document.getElementById("heading").textContent=obj.kind==="couple"?"💕 공유받은 연애·궁합운":"✨ 공유받은 오늘·이번 주 운세";
+  document.getElementById("heading").textContent=obj.kind==="couple"?"💕 공유받은 연애·궁합운":"✨ 공유받은 운세";
   const preview=document.querySelector(".preview");
   const summary=document.getElementById("summary");
-  summary.textContent=obj.kind==="personal"&&obj.today?"오늘의 운세와 이번 주 운세를 확인해 보세요.":obj.headline+" · "+obj.summary;
+  summary.textContent=obj.kind==="personal"&&obj.today?"공유한 날의 운세를 확인해 보세요.":obj.headline+" · "+obj.summary;
   function addSection(title,entries) {
     const part=document.createElement("div");part.className="fortune-block";
     const heading=document.createElement("h3");heading.textContent=title;part.append(heading);
@@ -71,15 +71,15 @@ try{
     }
     preview.append(part);
   }
-  if(obj.kind==="personal"&&typeof obj.today==="string"&&typeof obj.week==="string"){
+  if(obj.kind==="personal"&&typeof obj.today==="string"&&obj.today){
     addSection("☀ 오늘의 운세"+(typeof obj.day==="string"?" · "+obj.day:""),[
       ["",obj.headline],["오늘의 흐름",obj.today],["오늘의 조언",obj.todayAdvice],["주의할 점",obj.todayCaution]
     ]);
-    addSection("✦ 이번 주 운세"+(typeof obj.weekDates==="string"?" · "+obj.weekDates:""),[
+    if(obj.week) addSection("✦ 이번 주 운세"+(typeof obj.weekDates==="string"?" · "+obj.weekDates:""),[
       ["",obj.week],["이번 주 흐름",obj.weekSummary],["연애·관계 운세",obj.weekAdvice],["주의할 점",obj.weekCaution]
     ]);
   }
-  document.querySelector("h1").textContent=obj.kind==="couple"?"달결 · 우리 궁합 "+(Number.isInteger(obj.score)?obj.score+"%":""):"달결 · 오늘과 이번 주 운세";
+  document.querySelector("h1").textContent=obj.kind==="couple"?"달결 · 우리 궁합 "+(Number.isInteger(obj.score)?obj.score+"%":""):"달결 · 운세 결과";
   document.getElementById("lead").textContent=obj.kind==="couple"?obj.summary:obj.headline;
   button.disabled=false;
   let openingTimer;
