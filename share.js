@@ -1,33 +1,12 @@
 /* No recipient is selected and no message is sent automatically. */
-(function () {
+(async function () {
   'use strict';
   const config = window.DALGEUL_SHARE_CONFIG;
   const button = document.getElementById('prepare-share');
   const status = document.getElementById('status');
+  // Do not leave a previous result attached to the picker on same-page navigation.
+  window.addEventListener('hashchange', () => location.reload());
 
-  let info;
-  function normalize(source) {
-    if (!source || !['personal','couple'].includes(source.kind)) throw Error('Invalid result');
-    if (typeof source.headline !== 'string' || !source.headline.trim() || typeof source.summary !== 'string') throw Error('Invalid result');
-    const result = {kind:source.kind};
-    const caps = {headline:75,summary:130,mascot:3,mascot2:3,animal1:70,animal2:70,day:10,today:150,todayAdvice:115,todayCaution:100,week:72,weekDates:35,weekSummary:145,weekAdvice:150,weekCaution:100};
-    for (const [key, max] of Object.entries(caps)) if (typeof source[key] === 'string') result[key] = source[key].slice(0,max);
-    if (source.kind === 'personal' && source.score === 0) result.score = 0;
-    if (source.kind === 'couple') {
-      if (!Number.isFinite(source.score) || source.score < 0 || source.score > 100) throw Error('Invalid score');
-      result.score = Math.round(source.score);
-    }
-    return result;
-  }
-  function encode(obj) {
-    const bytes = new TextEncoder().encode(JSON.stringify(obj));
-    return btoa(Array.from(bytes,byte=>String.fromCharCode(byte)).join('')).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-  }
-  function decode(value) {
-    if (!/^[A-Za-z0-9_-]{10,9000}$/.test(value)) throw Error('Invalid token');
-    const binary = atob(value.replace(/-/g,'+').replace(/_/g,'/') + '='.repeat((4-value.length%4)%4));
-    return normalize(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(binary,c=>c.charCodeAt(0)))));
-  }
   async function loadSdk() {
     if (!window.Kakao?.Share) {
       await new Promise((resolve,reject) => {
@@ -40,9 +19,9 @@
     if (!window.Kakao.isInitialized()) window.Kakao.init(config.kakaoJavaScriptKey);
   }
   try {
-    info=decode(location.hash.slice(1));
+    const {info,token}=await window.DalgeulFortuneCard.read(location.hash.slice(1));
     const short=window.DalgeulFortuneCard.webToken(info, window.DalgeulResultLink.pack(info));
-    const full=config.resultBaseUrl+'#'+encode(info);
+    const full=config.resultBaseUrl+'#'+token;
     const url=config.resultBaseUrl+'#'+short;
     const title=info.kind==='couple'?'달결 · 우리 궁합 '+info.score+'%':'달결 · 운세 결과';
     const description=Array.from(info.kind==='couple'?info.summary:info.headline).slice(0,64).join('');

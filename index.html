@@ -38,25 +38,23 @@ button{appearance:none;border:0;border-radius:14px;background:linear-gradient(12
 <h2 id="heading">공유 결과 확인</h2>
 <p id="summary">공유된 결과를 확인하고 있습니다.</p>
 </section>
+<p class="note">보낸 사람과 실제 계산 결과는 확인할 수 없어요. 재미로만 봐 주세요.</p>
 <p class="note"><a href="privacy.html">개인정보처리방침</a></p>
 </main>
 <script src="result-link-v1.js"></script>
-<script src="fortune-card-v1.js"></script>
+<script src="fortune-card-v1.js?v=88"></script>
 <script>
 "use strict";
 // The result is decoded in the browser. There is no application analytics or storage.
 // Hosting still receives normal page requests; the URL fragment is not sent in them.
-let token;
+// A second share can reuse this tab with only the fragment changed.
+window.addEventListener("hashchange",()=>location.reload());
+(async function () {
 const button=document.getElementById("open");
 const status=document.getElementById("status");
 function reject(){document.getElementById("heading").textContent="공유 링크를 확인해 주세요";document.getElementById("summary").textContent="공유 링크가 올바르지 않거나 일부가 잘렸습니다.";document.getElementById("status").textContent="달결에서 공유하기를 다시 눌러 새 링크를 보내주세요.";document.getElementById("status").id="error";}
 try{
-  token=window.DalgeulFortuneCard.toAppToken(location.hash.slice(1));
-  if(!/^[A-Za-z0-9_-]{10,9000}$/.test(token))throw Error("bad token");
-  const binary=atob(token.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-token.length%4)%4));
-  const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
-  const obj=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
-  if(!["personal","couple"].includes(obj.kind)||typeof obj.headline!=="string"||typeof obj.summary!=="string"||obj.headline.length>100||obj.summary.length>220)throw Error("bad preview");
+  const {info:obj,token}=await window.DalgeulFortuneCard.read(location.hash.slice(1));
   document.getElementById("heading").textContent=obj.kind==="couple"?"💕 공유받은 연애·궁합운":"✨ 공유받은 운세";
   const preview=document.querySelector(".preview");
   const summary=document.getElementById("summary");
@@ -102,6 +100,7 @@ try{
     },1800);
   });
 }catch(e){reject()}
+})();
 </script>
 </body>
 </html>
