@@ -112,8 +112,20 @@
     }
     phrases.push(...family.advice, ...family.avoid);
   }
+  // Append only: legacy apps shortened relationship advice to 115 characters.
+  // Keeping those published variants here also lets them use compact links.
+  for (const advice of phrases.slice(35,40)) {
+    const shortened = advice.slice(0,115);
+    if (!phrases.includes(shortened)) phrases.push(shortened);
+  }
   const ids = new Map(phrases.map((text, index) => [text, index]));
   const fields = ['headline','today','todayAdvice','todayCaution','week','weekSummary','weekAdvice','weekCaution'];
+  // f2 is web-only. Decode and validate it with read() before passing the
+  // canonical base64url JSON to an installed app. Never change this field order.
+  const compactFields = ['headline','summary','today','todayAdvice','todayCaution',
+    'week','weekSummary','weekAdvice','weekCaution'];
+  const compactMeta = ['day','weekDates','mascot','score'];
+  const owns = (object,key) => Object.prototype.hasOwnProperty.call(object,key);
   const publicFields = new Set([...fields,'kind','summary','score','mascot','day','weekDates']);
   const original = window.DalgeulResultLink;
   const datesValid = (day, range, mascot) => typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day)
@@ -124,14 +136,39 @@
     return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
   }
   function webToken(result, appToken) {
-    if (result.kind !== 'personal' || result.summary !== result.headline || (result.score ?? 0) !== 0
-        || !datesValid(result.day, result.weekDates, result.mascot)
-        || Object.keys(result).some(key => !publicFields.has(key))) return appToken;
+    if (result.kind !== 'personal' || (result.score ?? 0) !== 0 ||
+        Object.keys(result).some(key => !publicFields.has(key))) return appToken;
     const references = fields.map(key => ids.get(result[key]));
-    if (references.includes(undefined)) return appToken;
-    return 'f1.' + encode([result.day, result.weekDates, result.mascot, ...references]);
+    if (result.score === 0 && result.summary === result.headline && datesValid(result.day, result.weekDates, result.mascot) &&
+        !references.includes(undefined)) {
+      return 'f1.' + encode([result.day, result.weekDates, result.mascot, ...references]);
+    }
+    // Daily-only cards and summary=flow cards cannot be represented by f1.
+    // Reference the same immutable public dictionary without dropping fields.
+    const compact = compactFields.map(key => owns(result,key) ? ids.get(result[key]) : null);
+    if (compact.includes(undefined) || compact[0] === null || compact[1] === null) return appToken;
+    const meta = compactMeta.map(key => owns(result,key) ? result[key] : null);
+    const candidate = 'f2.' + encode([...meta, ...compact]);
+    return candidate.length <= 353 ? candidate : appToken;
   }
   function toAppToken(fragment) {
+    if (fragment.startsWith('f2.')) {
+      const text = fragment.slice(3);
+      if (!/^[A-Za-z0-9_-]{1,350}$/.test(text)) throw Error('Invalid fortune link');
+      const bytes = Uint8Array.from(atob(text.replace(/-/g,'+').replace(/_/g,'/')), ch => ch.charCodeAt(0));
+      const values = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+      if (!Array.isArray(values) || values.length !== compactMeta.length + compactFields.length) {
+        throw Error('Invalid fortune fields');
+      }
+      const result = {kind:'personal'};
+      compactMeta.forEach((key,index) => { if (values[index] !== null) result[key] = values[index]; });
+      values.slice(compactMeta.length).forEach((id,index) => {
+        if (id === null) return;
+        if (!Number.isInteger(id) || id < 0 || id >= phrases.length) throw Error('Invalid fortune reference');
+        result[compactFields[index]] = phrases[id];
+      });
+      return encode(result); // read() applies the same allowlist as raw/r1/f1.
+    }
     if (!fragment.startsWith('f1.')) return original.toAppToken(fragment);
     const text = fragment.slice(3);
     if (!/^[A-Za-z0-9_-]{1,350}$/.test(text)) throw Error('Invalid fortune link');

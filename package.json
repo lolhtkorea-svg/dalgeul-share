@@ -1,0 +1,12 @@
+{
+  "name": "dalgeul-share",
+  "version": "89.1.0",
+  "private": true,
+  "description": "Offline compatibility and privacy tests for Dalgeul share pages",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "test:browser": "python3 tests/browser-smoke.py",
+    "stage:pages": "python3 scripts/stage-pages.py"
+  },
+  "engines": { "node": ">=20" }
+}

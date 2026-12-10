@@ -1,0 +1,1703 @@
+{
+  "_comment": "Frozen public vocabulary and pre-89 wire tokens. Generated once from the named immutable Git commits; no personal records. Do not regenerate during tests.",
+  "sourceCommit": "a3f1f99fab41eeef733011cf87e01971b80ebc82",
+  "legacyPhrases": [
+    "작게 시작하기 좋은 날",
+    "생각하던 일을 현실에서 처음 시험해 보기 좋아요. 큰 약속을 먼저 잡으면 시작이 부담스러울 수 있으니, 부담 없이 바꿀 수 있는 단계에서 감을 잡아 보세요.",
+    "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+    "대화가 일을 풀어 주는 날",
+    "머릿속으로 짐작해 온 일이 있다면, 말을 꺼냈을 때 의외로 쉽게 정리될 수 있어요. 여러 의견이 나오면 먼저 상대가 중요하게 여기는 지점 한 가지를 확인해 보세요.",
+    "오늘 중요한 대화 한 번에서 “어떤 결과를 원해?”라고 묻고, 들은 답을 짧게 되짚어 보세요.",
+    "밀린 일을 정리하기 좋은 날",
+    "해야 할 일을 계속 떠올리느라 집중이 흐트러질 수 있어요. 이미 시작한 일 가운데 끝이 보이는 것부터 마무리하면 일정이 한결 가벼워져요.",
+    "종이에 ‘오늘 마무리’와 ‘내일 이후’를 나눠 적고, 오늘 끝낼 항목을 한 가지 고르세요.",
+    "나만의 기준을 세우는 날",
+    "선택지를 늘리다 보면 작은 결정에도 시간이 들어요. 중요한 조건을 먼저 정하면 주변 의견을 들어도 내 생각을 정리하기 쉬워요.",
+    "결정이 필요한 일 하나에 조건을 두 개 적으세요. 둘 다 맞는 첫 번째 선택지를 다시 살펴보세요.",
+    "속도를 잠깐 낮추는 날",
+    "일정 사이에 여유가 없으면 평소라면 가볍게 넘길 말도 크게 들릴 수 있어요. 하루 중 한 번만이라도 다음 일로 넘어가기 전에 생각을 정리할 시간을 남겨 보세요.",
+    "다음 일정 전 10분을 비워 두세요. 무엇을 더 할지 대신, 어떤 일을 내일로 미뤄도 되는지 정해 보세요.",
+    "작게 시작하기 좋은 한 주",
+    "대화가 일을 풀어 주는 한 주",
+    "밀린 일을 정리하기 좋은 한 주",
+    "나만의 기준을 세우는 한 주",
+    "속도를 잠깐 낮추는 한 주",
+    "새 일을 여러 개 한꺼번에 시작하기",
+    "준비가 안 된 상태에서 바로 약속하기",
+    "답장 속도나 짧은 말투만 보고 상대 마음을 단정하기",
+    "화가 난 상태에서 긴 메시지 보내기",
+    "눈에 띄는 작은 일부터 처리하다 중요한 마감을 놓치기",
+    "밀린 일을 전부 오늘 안에 끝내려 하기",
+    "할인이나 마감 문구에 쫓겨 필요 없는 물건을 결제하기",
+    "의견이 바뀔 때마다 계획을 다시 짜기",
+    "피곤한 상태에서 중요한 대화나 결정을 서두르기",
+    "빈 시간까지 약속으로 채우기",
+    "기존 일정은 그대로 두고 새 계획만 늘리기",
+    "불편한 부탁이나 서운함을 끝까지 말하지 않고 넘기기",
+    "마감 확인을 주말까지 몰아두기",
+    "예산이나 역할을 구체적으로 정하지 않은 채 공동 계획 확정하기",
+    "회복 시간을 미루고 바쁜 일정을 연달아 잡기",
+    "새 사람과 가볍게 가까워지기 쉬운 날이에요. 관계의 진도를 생각하기보다 대화를 시작할 계기를 만들어 보세요. 함께 해 본 적 없는 작은 활동 하나를 제안해 보세요. 가까운 곳을 잠깐 걷는 정도면 충분해요.",
+    "마음을 짐작으로 읽기 어려운 날이에요. 궁금한 점을 부드럽게 질문하면 말투만 보고 오해할 일을 줄일 수 있어요. 서운했던 일이 있으면 “나는 그때 이렇게 느꼈어”라고 내 감정을 먼저 말해 보세요.",
+    "마음속에 남은 관계를 정리하고 지금 원하는 관계를 생각해 보기 좋아요. 급하게 결론을 내릴 필요는 없어요. 미뤄 둔 약속 중 둘 다 원하는 것 하나를 골라 날짜를 정해 보세요.",
+    "서로의 경계와 원하는 속도를 확인하기 좋은 날이에요. 약속을 잡을 때 상대가 제안할 여지도 남겨 보세요. 일정이나 연락 빈도에 기대가 다르다면, 각자 편한 방식부터 말해 보세요.",
+    "답을 빨리 받고 싶은 마음이 들면 잠깐 시간을 두는 게 좋아요. 편안한 상태에서 건네는 한마디가 길게 설명하는 것보다 자연스러울 수 있어요. 각자 쉬는 시간도 약속의 일부로 생각해 보세요. 오늘 고마웠던 일 하나를 짧게 말해 주는 것도 좋아요."
+  ],
+  "publishedDays": [
+    {
+      "scenes": [
+        [
+          "구경하던 자리에서 직접 해 볼 차례",
+          "남이 하는 걸 보며 속으로만 따라 하던 일에 손이 가요. 막상 해 보면 생각보다 손에 익은 동작이 많을 거예요."
+        ],
+        [
+          "접어 둔 꿈에 어울리는 크기",
+          "한때는 엄두가 안 나서 접어 둔 꿈이 문득 떠오를 수 있어요. 지금 내 생활에 꼭 맞는 크기로 그려지기 시작해요."
+        ],
+        [
+          "늘 지나던 골목에 궁금한 곳이 생겨요",
+          "무심코 오가던 골목에서 낯선 간판에 눈길이 갈 수 있어요. 문 너머로 들려오는 소리에 발걸음이 절로 느려지겠어요."
+        ],
+        [
+          "서툰 솜씨에 담긴 내 취향",
+          "본보기와 영 딴판으로 나온 결과가 묘하게 마음에 들어요. 어설프다고 생각한 부분에 내 취향이 가장 잘 드러나거든요."
+        ],
+        [
+          "함께 배울 사람이 가까이에",
+          "혼자 배우려니 막막했던 일에 뜻밖의 짝이 생길 수 있어요. 가까운 사람도 같은 대목에서 헤매고 있었을지 몰라요."
+        ],
+        [
+          "빈칸에 내 이름을 적는 마음",
+          "참가할 사람을 찾는 글 앞에서 평소보다 마음이 빨리 움직여요. 낯선 자리에 있는 내 모습이 제법 자연스럽게 그려져요."
+        ],
+        [
+          "잊은 줄 알았던 손의 기억",
+          "묵혀 둔 도구를 꺼냈을 때 손이 먼저 움직이는 기분을 느낄 수 있어요. 그만둔 줄 알았던 취미에 다시 정이 붙겠어요."
+        ],
+        [
+          "불편한 구석에서 싹트는 아이디어",
+          "다들 원래 그렇다며 넘긴 불편이 유독 마음에 걸려요. 그걸 가만히 들여다보다가 재미있는 방법을 떠올릴 수 있어요."
+        ],
+        [
+          "장난삼아 꺼낸 얘기가 제법 그럴듯해요",
+          "웃자고 꺼낸 말에 누군가 진지하게 귀를 기울여 줄 수 있어요. 신이 나서 설명하다 보면 내 마음도 덩달아 커져요."
+        ],
+        [
+          "발길이 뜸했던 곳에서 찾은 재미",
+          "한동안 멀리했던 곳이 새삼 반갑게 느껴져요. 그곳에 드나들던 나를 떠올리며 다시 해 보고 싶은 게 생길 수 있어요."
+        ],
+        [
+          "어깨너머로 배운 게 빛을 봐요",
+          "곁에서 보고 들은 걸 내 방식대로 써 볼 기회가 엿보여요. 무심코 눈여겨본 작은 요령이 의외로 큰 몫을 해요."
+        ],
+        [
+          "낯선 취향에 열리는 귀",
+          "평소라면 건너뛸 노래가 귓가에 맴돌 수 있어요. 좋아하는 것들의 목록에 뜻밖의 이름이 들어올 자리가 생겨요."
+        ],
+        [
+          "질문이 꼬리를 무는 즐거움",
+          "가벼운 호기심으로 찾아본 이야기에 푹 빠지기 쉬워요. 어렵게만 보이던 분야에도 내가 좋아할 만한 구석이 꽤 있어요."
+        ],
+        [
+          "자꾸 틀리던 대목을 넘어서",
+          "번번이 같은 데서 막히던 일에 감이 올 듯해요. 힘을 조금 빼니 애써도 안 되던 동작이 훨씬 부드럽게 이어져요."
+        ],
+        [
+          "남의 부탁으로 발견한 내 재주",
+          "그런 걸 왜 나한테 묻나 싶은 부탁에 귀가 솔깃해져요. 내겐 너무 쉬워서 재주인 줄도 몰랐던 일일 수 있거든요."
+        ],
+        [
+          "계획이 비켜 간 자리에 새 경험이",
+          "마음먹은 대로 흘러가지 않아 슬쩍 김이 샐 수 있어요. 대신 어쩌다 해 본 일이 두고두고 또 하고 싶을 만큼 재미있겠어요."
+        ],
+        [
+          "뜻밖에 입에 맞는 엉뚱한 조합",
+          "늘 먹던 음식에 색다른 재료를 곁들여 보고 싶어져요. 고개를 갸웃하며 맛본 음식이 자꾸 생각날 만큼 입에 맞을 수 있어요."
+        ],
+        [
+          "따로 놀던 관심사가 만나는 지점",
+          "전혀 상관없어 보였던 취미들이 뜻밖의 지점에서 이어져요. 이쪽에서 익힌 감각을 저쪽에서도 써 볼 만하겠어요."
+        ],
+        [
+          "내가 만든 걸 내보이고 싶은 설렘",
+          "혼자 보려고 만든 걸 누군가에게 슬쩍 보여 주고 싶어져요. 어떤 대목에서 웃어 줄지 상상만 해도 벌써 입꼬리가 올라가요."
+        ],
+        [
+          "초대장을 건네는 쪽이 되는 설렘",
+          "누가 불러 주면 좋겠다 싶었던 자리를 내가 만들어 보고 싶어져요. 떠올리는 얼굴마다 곁에 모인 모습이 잘 어울려요."
+        ]
+      ],
+      "advice": [
+        "악기를 처음 배운다면 좋아하는 노래의 첫 소절을 천천히 연주해 봐요.",
+        "늘 지나치던 동네 책방에 들러 주인이 추천한 책의 첫 장을 읽어 봐요.",
+        "새 공책 첫 장에 지금 눈앞에 있는 걸 그려 보세요.",
+        "집에 있는 채소 한 가지로 평소와 다른 반찬을 만들어 보면 어때요?",
+        "새로 배운 외국어 표현에 내 이름이나 동네 이름을 넣어 말해 보세요.",
+        "한동안 덮어 둔 소설은 기억에 남는 장면부터 다시 읽어도 좋아요.",
+        "관심 가는 모임이 있다면 처음 온 사람은 보통 뭘 하는지 물어보세요.",
+        "산책길에 눈길을 끄는 나무를 찍어 두고 다음에 지날 때 잎이 어떻게 달라졌는지 살펴봐요.",
+        "친구의 취미가 부러웠다면 어쩌다 시작했는지 물어봐요.",
+        "낯선 동네를 둘러보고 싶다면 지도에서 마음에 드는 골목 하나를 골라 걸어 봐요.",
+        "내 글을 써 보고 싶다면 오늘 들은 말 가운데 오래 기억하고 싶은 한마디로 시작해 보세요.",
+        "오래 쉬었던 취미를 다시 꺼낼 땐 예전에 가장 재미있던 부분부터 손대도 괜찮아요.",
+        "평소 다른 사람에게 맡기던 일에서 직접 배워 보고 싶은 대목을 골라 보세요.",
+        "사진을 찍을 때 익숙한 풍경을 아이 눈높이에서도 한 번 담아 보세요.",
+        "요즘 자꾸 검색하는 주제가 있다면 도서관에서 관련 책 두 권의 목차를 펼쳐 봐요.",
+        "아침에 책 읽는 습관을 들이고 싶다면 늘 커피를 마시는 자리에 책을 펴 두세요.",
+        "혼자 가 보고 싶었던 전시가 있다면 가장 궁금한 작품 하나를 먼저 찾아봐요.",
+        "처음 만든 음식은 한입 맛보고 다음에 바꿔 보고 싶은 점을 조리법 옆에 적어 두세요.",
+        "어릴 때 즐겨 하던 놀이를 떠올려 지금도 재미있을지 직접 해 보면 어때요?",
+        "무언가를 처음 해 본 날에는 서툰 와중에도 뜻대로 된 순간을 한 줄 남겨 보세요."
+      ],
+      "avoid": [
+        "첫 시도에 실력 단정하기",
+        "취미 장비부터 한꺼번에 갖추기",
+        "첫날부터 매일 하겠다고 약속하기",
+        "기초를 모르는 채 아는 척하기",
+        "남의 완성작과 내 첫 작품 견주기",
+        "시작할 날짜를 계속 뒤로 미루기",
+        "실수한 부분까지 매번 처음부터 다시 하기",
+        "하는 법만 찾아보고 시도는 미루기",
+        "처음부터 남의 속도에 맞추기",
+        "낯선 자리에서 억지로 눈에 띄려 하기",
+        "한 번 쉬었다고 아예 포기하기",
+        "새로운 방법을 여러 개 한꺼번에 섞기",
+        "어렵다는 후기만 보고 물러서기",
+        "배운 내용을 그대로 외우려 애쓰기",
+        "재미를 느끼기도 전에 목표 높이기"
+      ]
+    },
+    {
+      "scenes": [
+        [
+          "안부를 묻기 좋은 핑계",
+          "우연히 본 사진에 반가운 얼굴이 떠오를 수 있어요. 뜸해진 사이에도 같이 웃던 얘기라면 어렵지 않게 말문이 열려요."
+        ],
+        [
+          "내 말끝을 기다려 주는 사람",
+          "평소라면 웃고 넘겼을 속마음이 슬며시 고개를 내밀어요. 말이 더뎌도 가만히 기다려 주는 사람 앞에선 용기가 나요."
+        ],
+        [
+          "농담 속에 살짝 내비친 진심",
+          "가볍게 주고받던 농담에 서로 바라던 게 묻어날 수 있어요. 웃음이 잦아들어도 마음에 남는 말이 있겠어요."
+        ],
+        [
+          "짧은 답장 뒤에 숨은 사정",
+          "무뚝뚝한 답장에 괜히 마음이 쓰일 수 있어요. 상대의 사정을 듣고 나면 서운하던 말투도 조금 다르게 읽힐 거예요."
+        ],
+        [
+          "칭찬을 건넨 내 쪽까지 따뜻해져요",
+          "누군가의 수고가 유난히 눈에 잘 들어와요. 알아봐 줘서 기쁘다는 표정을 보면 말하길 잘했다 싶겠어요."
+        ],
+        [
+          "어색한 사이를 잇는 뜻밖의 취향",
+          "마땅히 할 말이 없던 사람과 좋아하는 게 겹칠 수 있어요. 반듯하던 말투에 금세 장난기가 돌 만큼 반가운 발견이에요."
+        ],
+        [
+          "내 얘기를 기억해 준 반가움",
+          "스치듯 꺼냈던 얘기를 누군가 기억하고 있을지 몰라요. 그걸 아직 기억하느냐고 되묻는 목소리에 절로 웃음이 실려요."
+        ],
+        [
+          "괜찮다는 말 다음에 오는 속얘기",
+          "괜찮다고 대답하고도 왠지 얘기를 더 하고 싶어져요. 마음에 걸린 대목을 털어놓을 만큼 상대가 편하게 느껴지나 봐요."
+        ],
+        [
+          "서로 다르게 간직한 추억",
+          "같이 겪은 일인데도 각자 생생하게 기억하는 장면이 달라요. 상대의 기억 속에 담긴 내 모습이 꽤 사랑스러울 수 있어요."
+        ],
+        [
+          "글로 쓰니 비로소 보이는 마음",
+          "입으로 꺼내기엔 자꾸 엉키던 말이 글로는 술술 풀려요. 쓰다 보니 정작 하고 싶었던 얘기는 맨 끝에 있을지도 몰라요."
+        ],
+        [
+          "다툰 뒤에도 남아 있는 다정함",
+          "서먹해진 사이에 익숙한 배려가 슬쩍 비칠 수 있어요. 아직 풀어야 할 얘기가 있어도 말을 걸 마음은 한결 가벼워져요."
+        ],
+        [
+          "말수가 적던 사람의 뜻밖의 유머",
+          "늘 듣는 쪽이던 사람이 툭 던진 말에 웃음이 터질 수 있어요. 조심스레 대하던 사이에 장난을 주고받을 틈이 생겨요."
+        ],
+        [
+          "고맙다는 말에 담길 작은 장면",
+          "내가 민망할까 봐 짐짓 모른 척 도와주던 얼굴이 떠오를 수 있어요. 그때 못다 한 고맙다는 말이 입가에 맴돌아요."
+        ],
+        [
+          "말을 고르는 침묵도 편안해요",
+          "대화가 중간에 뚝 끊겨도 어색하지 않은 순간이 찾아와요. 애써 빈틈을 메우지 않아도 좋은 사이가 새삼 귀하게 느껴져요."
+        ],
+        [
+          "부르는 이름에 묻어나는 친근함",
+          "조금 어렵게 느껴지던 사람이 내 이름을 부르는 어감이 퍽 다정하게 들려요. 나도 모르게 대답이 살가워질 수 있어요."
+        ],
+        [
+          "다른 의견 덕에 깊어지는 이야기",
+          "내 생각과 영 다른 대답이 돌아와도 이상하게 더 듣고 싶어져요. 결론에 가려져 있던 서로의 사정이 궁금해지거든요."
+        ],
+        [
+          "나만 그런 줄 알았던 마음",
+          "차마 꺼내지 못한 고민을 누군가 먼저 말해 줄 수 있어요. 나도 그렇다는 짧은 대답에 서로의 긴장이 사르르 풀려요."
+        ],
+        [
+          "목소리로 들으니 풀리는 오해",
+          "글로 주고받을 땐 어딘가 날이 서 있던 말도 목소리로 들으면 꽤 부드러워요. 익숙한 웃음소리에 마음이 놓일 수 있어요."
+        ],
+        [
+          "툭 건넨 권유에 담긴 환대",
+          "‘같이 갈래요?’ 하는 가벼운 물음이 유난히 반갑게 들릴 수 있어요. 그 자리에 나를 떠올려 줬다는 게 기쁜 거예요."
+        ],
+        [
+          "듣고 싶던 말이 내 입에서 먼저",
+          "누가 내게 해 줬으면 하던 말을 오히려 내가 건네게 될지 몰라요. 말하고 나서야 나도 그 위로가 필요했구나 싶어져요."
+        ]
+      ],
+      "advice": [
+        "고맙다는 말에 상대가 해 준 일 덕분에 무엇이 한결 수월해졌는지 덧붙여 보세요.",
+        "오랜만에 안부를 묻고 싶다면 둘이 자주 가던 가게 이야기를 꺼내 봐요.",
+        "함께 먹을 메뉴를 고를 때는 내가 당기는 음식도 한 가지 먼저 말해 보세요.",
+        "친구가 준비하던 일이 요즘 어떻게 돼 가는지 물어봐요.",
+        "부탁을 건넬 때는 언제까지 어떤 도움이 필요한지 한 문장에 담아 보세요.",
+        "함께 일한 사람에게 건네는 칭찬에는 옆에서 직접 본 장면을 넣어 봐요.",
+        "반가운 소식을 들었다면 상대가 그 순간을 어떻게 보냈는지 물어보세요.",
+        "서운했던 일을 이야기할 땐 다음번에 바라는 모습까지 말해 주면 좋아요.",
+        "가까운 사람과 걷다가 요즘 집에 돌아오면 제일 먼저 뭘 하는지 서로 이야기해 봐요.",
+        "말로 꺼내기 쑥스러운 마음은 간식 봉투에 짧은 손글씨로 남겨 보세요.",
+        "여럿이 만날 약속을 잡는다면 멀리서 오는 사람에게 편한 장소를 먼저 물어봐요.",
+        "뜻이 다르게 전해진 것 같다면 상대가 어떻게 들었는지 차분히 물어보세요.",
+        "오늘 가장 많이 웃었던 순간을 떠올려 함께 웃고 싶은 사람에게 들려주세요.",
+        "가족이 즐겨 만드는 요리가 있다면 누구에게 배운 조리법인지 물어보면 어때요?",
+        "반가운 사람과 통화를 마칠 땐 목소리를 들어서 좋았다고 말해 주세요.",
+        "마음에 드는 노래를 보낼 때는 어느 대목에서 그 사람이 떠올랐는지 적어 봐요.",
+        "사과할 일이 있다면 내가 한 행동과 그로 인해 상대가 겪은 불편을 구체적으로 말해 보세요.",
+        "평소 인사만 나누던 이웃과 마주치면 동네에서 좋아하는 산책길을 물어봐도 좋아요.",
+        "서로 의견이 갈릴 땐 상대의 생각 중 내가 고개를 끄덕인 부분부터 말해 보세요.",
+        "대화를 나누다 좋은 질문을 받았다면 어떤 점을 새롭게 생각하게 됐는지 들려주세요."
+      ],
+      "avoid": [
+        "짧은 답장에 숨은 뜻 단정하기",
+        "고민을 듣자마자 해결책부터 내놓기",
+        "농담으로 돌려서 불만 전하기",
+        "여럿 앞에서 다른 사람의 실수 지적하기",
+        "대답을 기다리다 질문을 잇달아 보내기",
+        "다른 사람의 반가운 소식 먼저 퍼뜨리기",
+        "상대가 말하는 도중에 결론 대신 내리기",
+        "한 번의 일에 늘 그렇다고 말하기",
+        "바쁜 사람에게 긴 통화부터 걸기",
+        "모임에서 아는 사람끼리만 웃고 떠들기",
+        "미안하다는 말 뒤에 바로 변명 붙이기",
+        "거절할 때 지키기 힘든 약속 덧붙이기",
+        "속상한 마음을 단체 대화방에 쏟아내기",
+        "내 경험으로 다른 사람의 기분 짐작하기",
+        "문자 한 통에 여러 부탁 뒤섞기"
+      ]
+    },
+    {
+      "scenes": [
+        [
+          "찾던 물건 옆에 있던 반가운 흔적",
+          "잃어버린 줄 알았던 물건을 찾다가 엉뚱한 추억과 마주칠 수 있어요. 서랍 정리가 제법 즐거운 일이 되겠어요."
+        ],
+        [
+          "낙서 같던 메모들이 한데 모여요",
+          "여기저기 끼적여 둔 말들이 묘하게 앞뒤가 맞아떨어져요. 머릿속에만 있던 생각이 남에게도 보여 줄 만한 모양을 갖춰 가요."
+        ],
+        [
+          "애쓴 흔적이 남의 눈에도 보여요",
+          "아무도 모를 줄 알았던 수고를 콕 집어 알아주는 사람이 있을 수 있어요. 그동안 들인 정성이 새삼 뿌듯해져요."
+        ],
+        [
+          "돌려주고 나면 가벼워질 마음",
+          "빌린 채로 둔 물건처럼 볼 때마다 살짝 신경 쓰이던 일을 매듭지을 기회가 보여요. 그 핑계로 반가운 안부도 오가겠어요."
+        ],
+        [
+          "끝을 맺어 줄 마지막 문장",
+          "무슨 말로 마무리할지 몰라 덮어 둔 이야기에 어울리는 표현이 떠올라요. 힘주지 않고 쓴 말이 의외로 오래 남겠어요."
+        ],
+        [
+          "사진첩에서 발견한 작은 변화",
+          "비슷해 보여서 그냥 넘기던 사진들 사이로 달라진 점이 눈에 띄어요. 제자리걸음 같던 일도 꽤 멀리 와 있을 수 있어요."
+        ],
+        [
+          "딱 맞는 자리를 찾은 물건",
+          "어디에 둬도 어색하던 물건이 꼭 맞는 자리를 찾듯, 자꾸 걸리던 문제가 의외로 쉽게 풀릴 기미가 보여요."
+        ],
+        [
+          "대답을 기다리며 정리된 속마음",
+          "답이 오면 무슨 얘기부터 해야 할지 막연하던 마음이 차분해져요. 기다리는 동안 내 생각도 제법 또렷해졌나 봐요."
+        ],
+        [
+          "함께 만든 결과에 남은 각자의 손길",
+          "여럿이 나눠 맡은 일이 제 모습을 드러낼수록 누구 손을 거쳤는지 눈에 보여요. 함께하길 잘했다는 마음이 들겠어요."
+        ],
+        [
+          "덜어 내고 나니 또렷해진 매력",
+          "공들여 보탠 부분을 살짝 걷어 내니 처음 반했던 매력이 살아나요. 이쯤이면 됐다 싶은 기분 좋은 순간이 가까워요."
+        ],
+        [
+          "다 쓴 노트를 덮을 때의 뿌듯함",
+          "해 놓고도 대수롭지 않게 넘긴 일들이 제법 쌓였어요. 지나온 자취를 돌아보면 꾸준했던 나를 칭찬하고 싶어질 거예요."
+        ],
+        [
+          "미뤄 둔 수선이 살려 낸 애착",
+          "단추가 떨어져 손이 안 가던 옷처럼, 조금만 손보면 다시 아껴 줄 만한 것이 눈에 들어올 수 있어요."
+        ],
+        [
+          "헷갈리던 약속의 윤곽이 잡혀요",
+          "오가는 얘기가 많아 뭐가 정해졌는지 헷갈리던 참이라면 반가운 흐름이에요. 서로 맞춰 볼 부분이 의외로 얼마 안 남았어요."
+        ],
+        [
+          "작은 수고가 누군가의 수고를 덜어요",
+          "혹시 몰라 남겨 둔 기록이 다른 사람의 막막함을 덜어 줄 수 있어요. 꼼꼼히 챙겨 둔 보람을 이런 데서 느끼겠어요."
+        ],
+        [
+          "익숙해진 솜씨를 알아보는 순간",
+          "예전엔 설명을 들여다보며 겨우 하던 일을 어느새 남에게 알려 줄 만큼 익혔어요. 가르쳐 주다 내가 더 놀랄 수 있어요."
+        ],
+        [
+          "흩어진 조각을 모아 주는 단서",
+          "서로 앞뒤가 안 맞던 이야기 사이에 빠진 사정이 보일 수 있어요. 어쩐지 이상하다 싶던 대목까지 자연스레 이해가 가요."
+        ],
+        [
+          "오래 쥐고 있던 역할을 내려놓을 때",
+          "나 없이는 안 돌아갈 것 같던 일이 제법 자리를 잡아 가요. 손을 떼려니 섭섭하면서도 속으로는 퍽 든든하겠어요."
+        ],
+        [
+          "마지막까지 남은 건 의외로 간단해요",
+          "손댈 곳이 수두룩해 보이던 일도 찬찬히 살피면 이미 끝난 부분이 많아요. 어깨에 잔뜩 들어간 힘이 조금 빠지겠어요."
+        ],
+        [
+          "쓸모를 다한 물건과 기분 좋은 작별",
+          "아까워서 품고 있던 물건을 반겨 줄 사람이 떠오를 수 있어요. 잘 쓰이는 모습을 상상하니 보내는 마음도 가뿐해져요."
+        ],
+        [
+          "내 손을 떠난 뒤에 닿는 소식",
+          "마무리하고 한동안 잊고 지낸 일이 누군가의 이야기 속에 다시 등장할 수 있어요. 내 수고가 어디에 닿았는지 알게 되는 기쁨이 있어요."
+        ]
+      ],
+      "advice": [
+        "가방 안에서 매번 손으로 더듬어 찾는 물건에 전용 주머니를 하나 내주세요.",
+        "휴대폰에 쌓인 사진 중 가장 마음에 드는 한 장에 그날의 사연을 짧게 남겨 봐요.",
+        "다 읽은 책에서 오래 간직하고 싶은 문장을 골라 쪽수와 함께 적어 두세요.",
+        "옷장 속에서 단추가 떨어져 못 입던 옷 한 벌을 꺼내 손봐 주면 어때요?",
+        "냉장고 문을 열면 바로 보이는 자리에 먼저 먹을 반찬을 모아 두세요.",
+        "함께 끝낸 일이라면 완성된 모습을 찍어 힘을 보탠 사람들과 나눠 봐요.",
+        "안내 문자를 자꾸 뒤적이게 된다면 날짜와 장소를 달력에 옮겨 두세요.",
+        "현관을 나설 때 자꾸 두고 가는 물건은 열쇠와 나란히 놓아 보세요.",
+        "쓰다 만 편지가 있다면 지금 가장 전하고 싶은 안부 한 줄로 끝을 맺어 봐요.",
+        "빌린 물건이 있다면 돌려줄 사람을 만나는 날에 맞춰 가방에 챙겨 두세요.",
+        "이번에 잘 풀린 일에서 다음번에도 그대로 해 보고 싶은 순서를 기록해 보세요.",
+        "서랍 한쪽에 엉킨 충전선을 풀고 각 선에 어느 기기용인지 작은 표시를 붙여 봐요.",
+        "한동안 공들인 일이라면 처음 남긴 기록과 지금 모습을 나란히 펼쳐 보세요.",
+        "매일 쓰는 밥그릇은 찬장 맨 앞에 놓아 보세요.",
+        "함께 정한 약속은 마지막에 바뀐 내용까지 담아 한 번에 읽을 수 있게 남겨 주세요.",
+        "계절이 지나 넣어 둘 옷은 주머니 속까지 한번 살펴보고 개어 두세요.",
+        "바탕 화면에 둔 작업 파일은 나중에 떠올릴 만한 이름을 붙여 제자리에 옮겨 봐요.",
+        "쓰고 남은 재료로 만들 수 있는 다음 한 끼를 생각해 냉장고에 쪽지를 붙여 보세요.",
+        "여행에서 가져온 작은 기념품 하나를 골라 자주 눈길이 닿는 곳에 놓아 봐요.",
+        "하루를 마칠 때 눈에 잘 띄지 않아도 내 손으로 끝낸 일을 하나 꼽아 주세요."
+      ],
+      "avoid": [
+        "정리할 물건을 한꺼번에 다 꺼내기",
+        "이름이 비슷한 파일을 바로 지우기",
+        "함께 쓰는 물건을 혼자 옮겨 놓기",
+        "마무리 직전에 새 일까지 벌이기",
+        "완성본을 보낼 때 첨부 확인 생략하기",
+        "수납함부터 크기별로 사 두기",
+        "겉만 닦고 물기 있는 채로 보관하기",
+        "추억이 담긴 물건을 서둘러 처분하기",
+        "작은 오탈자에 매달려 중요한 내용 놓치기",
+        "끝난 일의 아쉬운 점만 곱씹기",
+        "결정 사항을 여러 대화방에 흩어 놓기",
+        "나중에 읽을 글을 제목 없이 저장하기",
+        "정리를 마치고 도구를 그대로 두기",
+        "서로 다른 부품을 한 봉투에 섞어 두기",
+        "끝낸 일을 알리지 않고 넘어가기"
+      ]
+    },
+    {
+      "scenes": [
+        [
+          "아무거나 좋다던 마음이 고른 것",
+          "아무거나 괜찮다고 생각했는데 막상 남이 고른 걸 보니 아쉬움이 스쳐요. 그제야 내가 뭘 원했는지 또렷해질 수 있어요."
+        ],
+        [
+          "좋은 제안 앞에서 망설이는 까닭",
+          "듣기만 해도 근사한 제안인데 선뜻 대답이 안 나올 수 있어요. 그 일을 맡은 내 생활을 그려 보면 이유가 짚일 거예요."
+        ],
+        [
+          "유난히 자주 손이 가는 쪽",
+          "아껴 둔 물건보다 닳도록 쓴 물건에 내 취향이 잘 묻어나요. 새로 고를 때도 손이 기억하는 편안함이 꽤 큰 기준이 돼요."
+        ],
+        [
+          "빈자리를 그대로 두고 싶은 마음",
+          "약속이 비었다고 하니 기다렸다는 듯 다른 제안이 들어올 수도 있어요. 반가움 사이로 혼자 있고 싶은 마음도 살짝 비쳐요."
+        ],
+        [
+          "친한 사이에도 지키고 싶은 선",
+          "가까운 사람의 부탁이라 흔쾌히 들어주고 싶은데 유독 걸리는 부분이 있어요. 어디까지라면 기쁠지도 함께 떠오르겠어요."
+        ],
+        [
+          "익숙한 길을 다시 고르는 이유",
+          "새로운 길이 눈앞에 열려도 발길은 익숙한 쪽으로 향할 수 있어요. 늘 지나다니며 좋아하게 된 풍경이 생각보다 많거든요."
+        ],
+        [
+          "마음이 바뀌어도 남는 약속",
+          "처음 얘기할 때와 사정이 달라져 난감할 수 있어요. 꼭 지키고 싶은 부분을 짚어 보니 방법은 꽤 여러 가지예요."
+        ],
+        [
+          "부러운 건 여행지보다 자유로운 발걸음",
+          "누군가의 여행 얘기에 마음이 살짝 술렁일 수 있어요. 가만 보니 어디든 마음 내킬 때 떠날 수 있다는 게 제일 부럽겠어요."
+        ],
+        [
+          "골라 놓고 자꾸 돌아보는 쪽",
+          "이걸로 하겠다 마음먹고도 자꾸 다른 쪽에 눈이 가요. 미처 따져 보지 못한 매력이 거기 숨어 있을지도 몰라요."
+        ],
+        [
+          "여럿의 추천 끝에 들리는 내 목소리",
+          "주변에서 저마다 좋은 이유를 들려줄수록 오히려 내 생각이 선명해져요. 유독 고개가 끄덕여지는 말에 마음이 담겨 있어요."
+        ],
+        [
+          "같이 갈 사람에 따라 달라지는 목적지",
+          "꼭 가 보고 싶었던 곳도 누구와 함께하느냐에 따라 다르게 그려져요. 장소를 고르던 마음이 어느새 사람에게 가 있어요."
+        ],
+        [
+          "선물을 고르다 떠오른 표정",
+          "근사한 선물을 앞에 두고도 상대가 지나가듯 갖고 싶다던 물건이 자꾸 떠올라요. 의외로 고르기 쉬운 문제일 수 있어요."
+        ],
+        [
+          "아까운 마음이 붙잡고 있던 일",
+          "들인 품을 생각하면 그만두기 아쉬운 일이 떠오를 수 있어요. 새로 시작해도 이걸 고를까 생각하니 답이 어렴풋이 보여요."
+        ],
+        [
+          "보기 좋은 것과 살기 좋은 것 사이",
+          "멋진 공간을 보면 내가 그 안에서 어떻게 지낼지부터 그려져요. 문이 열리는 방향 같은 작은 차이에 마음이 기울 수 있어요."
+        ],
+        [
+          "굳이 설명하지 않아도 좋은 취향",
+          "다들 좋다는데 유독 내 마음만 잠잠할 수 있어요. 이유를 찾아 헤매다 보면 그저 다른 게 더 좋다는 생각에 웃음이 나요."
+        ],
+        [
+          "고민 끝에 남은 질문은 의외로 소박해요",
+          "복잡하게 얽혀 있던 고민이 ‘이걸 하면서도 잘 쉴 수 있을까?’ 하는 물음으로 좁혀져요. 내가 지키고 싶은 게 분명해져요."
+        ],
+        [
+          "정해진 순서를 바꾸고 싶은 순간",
+          "늘 하던 대로 가면 내 차례가 자꾸 뒤로 밀리는 게 눈에 들어와요. 이번엔 내가 바라는 걸 앞에 놓고 싶어질 수 있어요."
+        ],
+        [
+          "말없이 맞추던 속도가 달라져요",
+          "누군가의 보폭에 맞춰 걷다 보니 내가 꽤 무리하고 있었다는 생각이 들어요. 함께 가기 편한 속도를 새로 찾을 수 있겠어요."
+        ],
+        [
+          "좋아하는 마음과 잘하는 일 사이",
+          "익숙해서 금세 해낼 일과 서툴러도 자꾸 생각나는 일이 나란히 눈에 들어와요. 어느 쪽 얘기를 할 때 더 신이 나는지 느껴져요."
+        ],
+        [
+          "결정을 미뤄 둔 사이 달라진 것",
+          "쉽게 고르지 못해 그대로 둔 일에 새로운 사정이 보태질 수 있어요. 망설이던 이유가 더는 중요하지 않게 느껴질지도 몰라요."
+        ]
+      ],
+      "advice": [
+        "두 약속 사이에서 고민된다면 어느 쪽이 날짜를 다시 잡기 어려운지 살펴보세요.",
+        "물건을 고를 때는 집에 가져와 어디에 두고 언제 꺼내 쓸지 그려 봐요.",
+        "부탁을 받으면 내 일정에서 무엇을 옮겨야 시간을 낼 수 있는지 먼저 짚어 보세요.",
+        "가고 싶은 곳이 여러 군데라면 집으로 돌아오는 길까지 지도에서 확인해 봐요.",
+        "다음에 읽을 책이 고민될 땐 아무 쪽이나 펼쳐 한 문단 더 읽고 싶은 책을 골라 보세요.",
+        "주말 계획을 세울 때 이번 주에 유난히 그리웠던 시간을 먼저 달력에 넣어 주세요.",
+        "함께 떠날 여행이라면 각자 꼭 하고 싶은 일을 하나씩 말한 뒤 동선을 짜 봐요.",
+        "새 모임에 들기 전에는 모이는 요일이 평소 내 생활과 잘 맞는지 살펴보세요.",
+        "여러 의견을 듣고 마음이 복잡해졌다면 처음에 내가 원했던 게 무엇인지 적어 봐요.",
+        "매일 쓸 가방은 지퍼를 한 손으로도 열 수 있는지 살펴봐요.",
+        "어느 일부터 손댈지 고민일 때는 내 대답을 기다리는 사람이 있는지 살펴봐요.",
+        "메뉴가 고민될 땐 따끈한 국물과 바삭한 튀김 중 어느 쪽이 더 당기는지 생각해 봐요.",
+        "누군가에게 일을 부탁할 땐 꼭 지켜야 할 조건과 맡겨도 될 부분을 구분해 주세요.",
+        "마음에 드는 강좌가 여럿이라면 마지막 수업 때 직접 해 보고 싶은 일을 떠올려 봐요.",
+        "거절하기 어려운 제안이라면 어디까지 기꺼이 도울 수 있는지 먼저 말해 보세요.",
+        "계획을 바꿀까 망설여진다면 처음 정했을 때와 달라진 사정을 하나씩 짚어 봐요.",
+        "두 가지 방법이 다 괜찮아 보일 땐 나중에 고치기 쉬운 쪽을 먼저 시험해 보세요.",
+        "약속 장소를 고를 때는 일행이 편히 이야기할 수 있을 만큼 조용한지도 알아봐요.",
+        "필요한 조언을 구할 땐 비슷한 선택을 해 본 사람에게 뜻밖에 불편했던 점을 물어보세요.",
+        "오늘 일정에서 한 가지를 덜어 낸다면 어떤 시간을 지키고 싶은지 생각해 봐요."
+      ],
+      "avoid": [
+        "답을 재촉받아 덜컥 승낙하기",
+        "후기 개수만 보고 장소 고르기",
+        "할인 문구에 끌려 필요 없는 물건 담기",
+        "이동 시간을 빼고 약속 잡기",
+        "여럿이 고른 쪽에 무조건 맞추기",
+        "작은 차이까지 끝없이 비교하기",
+        "처음 들은 조건만 믿고 예약하기",
+        "이미 들인 시간이 아까워 억지로 계속하기",
+        "부탁의 범위를 모른 채 맡겠다고 하기",
+        "선물에 내 취향만 담기",
+        "후보마다 다른 기준 들이대기",
+        "분위기에 휩쓸려 장기 과정 신청하기",
+        "변경된 계획을 혼자만 알고 있기",
+        "좋은 점만 보고 관리할 일 잊기",
+        "모든 선택을 오늘 안에 끝내려 하기"
+      ]
+    },
+    {
+      "scenes": [
+        [
+          "익숙한 냄새가 불러오는 안도감",
+          "어디선가 맡아 본 비누 향이나 밥 냄새에 마음이 사르르 놓일 수 있어요. 편히 지내던 곳의 공기까지 떠오를 만큼 반가워요."
+        ],
+        [
+          "조용히 나란히 앉아 있는 위로",
+          "각자 딴짓을 하면서도 같은 공간에 있다는 게 참 든든하게 느껴져요. 애써 말을 붙이지 않아도 마음이 통하는 사이가 떠올라요."
+        ],
+        [
+          "바깥옷을 벗듯 가벼워지는 마음",
+          "밖에서는 아무렇지 않게 해내던 일도 편한 곳에 돌아오면 제법 애썼구나 싶어요. 익숙한 자리에 몸을 기대고 싶어져요."
+        ],
+        [
+          "결말을 다 아는 이야기의 힘",
+          "새로운 이야기보다 대사까지 외울 만큼 좋아했던 작품에 끌릴 수 있어요. 곧 웃을 장면이 나온다는 걸 아는 기분이 참 좋아요."
+        ],
+        [
+          "기다리는 틈에 찾아온 뜻밖의 여유",
+          "기다릴 일이 생기면 지루할 줄 알았는데 오히려 숨이 트여요. 잠깐이나마 아무것도 정하지 않아도 되는 틈이 반갑겠어요."
+        ],
+        [
+          "내 몫으로 남겨 둔 간식",
+          "누군가 맛있는 걸 먹다 내 생각을 했다는 게 유난히 고맙게 느껴져요. 내 몫으로 따로 덜어 둔 간식에 마음이 찡할 수 있어요."
+        ],
+        [
+          "손을 움직이는 사이 잦아드는 생각",
+          "수건을 개거나 과일 껍질을 벗기듯 손에 익은 동작이 유난히 편안해요. 손끝에 정신이 팔린 사이 복잡한 생각도 잠잠해져요."
+        ],
+        [
+          "웃고 나니 조금 작아진 걱정",
+          "생각만 해도 난감하던 일을 누군가에게 들려주다 나도 모르게 웃음이 날 수 있어요. 겪을 땐 몰랐던 우스운 구석이 보여요."
+        ],
+        [
+          "조금 멀리 돌아가고 싶은 길",
+          "금방 닿을 곳인데도 천천히 둘러 가고 싶은 마음이 들어요. 걸음을 늦춰야 보이는 작은 가게며 담장 너머 풍경이 정겨워요."
+        ],
+        [
+          "내가 좋아하던 소리가 다시 들려요",
+          "바쁘게 오갈 땐 귀에 들어오지도 않던 소리에 문득 마음이 머물러요. 찻잔을 내려놓는 소리조차 유난히 맑게 들릴 수 있어요."
+        ],
+        [
+          "말끔한 이불 속으로 파고들고 싶을 때",
+          "보송한 천이 살에 닿는 감촉처럼 아주 사소한 게 기분을 바꿔 줄 수 있어요. 익숙한 물건이 주는 호사가 꽤 크게 다가와요."
+        ],
+        [
+          "반가운 취소 소식에 피식 나는 웃음",
+          "기대했던 약속이 틀어졌는데 서운함보다 홀가분함이 앞설 수 있어요. 나도 모르는 새 쉴 틈을 꽤 기다렸나 봐요."
+        ],
+        [
+          "누가 보지 않아도 즐거운 일",
+          "잘하는지 못하는지 아무도 신경 쓰지 않는 일이 유독 당겨요. 혼자 흥얼거리는 노래처럼 내 귀에만 즐거워도 그만인 거예요."
+        ],
+        [
+          "마음껏 투정해도 좋은 품",
+          "철없이 들릴까 봐 꾹 참았던 말이 편한 사람 앞에서 불쑥 나올 수 있어요. 그럴 만했다는 대답에 괜스레 울컥하겠어요."
+        ],
+        [
+          "수고를 덜어 주는 익숙한 단골집",
+          "취향을 구구절절 설명할 필요가 없는 곳에 마음이 가요. 늘 먹던 걸로 드리냐는 인사만으로도 환대받는 기분이 들 수 있어요."
+        ],
+        [
+          "별일 없는 풍경을 오래 보는 즐거움",
+          "창밖을 오가는 사람이나 느긋하게 걷는 동물에게 자꾸 시선이 가요. 별다른 사건이 없어도 가만히 바라보는 재미가 쏠쏠해요."
+        ],
+        [
+          "잠시 내려놓아도 이어지는 사이",
+          "연락이 뜸해져서 마음 한구석에 걸리던 사람이 있을 수 있어요. 막상 얘기를 나누면 익숙한 말투에 그간의 공백이 무색해져요."
+        ],
+        [
+          "반듯하게 굴지 않아도 되는 자리",
+          "쉴 새 없이 주위 반응을 살피다가도 유독 긴장이 스르르 풀리는 자리가 있어요. 말이 좀 엉켜도 그냥 웃고 말 수 있겠어요."
+        ],
+        [
+          "서운함이 지나간 자리에 남은 다정함",
+          "못내 섭섭했던 일을 떠올려도 마음이 전처럼 크게 출렁이지 않을 수 있어요. 그 와중에 나를 챙겨 준 얼굴이 선명해져요."
+        ],
+        [
+          "작은 기쁨을 아껴 두지 않는 마음",
+          "특별한 일이 있어야 꺼내려던 예쁜 그릇에 평범한 간식을 담고 싶어져요. 그런 소소한 사치가 꽤 잘 어울리는 흐름이에요."
+        ]
+      ],
+      "advice": [
+        "집에 돌아오면 외출복부터 편한 옷으로 갈아입고 잠시 등을 기대고 앉아 봐요.",
+        "좋아하는 노래를 한 곡 골라 이번에는 목소리 뒤로 흐르는 악기 소리에 귀 기울여 보세요.",
+        "점심을 먹고 나면 잠깐 하늘이 보이는 곳에 앉아 봐요.",
+        "할 일이 자꾸 떠오르는 저녁엔 내일 기억할 것만 종이에 적고 수첩을 덮어 두세요.",
+        "오래된 사진을 넘겨 보며 그날 들렸던 소리나 풍겼던 냄새를 떠올려 보면 어때요?",
+        "바쁜 날에도 좋아하는 찻잔을 꺼내 첫 모금의 온기와 향을 천천히 느껴 봐요.",
+        "쉬는 날 아침엔 눈뜨자마자 무엇을 하고 싶은지 스스로에게 물어보세요.",
+        "늘 걷는 길에서 잠깐 걸음을 늦추고 계절이 바뀐 흔적을 하나 찾아보세요.",
+        "편한 사람과 마주 앉아 특별한 이야깃거리 없이 각자 책을 읽어 봐도 좋아요.",
+        "저녁 식사를 마친 뒤 방 안의 조명을 눈이 편한 밝기로 맞춰 보세요.",
+        "다음 약속까지 시간이 남는다면 근처 공원 벤치에 앉아 오가는 풍경을 구경해 봐요.",
+        "혼자 있는 시간이 필요할 때는 가까운 사람에게 언제쯤 다시 연락할지 알려 주세요.",
+        "오늘 하루 애쓴 나에게 친한 친구라면 무슨 말을 건넸을지 한 줄 적어 보세요.",
+        "아껴 둔 간식이 있다면 좋아하는 접시에 담아 느긋하게 맛볼 시간을 내 봐요.",
+        "주변이 조용해진 틈에 창가로 가서 가장 멀리서 들려오는 소리를 찾아보세요.",
+        "잠들기 전에는 이불을 가볍게 펴고 베개 곁에 놓인 물건을 치워 자리를 넓혀 봐요.",
+        "쉬는 시간에 뭘 할지 모르겠다면 예전에 몇 번이고 다시 봤던 만화를 펼쳐 보세요.",
+        "집안일이 버겁게 느껴지는 날엔 유난히 손이 많이 가는 한 가지를 가족과 나눠 봐요.",
+        "늦은 오후에 기분을 바꾸고 싶다면 평소 앉는 자리에서 창 쪽으로 의자를 돌려 보세요.",
+        "하루를 돌아보며 나도 모르게 긴장이 풀렸던 장소와 그때 곁에 있던 사람을 떠올려 봐요."
+      ],
+      "avoid": [
+        "쉬는 틈마다 새 알림 확인하기",
+        "약속 사이 빈 시간을 전부 채우기",
+        "피곤한 기색을 감추고 끝까지 자리 지키기",
+        "남의 휴일과 내 휴일 비교하기",
+        "누워서 내일 걱정 계속 되풀이하기",
+        "쉬면서도 밀린 일을 한꺼번에 떠맡기",
+        "식사하는 내내 일 얘기 이어 가기",
+        "늦은 밤에 묵은 다툼 다시 꺼내기",
+        "잠깐의 침묵을 억지로 메우기",
+        "여가 활동에도 달성할 분량 정하기",
+        "지친 날에도 평소와 같은 일정 고집하기",
+        "기분이 가라앉은 이유를 당장 알아내려 하기",
+        "쉬겠다는 말에 긴 해명 덧붙이기",
+        "영상을 자동으로 계속 틀어 두기",
+        "하루 끝에 못 한 일만 세어 보기"
+      ]
+    }
+  ],
+  "publishedCoupleTitles": [
+    "둘이 같은 풍경을 다르게 보는 주",
+    "좋아하는 노래에 서로의 사연이 붙어",
+    "말끝에 둘만 아는 농담이 붙는 주",
+    "상대의 단골집이 궁금해지는 주",
+    "따로 보낸 시간이 반가운 얘깃거리가 돼",
+    "메뉴판 앞에서 뜻밖에 잘 맞는 마음",
+    "안 가 본 길에서 나오는 속얘기",
+    "서로의 어릴 적 모습이 보이는 주",
+    "계획이 틀어져도 둘이서 웃을 틈",
+    "꾸밈없는 목소리가 듣고 싶은 주",
+    "먼저 알아챈 작은 변화가 반가워",
+    "상대의 수고가 뒤늦게 눈에 띄는 주",
+    "내 몫을 남겨 둔 마음이 오래 가",
+    "귀여워 보이는 순간을 나누는 주",
+    "멀리서도 알아보는 반가운 걸음걸이",
+    "칭찬이 오래 머무는 자리",
+    "거들어 주는 손길에 설레는 주",
+    "잘 자라는 인사에 담고 싶은 이야기",
+    "엄살을 부려도 마음 놓이는 사이",
+    "기쁜 소식을 제일 먼저 나누고 싶어",
+    "답장 사이의 빈칸이 신경 쓰이는 주",
+    "같은 말에 담긴 다른 뜻을 알아 가",
+    "서로 다른 위로법을 배우는 주",
+    "장난과 진심 사이에 잠깐 멈출 틈",
+    "부르는 이름에 따라 달라지는 기분",
+    "서운했던 장면을 다시 볼 여유",
+    "말을 꺼내는 속도가 달라도 괜찮아",
+    "정답을 몰라도 오래 들을 수 있는 얘기",
+    "서로 다른 결말을 상상하는 재미",
+    "미안하다는 말 뒤에 열리는 대화",
+    "각자 쉬고 싶은 방식이 보이는 주",
+    "약속을 잡는 일에도 취향이 있어",
+    "다정한 거절이 사이를 편하게 해",
+    "둘만의 이야기를 어디까지 나눌까",
+    "사람들 틈에서 서로를 챙기는 방식",
+    "혼자만의 시간이 반갑게 느껴져",
+    "기념하는 방식에 마음이 비치는 주",
+    "부담 없이 주고받는 선물의 크기",
+    "서로의 응원에 알맞은 거리",
+    "미리 기대한 만큼 솔직해지는 주",
+    "둘 다 초보라 더 재미있는 도전",
+    "서로에게 동네를 소개해 주는 주",
+    "둘이 나눠 맡으면 드러나는 뜻밖의 재주",
+    "취향이 엇갈려도 즐거운 구경",
+    "나란히 딴짓을 해도 좋은 시간",
+    "헤어지기 아쉬워 길어지는 인사",
+    "상대의 상상 속으로 놀러 가는 주",
+    "같이 만든 음식에 붙여 줄 이름",
+    "다음에 꼭 같이 해 보고 싶은 일",
+    "평범한 장면을 기념하고 싶은 주"
+  ],
+  "legacy": [
+    {
+      "name": "summary-only-0",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "작게 시작하기 좋은 날",
+        "summary": "생각하던 일을 현실에서 처음 시험해 보기 좋아요. 큰 약속을 먼저 잡으면 시작이 부담스러울 수 있으니, 부담 없이 바꿀 수 있는 단계에서 감을 잡아 보세요.",
+        "mascot": "1",
+        "score": 0
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyekeqyjCDsi5zsnpHtlZjquLAg7KKL7J2AIOuCoCIsInN1bW1hcnkiOiLsg53qsIHtlZjrjZgg7J287J2EIO2YhOyLpOyXkOyEnCDsspjsnYwg7Iuc7ZeY7ZW0IOuztOq4sCDsoovslYTsmpQuIO2BsCDslb3sho3snYQg66i87KCAIOyeoeycvOuptCDsi5zsnpHsnbQg67aA64u07Iqk65-s7Jq4IOyImCDsnojsnLzri4gsIOu2gOuLtCDsl4bsnbQg67CU6r-AIOyImCDsnojripQg64uo6rOE7JeQ7IScIOqwkOydhCDsnqHslYQg67O07IS47JqULiIsIm1hc2NvdCI6IjEiLCJzY29yZSI6MH0",
+        "r1": "r1.WyJwZXJzb25hbCIsIgVvBGAGQuuCoCIsIgQ2BVEHPwZuBGYDaQY_LiDtgbAgBHQDPwV5BF4DdeyImCAFZiwgA3MFJQNV7IiYIAVhAlABMQV3A24uIiwiMSIsbnVsbCwwXQ"
+      }
+    },
+    {
+      "name": "full-week-0",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "작게 시작하기 좋은 날",
+        "summary": "작게 시작하기 좋은 날",
+        "mascot": "1",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "생각하던 일을 현실에서 처음 시험해 보기 좋아요. 큰 약속을 먼저 잡으면 시작이 부담스러울 수 있으니, 부담 없이 바꿀 수 있는 단계에서 감을 잡아 보세요.",
+        "todayAdvice": "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+        "todayCaution": "새 일을 여러 개 한꺼번에 시작하기",
+        "week": "작게 시작하기 좋은 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+        "weekAdvice": "새 사람과 가볍게 가까워지기 쉬운 날이에요. 관계의 진도를 생각하기보다 대화를 시작할 계기를 만들어 보세요. 함께 해 본 적 없는 작은 활동 하나를 제안해 보세요. 가까운 곳을 잠깐 걷는 정도면 충분해요.",
+        "weekCaution": "기존 일정은 그대로 두고 새 계획만 늘리기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyekeqyjCDsi5zsnpHtlZjquLAg7KKL7J2AIOuCoCIsInN1bW1hcnkiOiLsnpHqsowg7Iuc7J6R7ZWY6riwIOyii-ydgCDrgqAiLCJtYXNjb3QiOiIxIiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuyDneqwge2VmOuNmCDsnbzsnYQg7ZiE7Iuk7JeQ7IScIOyymOydjCDsi5ztl5jtlbQg67O06riwIOyii-yVhOyalC4g7YGwIOyVveyGjeydhCDrqLzsoIAg7J6h7Jy866m0IOyLnOyekeydtCDrtoDri7TsiqTrn6zsmrgg7IiYIOyeiOycvOuLiCwg67aA64u0IOyXhuydtCDrsJTqv4Ag7IiYIOyeiOuKlCDri6jqs4Tsl5DshJwg6rCQ7J2EIOyeoeyVhCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLrr7jrpIQg65GUIOydvCDtlZjrgpjsl5Ag7YOA7J2066i466W8IDE167aEIOunnuy2lOyEuOyalC4g6re4IOyLnOqwhOyXlCDsnpDro4wg7ZWcIOqwnCDssL7quLDsspjrn7wg67CU66GcIOuBneuCvCDsiJgg7J6I64qUIOqyg-u2gO2EsCDtlbQg67O07IS47JqULiIsInRvZGF5Q2F1dGlvbiI6IuyDiCDsnbzsnYQg7Jes65-sIOqwnCDtlZzqurzrsojsl5Ag7Iuc7J6R7ZWY6riwIiwid2VlayI6IuyekeqyjCDsi5zsnpHtlZjquLAg7KKL7J2AIO2VnCDso7wiLCJ3ZWVrRGF0ZXMiOiIxMuyblDfsnbwgfiAxMuyblDEz7J28Iiwid2Vla1N1bW1hcnkiOiLrr7jrpIQg65GUIOydvCDtlZjrgpjsl5Ag7YOA7J2066i466W8IDE167aEIOunnuy2lOyEuOyalC4g6re4IOyLnOqwhOyXlCDsnpDro4wg7ZWcIOqwnCDssL7quLDsspjrn7wg67CU66GcIOuBneuCvCDsiJgg7J6I64qUIOqyg-u2gO2EsCDtlbQg67O07IS47JqULiIsIndlZWtBZHZpY2UiOiLsg4gg7IKs656M6rO8IOqwgOuzjeqyjCDqsIDquYzsm4zsp4DquLAg7Ims7Jq0IOuCoOydtOyXkOyalC4g6rSA6rOE7J2YIOynhOuPhOulvCDsg53qsIHtlZjquLDrs7Tri6Qg64yA7ZmU66W8IOyLnOyeke2VoCDqs4TquLDrpbwg66eM65Ok7Ja0IOuztOyEuOyalC4g7ZWo6ruYIO2VtCDrs7gg7KCBIOyXhuuKlCDsnpHsnYAg7Zmc64-ZIO2VmOuCmOulvCDsoJzslYjtlbQg67O07IS47JqULiDqsIDquYzsmrQg6rOz7J2EIOyeoOq5kCDqsbfripQg7KCV64-E66m0IOy2qeu2hO2VtOyalC4iLCJ3ZWVrQ2F1dGlvbiI6Iuq4sOyhtCDsnbzsoJXsnYAg6re464yA66GcIOuRkOqzoCDsg4gg6rOE7ZqN66eMIOuKmOumrOq4sCJ9",
+        "r1": "r1.WyJwZXJzb25hbCIsIgVvBGAGQuuCoCIsIgVvBGAGQuuCoCIsIjEiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIENgVRBz8GbgRmA2kGPy4g7YGwIAR0Az8FeQReA3XsiJggBWYsIANzBSUDVeyImCAFYQJQATEFdwNuLiIsIgNP65GUIOydvCAHKwZ0MTXrtoQgAzouIOq3uCAEWAVr7ZWcIOqwnCAGaANZAX3siJggBWEBPe2VtCADbi4iLCLsg4ggBVEFKeqwnCAHMQRfIiwiBW8EYAZC7ZWcIOyjvCIsIjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCIDT-uRlCDsnbwgBysGdDE167aEIAM6LiDqt7ggBFgFa-2VnCDqsJwgBmgDWQF97IiYIAVhAT3tlbQgA24uIiwi7IOIIAQmAScBIwROAikuIAFjBlYENAJgBGQBTQMtA24uIAc57ZW0IOuzuCDsoIEgBH4FcQdLBykGOgNuLiABIQFdBXMBNwYoBm8uIiwiAXEFVwFpAmbsg4ggAVMCRSJd",
+        "f1": "f1.WyIyMDI2LTEyLTEwIiwiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIjEiLDAsMSwyLDIwLDE1LDIsMzUsMzBd"
+      }
+    },
+    {
+      "name": "truncated-week-0",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "작게 시작하기 좋은 날",
+        "summary": "작게 시작하기 좋은 날",
+        "mascot": "1",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "생각하던 일을 현실에서 처음 시험해 보기 좋아요. 큰 약속을 먼저 잡으면 시작이 부담스러울 수 있으니, 부담 없이 바꿀 수 있는 단계에서 감을 잡아 보세요.",
+        "todayAdvice": "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+        "todayCaution": "새 일을 여러 개 한꺼번에 시작하기",
+        "week": "작게 시작하기 좋은 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+        "weekAdvice": "새 사람과 가볍게 가까워지기 쉬운 날이에요. 관계의 진도를 생각하기보다 대화를 시작할 계기를 만들어 보세요. 함께 해 본 적 없는 작은 활동 하나를 제안해 보세요. 가까운 곳을 잠깐 걷는 정도면 충분해요.",
+        "weekCaution": "기존 일정은 그대로 두고 새 계획만 늘리기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyekeqyjCDsi5zsnpHtlZjquLAg7KKL7J2AIOuCoCIsInN1bW1hcnkiOiLsnpHqsowg7Iuc7J6R7ZWY6riwIOyii-ydgCDrgqAiLCJtYXNjb3QiOiIxIiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuyDneqwge2VmOuNmCDsnbzsnYQg7ZiE7Iuk7JeQ7IScIOyymOydjCDsi5ztl5jtlbQg67O06riwIOyii-yVhOyalC4g7YGwIOyVveyGjeydhCDrqLzsoIAg7J6h7Jy866m0IOyLnOyekeydtCDrtoDri7TsiqTrn6zsmrgg7IiYIOyeiOycvOuLiCwg67aA64u0IOyXhuydtCDrsJTqv4Ag7IiYIOyeiOuKlCDri6jqs4Tsl5DshJwg6rCQ7J2EIOyeoeyVhCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLrr7jrpIQg65GUIOydvCDtlZjrgpjsl5Ag7YOA7J2066i466W8IDE167aEIOunnuy2lOyEuOyalC4g6re4IOyLnOqwhOyXlCDsnpDro4wg7ZWcIOqwnCDssL7quLDsspjrn7wg67CU66GcIOuBneuCvCDsiJgg7J6I64qUIOqyg-u2gO2EsCDtlbQg67O07IS47JqULiIsInRvZGF5Q2F1dGlvbiI6IuyDiCDsnbzsnYQg7Jes65-sIOqwnCDtlZzqurzrsojsl5Ag7Iuc7J6R7ZWY6riwIiwid2VlayI6IuyekeqyjCDsi5zsnpHtlZjquLAg7KKL7J2AIO2VnCDso7wiLCJ3ZWVrRGF0ZXMiOiIxMuyblDfsnbwgfiAxMuyblDEz7J28Iiwid2Vla1N1bW1hcnkiOiLrr7jrpIQg65GUIOydvCDtlZjrgpjsl5Ag7YOA7J2066i466W8IDE167aEIOunnuy2lOyEuOyalC4g6re4IOyLnOqwhOyXlCDsnpDro4wg7ZWcIOqwnCDssL7quLDsspjrn7wg67CU66GcIOuBneuCvCDsiJgg7J6I64qUIOqyg-u2gO2EsCDtlbQg67O07IS47JqULiIsIndlZWtBZHZpY2UiOiLsg4gg7IKs656M6rO8IOqwgOuzjeqyjCDqsIDquYzsm4zsp4DquLAg7Ims7Jq0IOuCoOydtOyXkOyalC4g6rSA6rOE7J2YIOynhOuPhOulvCDsg53qsIHtlZjquLDrs7Tri6Qg64yA7ZmU66W8IOyLnOyeke2VoCDqs4TquLDrpbwg66eM65Ok7Ja0IOuztOyEuOyalC4g7ZWo6ruYIO2VtCDrs7gg7KCBIOyXhuuKlCDsnpHsnYAg7Zmc64-ZIO2VmOuCmOulvCDsoJzslYjtlbQg67O07IS47JqULiDqsIDquYzsmrQg6rOz7J2EIOyeoOq5kCDqsbfripQg7KCV64-E66m0IOy2qeu2hO2VtOyalC4iLCJ3ZWVrQ2F1dGlvbiI6Iuq4sOyhtCDsnbzsoJXsnYAg6re464yA66GcIOuRkOqzoCDsg4gg6rOE7ZqN66eMIOuKmOumrOq4sCJ9",
+        "r1": "r1.WyJwZXJzb25hbCIsIgVvBGAGQuuCoCIsIgVvBGAGQuuCoCIsIjEiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIENgVRBz8GbgRmA2kGPy4g7YGwIAR0Az8FeQReA3XsiJggBWYsIANzBSUDVeyImCAFYQJQATEFdwNuLiIsIgNP65GUIOydvCAHKwZ0MTXrtoQgAzouIOq3uCAEWAVr7ZWcIOqwnCAGaANZAX3siJggBWEBPe2VtCADbi4iLCLsg4ggBVEFKeqwnCAHMQRfIiwiBW8EYAZC7ZWcIOyjvCIsIjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCIDT-uRlCDsnbwgBysGdDE167aEIAM6LiDqt7ggBFgFa-2VnCDqsJwgBmgDWQF97IiYIAVhAT3tlbQgA24uIiwi7IOIIAQmAScBIwROAikuIAFjBlYENAJgBGQBTQMtA24uIAc57ZW0IOuzuCDsoIEgBH4FcQdLBykGOgNuLiABIQFdBXMBNwYoBm8uIiwiAXEFVwFpAmbsg4ggAVMCRSJd"
+      }
+    },
+    {
+      "name": "summary-only-1",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "대화가 일을 풀어 주는 날",
+        "summary": "머릿속으로 짐작해 온 일이 있다면, 말을 꺼냈을 때 의외로 쉽게 정리될 수 있어요. 여러 의견이 나오면 먼저 상대가 중요하게 여기는 지점 한 가지를 확인해 보세요.",
+        "mascot": "2",
+        "score": 0
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuMgO2ZlOqwgCDsnbzsnYQg7ZKA7Ja0IOyjvOuKlCDrgqAiLCJzdW1tYXJ5Ijoi66i466a_7IaN7Jy866GcIOynkOyeke2VtCDsmKgg7J287J20IOyeiOuLpOuptCwg66eQ7J2EIOq6vOuDiOydhCDrlYwg7J2Y7Jm466GcIOyJveqyjCDsoJXrpqzrkKAg7IiYIOyeiOyWtOyalC4g7Jes65-sIOydmOqyrOydtCDrgpjsmKTrqbQg66i87KCAIOyDgeuMgOqwgCDspJHsmpTtlZjqsowg7Jes6riw64qUIOyngOygkCDtlZwg6rCA7KeA66W8IO2ZleyduO2VtCDrs7TshLjsmpQuIiwibWFzY290IjoiMiIsInNjb3JlIjowfQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgJcBVEGfAZE64KgIiwiAz0GXOyYqCAFUwViLCADMQF365WMIAVDBFIGKuyImCAFZC4gBSkFQQIoAz8ELgZOBScGVO2VnCABLQdHA24uIiwiMiIsbnVsbCwwXQ"
+      }
+    },
+    {
+      "name": "full-week-1",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "대화가 일을 풀어 주는 날",
+        "summary": "대화가 일을 풀어 주는 날",
+        "mascot": "2",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "머릿속으로 짐작해 온 일이 있다면, 말을 꺼냈을 때 의외로 쉽게 정리될 수 있어요. 여러 의견이 나오면 먼저 상대가 중요하게 여기는 지점 한 가지를 확인해 보세요.",
+        "todayAdvice": "오늘 중요한 대화 한 번에서 “어떤 결과를 원해?”라고 묻고, 들은 답을 짧게 되짚어 보세요.",
+        "todayCaution": "답장 속도나 짧은 말투만 보고 상대 마음을 단정하기",
+        "week": "대화가 일을 풀어 주는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "오늘 중요한 대화 한 번에서 “어떤 결과를 원해?”라고 묻고, 들은 답을 짧게 되짚어 보세요.",
+        "weekAdvice": "마음을 짐작으로 읽기 어려운 날이에요. 궁금한 점을 부드럽게 질문하면 말투만 보고 오해할 일을 줄일 수 있어요. 서운했던 일이 있으면 “나는 그때 이렇게 느꼈어”라고 내 감정을 먼저 말해 보세요.",
+        "weekCaution": "불편한 부탁이나 서운함을 끝까지 말하지 않고 넘기기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuMgO2ZlOqwgCDsnbzsnYQg7ZKA7Ja0IOyjvOuKlCDrgqAiLCJzdW1tYXJ5Ijoi64yA7ZmU6rCAIOydvOydhCDtkoDslrQg7KO864qUIOuCoCIsIm1hc2NvdCI6IjIiLCJzY29yZSI6MCwiZGF5IjoiMjAyNi0xMi0xMCIsInRvZGF5Ijoi66i466a_7IaN7Jy866GcIOynkOyeke2VtCDsmKgg7J287J20IOyeiOuLpOuptCwg66eQ7J2EIOq6vOuDiOydhCDrlYwg7J2Y7Jm466GcIOyJveqyjCDsoJXrpqzrkKAg7IiYIOyeiOyWtOyalC4g7Jes65-sIOydmOqyrOydtCDrgpjsmKTrqbQg66i87KCAIOyDgeuMgOqwgCDspJHsmpTtlZjqsowg7Jes6riw64qUIOyngOygkCDtlZwg6rCA7KeA66W8IO2ZleyduO2VtCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLsmKTripgg7KSR7JqU7ZWcIOuMgO2ZlCDtlZwg67KI7JeQ7IScIOKAnOyWtOuWpCDqsrDqs7zrpbwg7JuQ7ZW0P-KAneudvOqzoCDrrLvqs6AsIOuTpOydgCDri7XsnYQg7Ken6rKMIOuQmOynmuyWtCDrs7TshLjsmpQuIiwidG9kYXlDYXV0aW9uIjoi64u17J6lIOyGjeuPhOuCmCDsp6fsnYAg66eQ7Yis66eMIOuztOqzoCDsg4HrjIAg66eI7J2M7J2EIOuLqOygle2VmOq4sCIsIndlZWsiOiLrjIDtmZTqsIAg7J287J2EIO2SgOyWtCDso7zripQg7ZWcIOyjvCIsIndlZWtEYXRlcyI6IjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCJ3ZWVrU3VtbWFyeSI6IuyYpOuKmCDspJHsmpTtlZwg64yA7ZmUIO2VnCDrsojsl5DshJwg4oCc7Ja065akIOqysOqzvOulvCDsm5DtlbQ_4oCd65286rOgIOusu-qzoCwg65Ok7J2AIOuLteydhCDsp6fqsowg65CY7Kea7Ja0IOuztOyEuOyalC4iLCJ3ZWVrQWR2aWNlIjoi66eI7J2M7J2EIOynkOyekeycvOuhnCDsnb3quLAg7Ja066Ck7Jq0IOuCoOydtOyXkOyalC4g6raB6riI7ZWcIOygkOydhCDrtoDrk5zrn73qsowg7KeI66y47ZWY66m0IOunkO2IrOunjCDrs7Tqs6Ag7Jik7ZW07ZWgIOydvOydhCDspITsnbwg7IiYIOyeiOyWtOyalC4g7ISc7Jq07ZaI642YIOydvOydtCDsnojsnLzrqbQg4oCc64KY64qUIOq3uOuVjCDsnbTroIfqsowg64qQ6ryI7Ja04oCd65286rOgIOuCtCDqsJDsoJXsnYQg66i87KCAIOunkO2VtCDrs7TshLjsmpQuIiwid2Vla0NhdXRpb24iOiLrtojtjrjtlZwg67aA7YOB7J2064KYIOyEnOyatO2VqOydhCDrgZ3quYzsp4Ag66eQ7ZWY7KeAIOyViuqzoCDrhJjquLDquLAifQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgJcBVEGfAZE64KgIiwiAlwFUQZ8BkTrgqAiLCIyIixudWxsLDAsbnVsbCxudWxsLCIyMDI2LTEyLTEwIiwiAz0GXOyYqCAFUwViLCADMQF365WMIAVDBFIGKuyImCAFZC4gBSkFQQIoAz8ELgZOBScGVO2VnCABLQdHA24uIiwiBTcGUAJa7ZWcIANj4oCcBHoBPwU8P-KAnQJ8A0gsIAJ0AlQGYgJkA24uIiwiAlYESAZkAzMDZwQsAykCUSIsIgJcBVEGfAZE7ZWcIOyjvCIsIjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCIFNwZQAlrtlZwgA2PigJwEegE_BTw_4oCdAnwDSCwgAnQCVAZiAmQDbi4iLCIDKQZaBV8EfAIpLiABZwYmA3cGWAMzA2cFOQVRBkzsiJggBWQuIARABVMFaeKAnAIkAWsFRQJD4oCdAnzrgrQgATMDPwM3A24uIiwiA30DeQQ-AXkDNQRsAjkiXQ",
+        "f1": "f1.WyIyMDI2LTEyLTEwIiwiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIjIiLDMsNCw1LDIyLDE2LDUsMzYsMzFd"
+      }
+    },
+    {
+      "name": "truncated-week-1",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "대화가 일을 풀어 주는 날",
+        "summary": "대화가 일을 풀어 주는 날",
+        "mascot": "2",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "머릿속으로 짐작해 온 일이 있다면, 말을 꺼냈을 때 의외로 쉽게 정리될 수 있어요. 여러 의견이 나오면 먼저 상대가 중요하게 여기는 지점 한 가지를 확인해 보세요.",
+        "todayAdvice": "오늘 중요한 대화 한 번에서 “어떤 결과를 원해?”라고 묻고, 들은 답을 짧게 되짚어 보세요.",
+        "todayCaution": "답장 속도나 짧은 말투만 보고 상대 마음을 단정하기",
+        "week": "대화가 일을 풀어 주는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "오늘 중요한 대화 한 번에서 “어떤 결과를 원해?”라고 묻고, 들은 답을 짧게 되짚어 보세요.",
+        "weekAdvice": "마음을 짐작으로 읽기 어려운 날이에요. 궁금한 점을 부드럽게 질문하면 말투만 보고 오해할 일을 줄일 수 있어요. 서운했던 일이 있으면 “나는 그때 이렇게 느꼈어”라고 내 감정을 먼저 말해 보세요.",
+        "weekCaution": "불편한 부탁이나 서운함을 끝까지 말하지 않고 넘기기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuMgO2ZlOqwgCDsnbzsnYQg7ZKA7Ja0IOyjvOuKlCDrgqAiLCJzdW1tYXJ5Ijoi64yA7ZmU6rCAIOydvOydhCDtkoDslrQg7KO864qUIOuCoCIsIm1hc2NvdCI6IjIiLCJzY29yZSI6MCwiZGF5IjoiMjAyNi0xMi0xMCIsInRvZGF5Ijoi66i466a_7IaN7Jy866GcIOynkOyeke2VtCDsmKgg7J287J20IOyeiOuLpOuptCwg66eQ7J2EIOq6vOuDiOydhCDrlYwg7J2Y7Jm466GcIOyJveqyjCDsoJXrpqzrkKAg7IiYIOyeiOyWtOyalC4g7Jes65-sIOydmOqyrOydtCDrgpjsmKTrqbQg66i87KCAIOyDgeuMgOqwgCDspJHsmpTtlZjqsowg7Jes6riw64qUIOyngOygkCDtlZwg6rCA7KeA66W8IO2ZleyduO2VtCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLsmKTripgg7KSR7JqU7ZWcIOuMgO2ZlCDtlZwg67KI7JeQ7IScIOKAnOyWtOuWpCDqsrDqs7zrpbwg7JuQ7ZW0P-KAneudvOqzoCDrrLvqs6AsIOuTpOydgCDri7XsnYQg7Ken6rKMIOuQmOynmuyWtCDrs7TshLjsmpQuIiwidG9kYXlDYXV0aW9uIjoi64u17J6lIOyGjeuPhOuCmCDsp6fsnYAg66eQ7Yis66eMIOuztOqzoCDsg4HrjIAg66eI7J2M7J2EIOuLqOygle2VmOq4sCIsIndlZWsiOiLrjIDtmZTqsIAg7J287J2EIO2SgOyWtCDso7zripQg7ZWcIOyjvCIsIndlZWtEYXRlcyI6IjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCJ3ZWVrU3VtbWFyeSI6IuyYpOuKmCDspJHsmpTtlZwg64yA7ZmUIO2VnCDrsojsl5DshJwg4oCc7Ja065akIOqysOqzvOulvCDsm5DtlbQ_4oCd65286rOgIOusu-qzoCwg65Ok7J2AIOuLteydhCDsp6fqsowg65CY7Kea7Ja0IOuztOyEuOyalC4iLCJ3ZWVrQWR2aWNlIjoi66eI7J2M7J2EIOynkOyekeycvOuhnCDsnb3quLAg7Ja066Ck7Jq0IOuCoOydtOyXkOyalC4g6raB6riI7ZWcIOygkOydhCDrtoDrk5zrn73qsowg7KeI66y47ZWY66m0IOunkO2IrOunjCDrs7Tqs6Ag7Jik7ZW07ZWgIOydvOydhCDspITsnbwg7IiYIOyeiOyWtOyalC4g7ISc7Jq07ZaI642YIOydvOydtCDsnojsnLzrqbQg4oCc64KY64qUIOq3uOuVjCDsnbTroIfqsowg64qQ6ryI7Ja04oCd65286rOgIOuCtCDqsJDsoJXsnYQg66i87KCAIOunkO2VtCDrs7TshLjsmpQuIiwid2Vla0NhdXRpb24iOiLrtojtjrjtlZwg67aA7YOB7J2064KYIOyEnOyatO2VqOydhCDrgZ3quYzsp4Ag66eQ7ZWY7KeAIOyViuqzoCDrhJjquLDquLAifQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgJcBVEGfAZE64KgIiwiAlwFUQZ8BkTrgqAiLCIyIixudWxsLDAsbnVsbCxudWxsLCIyMDI2LTEyLTEwIiwiAz0GXOyYqCAFUwViLCADMQF365WMIAVDBFIGKuyImCAFZC4gBSkFQQIoAz8ELgZOBScGVO2VnCABLQdHA24uIiwiBTcGUAJa7ZWcIANj4oCcBHoBPwU8P-KAnQJ8A0gsIAJ0AlQGYgJkA24uIiwiAlYESAZkAzMDZwQsAykCUSIsIgJcBVEGfAZE7ZWcIOyjvCIsIjEy7JuUN-ydvCB-IDEy7JuUMTPsnbwiLCIFNwZQAlrtlZwgA2PigJwEegE_BTw_4oCdAnwDSCwgAnQCVAZiAmQDbi4iLCIDKQZaBV8EfAIpLiABZwYmA3cGWAMzA2cFOQVRBkzsiJggBWQuIARABVMFaeKAnAIkAWsFRQJD4oCdAnzrgrQgATMDPwM3A24uIiwiA30DeQQ-AXkDNQRsAjkiXQ"
+      }
+    },
+    {
+      "name": "summary-only-2",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "밀린 일을 정리하기 좋은 날",
+        "summary": "해야 할 일을 계속 떠올리느라 집중이 흐트러질 수 있어요. 이미 시작한 일 가운데 끝이 보이는 것부터 마무리하면 일정이 한결 가벼워져요.",
+        "mascot": "3",
+        "score": 0
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuwgOumsCDsnbzsnYQg7KCV66as7ZWY6riwIOyii-ydgCDrgqAiLCJzdW1tYXJ5Ijoi7ZW07JW8IO2VoCDsnbzsnYQg6rOE7IaNIOuWoOyYrOumrOuKkOudvCDsp5HspJHsnbQg7Z2Q7Yq465-s7KeIIOyImCDsnojslrTsmpQuIOydtOuvuCDsi5zsnpHtlZwg7J28IOqwgOyatOuNsCDrgZ3snbQg67O07J2064qUIOqyg-u2gO2EsCDrp4jrrLTrpqztlZjrqbQg7J287KCV7J20IO2VnOqysCDqsIDrsrzsm4zsoLjsmpQuIiwibWFzY290IjoiMyIsInNjb3JlIjowfQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgNTBVEGLgZC64KgIiwiBz3tlaAgBVEBTwJ4Bl4HT-yImCAFZC4gBUcEYuydvCABKQIgA3EBPQMlBVsHLwEkLiIsIjMiLG51bGwsMF0"
+      }
+    },
+    {
+      "name": "full-week-2",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "밀린 일을 정리하기 좋은 날",
+        "summary": "밀린 일을 정리하기 좋은 날",
+        "mascot": "3",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "해야 할 일을 계속 떠올리느라 집중이 흐트러질 수 있어요. 이미 시작한 일 가운데 끝이 보이는 것부터 마무리하면 일정이 한결 가벼워져요.",
+        "todayAdvice": "종이에 ‘오늘 마무리’와 ‘내일 이후’를 나눠 적고, 오늘 끝낼 항목을 한 가지 고르세요.",
+        "todayCaution": "눈에 띄는 작은 일부터 처리하다 중요한 마감을 놓치기",
+        "week": "밀린 일을 정리하기 좋은 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "종이에 ‘오늘 마무리’와 ‘내일 이후’를 나눠 적고, 오늘 끝낼 항목을 한 가지 고르세요.",
+        "weekAdvice": "마음속에 남은 관계를 정리하고 지금 원하는 관계를 생각해 보기 좋아요. 급하게 결론을 내릴 필요는 없어요. 미뤄 둔 약속 중 둘 다 원하는 것 하나를 골라 날짜를 정해 보세요.",
+        "weekCaution": "마감 확인을 주말까지 몰아두기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuwgOumsCDsnbzsnYQg7KCV66as7ZWY6riwIOyii-ydgCDrgqAiLCJzdW1tYXJ5Ijoi67CA66awIOydvOydhCDsoJXrpqztlZjquLAg7KKL7J2AIOuCoCIsIm1hc2NvdCI6IjMiLCJzY29yZSI6MCwiZGF5IjoiMjAyNi0xMi0xMCIsInRvZGF5Ijoi7ZW07JW8IO2VoCDsnbzsnYQg6rOE7IaNIOuWoOyYrOumrOuKkOudvCDsp5HspJHsnbQg7Z2Q7Yq465-s7KeIIOyImCDsnojslrTsmpQuIOydtOuvuCDsi5zsnpHtlZwg7J28IOqwgOyatOuNsCDrgZ3snbQg67O07J2064qUIOqyg-u2gO2EsCDrp4jrrLTrpqztlZjrqbQg7J287KCV7J20IO2VnOqysCDqsIDrsrzsm4zsoLjsmpQuIiwidG9kYXlBZHZpY2UiOiLsooXsnbTsl5Ag4oCY7Jik64qYIOuniOustOumrOKAmeyZgCDigJjrgrTsnbwg7J207ZuE4oCZ66W8IOuCmOuIoCDsoIHqs6AsIOyYpOuKmCDrgZ3rgrwg7ZWt66qp7J2EIO2VnCDqsIDsp4Ag6rOg66W07IS47JqULiIsInRvZGF5Q2F1dGlvbiI6IuuIiOyXkCDrnYTripQg7J6R7J2AIOydvOu2gO2EsCDsspjrpqztlZjri6Qg7KSR7JqU7ZWcIOuniOqwkOydhCDrhpPsuZjquLAiLCJ3ZWVrIjoi67CA66awIOydvOydhCDsoJXrpqztlZjquLAg7KKL7J2AIO2VnCDso7wiLCJ3ZWVrRGF0ZXMiOiIxMuyblDfsnbwgfiAxMuyblDEz7J28Iiwid2Vla1N1bW1hcnkiOiLsooXsnbTsl5Ag4oCY7Jik64qYIOuniOustOumrOKAmeyZgCDigJjrgrTsnbwg7J207ZuE4oCZ66W8IOuCmOuIoCDsoIHqs6AsIOyYpOuKmCDrgZ3rgrwg7ZWt66qp7J2EIO2VnCDqsIDsp4Ag6rOg66W07IS47JqULiIsIndlZWtBZHZpY2UiOiLrp4jsnYzsho3sl5Ag64Ko7J2AIOq0gOqzhOulvCDsoJXrpqztlZjqs6Ag7KeA6riIIOybkO2VmOuKlCDqtIDqs4Trpbwg7IOd6rCB7ZW0IOuztOq4sCDsoovslYTsmpQuIOq4ie2VmOqyjCDqsrDroaDsnYQg64K066a0IO2VhOyalOuKlCDsl4bslrTsmpQuIOuvuOukhCDrkZQg7JW97IaNIOykkSDrkZgg64ukIOybkO2VmOuKlCDqsoMg7ZWY64KY66W8IOqzqOudvCDrgqDsp5zrpbwg7KCV7ZW0IOuztOyEuOyalC4iLCJ3ZWVrQ2F1dGlvbiI6IuuniOqwkCDtmZXsnbjsnYQg7KO866eQ6rmM7KeAIOuqsOyVhOuRkOq4sCJ9",
+        "r1": "r1.WyJwZXJzb25hbCIsIgNTBVEGLgZC64KgIiwiA1MFUQYuBkLrgqAiLCIzIixudWxsLDAsbnVsbCxudWxsLCIyMDI2LTEyLTEwIiwiBz3tlaAgBVEBTwJ4Bl4HT-yImCAFZC4gBUcEYuydvCABKQIgA3EBPQMlBVsHLwEkLiIsIgY-4oCYBTcDIuKAmeyZgCDigJgCNgVI4oCZ66W8IAIiBXwsIAU3AX0HO-2VnCABKwFWLiIsIgJCAnoFcQVPBmwGUAMhAj8iLCIDUwVRBi4GQu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiBj7igJgFNwMi4oCZ7JmAIOKAmAI2BUjigJnrpbwgAiIFfCwgBTcBfQc77ZWcIAErAVYuIiwiAycCMAFhBiwGUgU7AWEEOANpBj8uIAFtAUECNAcjBSAuIANP65GUIARw7KSRIOuRmCDri6QgBTvqsoMgBykBWwIsBjYDbi4iLCICfgdDBkYDQiJd",
+        "f1": "f1.WyIyMDI2LTEyLTEwIiwiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIjMiLDYsNyw4LDI0LDE3LDgsMzcsMzJd"
+      }
+    },
+    {
+      "name": "truncated-week-2",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "밀린 일을 정리하기 좋은 날",
+        "summary": "밀린 일을 정리하기 좋은 날",
+        "mascot": "3",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "해야 할 일을 계속 떠올리느라 집중이 흐트러질 수 있어요. 이미 시작한 일 가운데 끝이 보이는 것부터 마무리하면 일정이 한결 가벼워져요.",
+        "todayAdvice": "종이에 ‘오늘 마무리’와 ‘내일 이후’를 나눠 적고, 오늘 끝낼 항목을 한 가지 고르세요.",
+        "todayCaution": "눈에 띄는 작은 일부터 처리하다 중요한 마감을 놓치기",
+        "week": "밀린 일을 정리하기 좋은 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "종이에 ‘오늘 마무리’와 ‘내일 이후’를 나눠 적고, 오늘 끝낼 항목을 한 가지 고르세요.",
+        "weekAdvice": "마음속에 남은 관계를 정리하고 지금 원하는 관계를 생각해 보기 좋아요. 급하게 결론을 내릴 필요는 없어요. 미뤄 둔 약속 중 둘 다 원하는 것 하나를 골라 날짜를 정해 보세요.",
+        "weekCaution": "마감 확인을 주말까지 몰아두기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuwgOumsCDsnbzsnYQg7KCV66as7ZWY6riwIOyii-ydgCDrgqAiLCJzdW1tYXJ5Ijoi67CA66awIOydvOydhCDsoJXrpqztlZjquLAg7KKL7J2AIOuCoCIsIm1hc2NvdCI6IjMiLCJzY29yZSI6MCwiZGF5IjoiMjAyNi0xMi0xMCIsInRvZGF5Ijoi7ZW07JW8IO2VoCDsnbzsnYQg6rOE7IaNIOuWoOyYrOumrOuKkOudvCDsp5HspJHsnbQg7Z2Q7Yq465-s7KeIIOyImCDsnojslrTsmpQuIOydtOuvuCDsi5zsnpHtlZwg7J28IOqwgOyatOuNsCDrgZ3snbQg67O07J2064qUIOqyg-u2gO2EsCDrp4jrrLTrpqztlZjrqbQg7J287KCV7J20IO2VnOqysCDqsIDrsrzsm4zsoLjsmpQuIiwidG9kYXlBZHZpY2UiOiLsooXsnbTsl5Ag4oCY7Jik64qYIOuniOustOumrOKAmeyZgCDigJjrgrTsnbwg7J207ZuE4oCZ66W8IOuCmOuIoCDsoIHqs6AsIOyYpOuKmCDrgZ3rgrwg7ZWt66qp7J2EIO2VnCDqsIDsp4Ag6rOg66W07IS47JqULiIsInRvZGF5Q2F1dGlvbiI6IuuIiOyXkCDrnYTripQg7J6R7J2AIOydvOu2gO2EsCDsspjrpqztlZjri6Qg7KSR7JqU7ZWcIOuniOqwkOydhCDrhpPsuZjquLAiLCJ3ZWVrIjoi67CA66awIOydvOydhCDsoJXrpqztlZjquLAg7KKL7J2AIO2VnCDso7wiLCJ3ZWVrRGF0ZXMiOiIxMuyblDfsnbwgfiAxMuyblDEz7J28Iiwid2Vla1N1bW1hcnkiOiLsooXsnbTsl5Ag4oCY7Jik64qYIOuniOustOumrOKAmeyZgCDigJjrgrTsnbwg7J207ZuE4oCZ66W8IOuCmOuIoCDsoIHqs6AsIOyYpOuKmCDrgZ3rgrwg7ZWt66qp7J2EIO2VnCDqsIDsp4Ag6rOg66W07IS47JqULiIsIndlZWtBZHZpY2UiOiLrp4jsnYzsho3sl5Ag64Ko7J2AIOq0gOqzhOulvCDsoJXrpqztlZjqs6Ag7KeA6riIIOybkO2VmOuKlCDqtIDqs4Trpbwg7IOd6rCB7ZW0IOuztOq4sCDsoovslYTsmpQuIOq4ie2VmOqyjCDqsrDroaDsnYQg64K066a0IO2VhOyalOuKlCDsl4bslrTsmpQuIOuvuOukhCDrkZQg7JW97IaNIOykkSDrkZgg64ukIOybkO2VmOuKlCDqsoMg7ZWY64KY66W8IOqzqOudvCDrgqDsp5zrpbwg7KCV7ZW0IOuztOyEuOyalC4iLCJ3ZWVrQ2F1dGlvbiI6IuuniOqwkCDtmZXsnbjsnYQg7KO866eQ6rmM7KeAIOuqsOyVhOuRkOq4sCJ9",
+        "r1": "r1.WyJwZXJzb25hbCIsIgNTBVEGLgZC64KgIiwiA1MFUQYuBkLrgqAiLCIzIixudWxsLDAsbnVsbCxudWxsLCIyMDI2LTEyLTEwIiwiBz3tlaAgBVEBTwJ4Bl4HT-yImCAFZC4gBUcEYuydvCABKQIgA3EBPQMlBVsHLwEkLiIsIgY-4oCYBTcDIuKAmeyZgCDigJgCNgVI4oCZ66W8IAIiBXwsIAU3AX0HO-2VnCABKwFWLiIsIgJCAnoFcQVPBmwGUAMhAj8iLCIDUwVRBi4GQu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiBj7igJgFNwMi4oCZ7JmAIOKAmAI2BUjigJnrpbwgAiIFfCwgBTcBfQc77ZWcIAErAVYuIiwiAycCMAFhBiwGUgU7AWEEOANpBj8uIAFtAUECNAcjBSAuIANP65GUIARw7KSRIOuRmCDri6QgBTvqsoMgBykBWwIsBjYDbi4iLCICfgdDBkYDQiJd"
+      }
+    },
+    {
+      "name": "summary-only-3",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "나만의 기준을 세우는 날",
+        "summary": "선택지를 늘리다 보면 작은 결정에도 시간이 들어요. 중요한 조건을 먼저 정하면 주변 의견을 들어도 내 생각을 정리하기 쉬워요.",
+        "mascot": "4",
+        "score": 0
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuCmOunjOydmCDquLDspIDsnYQg7IS47Jqw64qUIOuCoCIsInN1bW1hcnkiOiLshKDtg53sp4Drpbwg64qY66as64ukIOuztOuptCDsnpHsnYAg6rKw7KCV7JeQ64-EIOyLnOqwhOydtCDrk6TslrTsmpQuIOykkeyalO2VnCDsobDqsbTsnYQg66i87KCAIOygle2VmOuptCDso7zrs4Ag7J2Y6rKs7J2EIOuTpOyWtOuPhCDrgrQg7IOd6rCB7J2EIOygleumrO2VmOq4sCDsiazsm4zsmpQuIiwibWFzY290IjoiNCIsInNjb3JlIjowfQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgImAXMERuuCoCIsIgRCAkgDbQVxAUMEXAJxLiAGUAY8Az8GMgZIBT8CcOuCtCAEMgYuBE8uIiwiNCIsbnVsbCwwXQ"
+      }
+    },
+    {
+      "name": "full-week-3",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "나만의 기준을 세우는 날",
+        "summary": "나만의 기준을 세우는 날",
+        "mascot": "4",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "선택지를 늘리다 보면 작은 결정에도 시간이 들어요. 중요한 조건을 먼저 정하면 주변 의견을 들어도 내 생각을 정리하기 쉬워요.",
+        "todayAdvice": "결정이 필요한 일 하나에 조건을 두 개 적으세요. 둘 다 맞는 첫 번째 선택지를 다시 살펴보세요.",
+        "todayCaution": "할인이나 마감 문구에 쫓겨 필요 없는 물건을 결제하기",
+        "week": "나만의 기준을 세우는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "결정이 필요한 일 하나에 조건을 두 개 적으세요. 둘 다 맞는 첫 번째 선택지를 다시 살펴보세요.",
+        "weekAdvice": "서로의 경계와 원하는 속도를 확인하기 좋은 날이에요. 약속을 잡을 때 상대가 제안할 여지도 남겨 보세요. 일정이나 연락 빈도에 기대가 다르다면, 각자 편한 방식부터 말해 보세요.",
+        "weekCaution": "예산이나 역할을 구체적으로 정하지 않은 채 공동 계획 확정하기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuCmOunjOydmCDquLDspIDsnYQg7IS47Jqw64qUIOuCoCIsInN1bW1hcnkiOiLrgpjrp4zsnZgg6riw7KSA7J2EIOyEuOyasOuKlCDrgqAiLCJtYXNjb3QiOiI0Iiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuyEoO2DneyngOulvCDripjrpqzri6Qg67O066m0IOyekeydgCDqsrDsoJXsl5Drj4Qg7Iuc6rCE7J20IOuTpOyWtOyalC4g7KSR7JqU7ZWcIOyhsOqxtOydhCDrqLzsoIAg7KCV7ZWY66m0IOyjvOuzgCDsnZjqsqzsnYQg65Ok7Ja064-EIOuCtCDsg53qsIHsnYQg7KCV66as7ZWY6riwIOyJrOybjOyalC4iLCJ0b2RheUFkdmljZSI6IuqysOygleydtCDtlYTsmpTtlZwg7J28IO2VmOuCmOyXkCDsobDqsbTsnYQg65GQIOqwnCDsoIHsnLzshLjsmpQuIOuRmCDri6Qg66ee64qUIOyyqyDrsojsp7gg7ISg7YOd7KeA66W8IOuLpOyLnCDsgrTtjrTrs7TshLjsmpQuIiwidG9kYXlDYXV0aW9uIjoi7ZWg7J247J2064KYIOuniOqwkCDrrLjqtazsl5Ag7KuT6rKoIO2VhOyalCDsl4bripQg66y86rG07J2EIOqysOygnO2VmOq4sCIsIndlZWsiOiLrgpjrp4zsnZgg6riw7KSA7J2EIOyEuOyasOuKlCDtlZwg7KO8Iiwid2Vla0RhdGVzIjoiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIndlZWtTdW1tYXJ5Ijoi6rKw7KCV7J20IO2VhOyalO2VnCDsnbwg7ZWY64KY7JeQIOyhsOqxtOydhCDrkZAg6rCcIOyggeycvOyEuOyalC4g65GYIOuLpCDrp57ripQg7LKrIOuyiOynuCDshKDtg53sp4Drpbwg64uk7IucIOyCtO2OtOuztOyEuOyalC4iLCJ3ZWVrQWR2aWNlIjoi7ISc66Gc7J2YIOqyveqzhOyZgCDsm5DtlZjripQg7IaN64-E66W8IO2ZleyduO2VmOq4sCDsoovsnYAg64Kg7J207JeQ7JqULiDslb3sho3snYQg7J6h7J2EIOuVjCDsg4HrjIDqsIAg7KCc7JWI7ZWgIOyXrOyngOuPhCDrgqjqsqgg67O07IS47JqULiDsnbzsoJXsnbTrgpgg7Jew6529IOu5iOuPhOyXkCDquLDrjIDqsIAg64uk66W064uk66m0LCDqsIHsnpAg7Y647ZWcIOuwqeyLneu2gO2EsCDrp5DtlbQg67O07IS47JqULiIsIndlZWtDYXV0aW9uIjoi7JiI7IKw7J2064KYIOyXre2VoOydhCDqtazssrTsoIHsnLzroZwg7KCV7ZWY7KeAIOyViuydgCDssYQg6rO164-ZIOqzhO2ajSDtmZXsoJXtlZjquLAifQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgImAXMERuuCoCIsIgImAXMERuuCoCIsIjQiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIEQgJIA20FcQFDBFwCcS4gBlAGPAM_BjIGSAU_AnDrgrQgBDIGLgRPLiIsIgFHByXsnbwgBysGPOuRkCDqsJwgBX4uIOuRmCDri6QgAznssqsgA2UEQgJMBCkuIiwiBzUCfgNHBmYHIQR-A0sBSCIsIgImAXMERu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiAUcHJeydvCAHKwY865GQIOqwnCAFfi4g65GYIOuLpCADOeyyqyADZQRCAkwEKS4iLCIEPAFLBTsESgdFBkICKS4gBHQFe-uVjCAELgY4BS0CLgNuLiAFXQUzBCIBbwJJLCABLwZ4A18DNwNuLiIsIgU1BS8BZQY0BG7ssYQgAV8BUQdIIl0",
+        "f1": "f1.WyIyMDI2LTEyLTEwIiwiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIjQiLDksMTAsMTEsMjYsMTgsMTEsMzgsMzNd"
+      }
+    },
+    {
+      "name": "truncated-week-3",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "나만의 기준을 세우는 날",
+        "summary": "나만의 기준을 세우는 날",
+        "mascot": "4",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "선택지를 늘리다 보면 작은 결정에도 시간이 들어요. 중요한 조건을 먼저 정하면 주변 의견을 들어도 내 생각을 정리하기 쉬워요.",
+        "todayAdvice": "결정이 필요한 일 하나에 조건을 두 개 적으세요. 둘 다 맞는 첫 번째 선택지를 다시 살펴보세요.",
+        "todayCaution": "할인이나 마감 문구에 쫓겨 필요 없는 물건을 결제하기",
+        "week": "나만의 기준을 세우는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "결정이 필요한 일 하나에 조건을 두 개 적으세요. 둘 다 맞는 첫 번째 선택지를 다시 살펴보세요.",
+        "weekAdvice": "서로의 경계와 원하는 속도를 확인하기 좋은 날이에요. 약속을 잡을 때 상대가 제안할 여지도 남겨 보세요. 일정이나 연락 빈도에 기대가 다르다면, 각자 편한 방식부터 말해 보세요.",
+        "weekCaution": "예산이나 역할을 구체적으로 정하지 않은 채 공동 계획 확정하기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuuCmOunjOydmCDquLDspIDsnYQg7IS47Jqw64qUIOuCoCIsInN1bW1hcnkiOiLrgpjrp4zsnZgg6riw7KSA7J2EIOyEuOyasOuKlCDrgqAiLCJtYXNjb3QiOiI0Iiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuyEoO2DneyngOulvCDripjrpqzri6Qg67O066m0IOyekeydgCDqsrDsoJXsl5Drj4Qg7Iuc6rCE7J20IOuTpOyWtOyalC4g7KSR7JqU7ZWcIOyhsOqxtOydhCDrqLzsoIAg7KCV7ZWY66m0IOyjvOuzgCDsnZjqsqzsnYQg65Ok7Ja064-EIOuCtCDsg53qsIHsnYQg7KCV66as7ZWY6riwIOyJrOybjOyalC4iLCJ0b2RheUFkdmljZSI6IuqysOygleydtCDtlYTsmpTtlZwg7J28IO2VmOuCmOyXkCDsobDqsbTsnYQg65GQIOqwnCDsoIHsnLzshLjsmpQuIOuRmCDri6Qg66ee64qUIOyyqyDrsojsp7gg7ISg7YOd7KeA66W8IOuLpOyLnCDsgrTtjrTrs7TshLjsmpQuIiwidG9kYXlDYXV0aW9uIjoi7ZWg7J247J2064KYIOuniOqwkCDrrLjqtazsl5Ag7KuT6rKoIO2VhOyalCDsl4bripQg66y86rG07J2EIOqysOygnO2VmOq4sCIsIndlZWsiOiLrgpjrp4zsnZgg6riw7KSA7J2EIOyEuOyasOuKlCDtlZwg7KO8Iiwid2Vla0RhdGVzIjoiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIndlZWtTdW1tYXJ5Ijoi6rKw7KCV7J20IO2VhOyalO2VnCDsnbwg7ZWY64KY7JeQIOyhsOqxtOydhCDrkZAg6rCcIOyggeycvOyEuOyalC4g65GYIOuLpCDrp57ripQg7LKrIOuyiOynuCDshKDtg53sp4Drpbwg64uk7IucIOyCtO2OtOuztOyEuOyalC4iLCJ3ZWVrQWR2aWNlIjoi7ISc66Gc7J2YIOqyveqzhOyZgCDsm5DtlZjripQg7IaN64-E66W8IO2ZleyduO2VmOq4sCDsoovsnYAg64Kg7J207JeQ7JqULiDslb3sho3snYQg7J6h7J2EIOuVjCDsg4HrjIDqsIAg7KCc7JWI7ZWgIOyXrOyngOuPhCDrgqjqsqgg67O07IS47JqULiDsnbzsoJXsnbTrgpgg7Jew6529IOu5iOuPhOyXkCDquLDrjIDqsIAg64uk66W064uk66m0LCDqsIHsnpAg7Y647ZWcIOuwqeyLneu2gO2EsCDrp5DtlbQg67O07IS47JqULiIsIndlZWtDYXV0aW9uIjoi7JiI7IKw7J2064KYIOyXre2VoOydhCDqtazssrTsoIHsnLzroZwg7KCV7ZWY7KeAIOyViuydgCDssYQg6rO164-ZIOqzhO2ajSDtmZXsoJXtlZjquLAifQ",
+        "r1": "r1.WyJwZXJzb25hbCIsIgImAXMERuuCoCIsIgImAXMERuuCoCIsIjQiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIEQgJIA20FcQFDBFwCcS4gBlAGPAM_BjIGSAU_AnDrgrQgBDIGLgRPLiIsIgFHByXsnbwgBysGPOuRkCDqsJwgBX4uIOuRmCDri6QgAznssqsgA2UEQgJMBCkuIiwiBzUCfgNHBmYHIQR-A0sBSCIsIgImAXMERu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiAUcHJeydvCAHKwY865GQIOqwnCAFfi4g65GYIOuLpCADOeyyqyADZQRCAkwEKS4iLCIEPAFLBTsESgdFBkICKS4gBHQFe-uVjCAELgY4BS0CLgNuLiAFXQUzBCIBbwJJLCABLwZ4A18DNwNuLiIsIgU1BS8BZQY0BG7ssYQgAV8BUQdIIl0"
+      }
+    },
+    {
+      "name": "summary-only-4",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "속도를 잠깐 낮추는 날",
+        "summary": "일정 사이에 여유가 없으면 평소라면 가볍게 넘길 말도 크게 들릴 수 있어요. 하루 중 한 번만이라도 다음 일로 넘어가기 전에 생각을 정리할 시간을 남겨 보세요.",
+        "mascot": "5",
+        "score": 0
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyGjeuPhOulvCDsnqDquZAg64Ku7LaU64qUIOuCoCIsInN1bW1hcnkiOiLsnbzsoJUg7IKs7J207JeQIOyXrOycoOqwgCDsl4bsnLzrqbQg7Y-J7IaM652866m0IOqwgOuzjeqyjCDrhJjquLgg66eQ64-EIO2BrOqyjCDrk6TrprQg7IiYIOyeiOyWtOyalC4g7ZWY66OoIOykkSDtlZwg67KI66eM7J20652864-EIOuLpOydjCDsnbzroZwg64SY7Ja06rCA6riwIOyghOyXkCDsg53qsIHsnYQg7KCV66as7ZWgIOyLnOqwhOydhCDrgqjqsqgg67O07IS47JqULiIsIm1hc2NvdCI6IjUiLCJzY29yZSI6MH0",
+        "r1": "r1.WyJwZXJzb25hbCIsIgRKBXMCMuuCoCIsIgVVBCgFKwUjBnoBJwI8Ay8GcgJs7IiYIAVkLiAHLeykkSDtlZwgA2ECTgVLAj4GJAQyBjAEWgIuA24uIiwiNSIsbnVsbCwwXQ"
+      }
+    },
+    {
+      "name": "full-week-4",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "속도를 잠깐 낮추는 날",
+        "summary": "속도를 잠깐 낮추는 날",
+        "mascot": "5",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "일정 사이에 여유가 없으면 평소라면 가볍게 넘길 말도 크게 들릴 수 있어요. 하루 중 한 번만이라도 다음 일로 넘어가기 전에 생각을 정리할 시간을 남겨 보세요.",
+        "todayAdvice": "다음 일정 전 10분을 비워 두세요. 무엇을 더 할지 대신, 어떤 일을 내일로 미뤄도 되는지 정해 보세요.",
+        "todayCaution": "피곤한 상태에서 중요한 대화나 결정을 서두르기",
+        "week": "속도를 잠깐 낮추는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "다음 일정 전 10분을 비워 두세요. 무엇을 더 할지 대신, 어떤 일을 내일로 미뤄도 되는지 정해 보세요.",
+        "weekAdvice": "답을 빨리 받고 싶은 마음이 들면 잠깐 시간을 두는 게 좋아요. 편안한 상태에서 건네는 한마디가 길게 설명하는 것보다 자연스러울 수 있어요. 각자 쉬는 시간도 약속의 일부로 생각해 보세요. 오늘 고마웠던 일 하나를 짧게 말해 주는 것도 좋아요.",
+        "weekCaution": "회복 시간을 미루고 바쁜 일정을 연달아 잡기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyGjeuPhOulvCDsnqDquZAg64Ku7LaU64qUIOuCoCIsInN1bW1hcnkiOiLsho3rj4Trpbwg7J6g6rmQIOuCruy2lOuKlCDrgqAiLCJtYXNjb3QiOiI1Iiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuydvOyglSDsgqzsnbTsl5Ag7Jes7Jyg6rCAIOyXhuycvOuptCDtj4nshozrnbzrqbQg6rCA67ON6rKMIOuEmOq4uCDrp5Drj4Qg7YGs6rKMIOuTpOumtCDsiJgg7J6I7Ja07JqULiDtlZjro6gg7KSRIO2VnCDrsojrp4zsnbTrnbzrj4Qg64uk7J2MIOydvOuhnCDrhJjslrTqsIDquLAg7KCE7JeQIOyDneqwgeydhCDsoJXrpqztlaAg7Iuc6rCE7J2EIOuCqOqyqCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLri6TsnYwg7J287KCVIOyghCAxMOu2hOydhCDruYTsm4wg65GQ7IS47JqULiDrrLTsl4fsnYQg642UIO2VoOyngCDrjIDsi6AsIOyWtOuWpCDsnbzsnYQg64K07J2866GcIOuvuOukhOuPhCDrkJjripTsp4Ag7KCV7ZW0IOuztOyEuOyalC4iLCJ0b2RheUNhdXRpb24iOiLtlLzqs6TtlZwg7IOB7YOc7JeQ7IScIOykkeyalO2VnCDrjIDtmZTrgpgg6rKw7KCV7J2EIOyEnOuRkOultOq4sCIsIndlZWsiOiLsho3rj4Trpbwg7J6g6rmQIOuCruy2lOuKlCDtlZwg7KO8Iiwid2Vla0RhdGVzIjoiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIndlZWtTdW1tYXJ5Ijoi64uk7J2MIOydvOyglSDsoIQgMTDrtoTsnYQg67mE7JuMIOuRkOyEuOyalC4g66y07JeH7J2EIOuNlCDtlaDsp4Ag64yA7IugLCDslrTrlqQg7J287J2EIOuCtOydvOuhnCDrr7jrpITrj4Qg65CY64qU7KeAIOygle2VtCDrs7TshLjsmpQuIiwid2Vla0FkdmljZSI6IuuLteydhCDruajrpqwg67Cb6rOgIOyLtuydgCDrp4jsnYzsnbQg65Ok66m0IOyeoOq5kCDsi5zqsITsnYQg65GQ64qUIOqyjCDsoovslYTsmpQuIO2OuOyViO2VnCDsg4Htg5zsl5DshJwg6rG064Sk64qUIO2VnOuniOuUlOqwgCDquLjqsowg7ISk66qF7ZWY64qUIOqyg-uztOuLpCDsnpDsl7DsiqTrn6zsmrgg7IiYIOyeiOyWtOyalC4g6rCB7J6QIOyJrOuKlCDsi5zqsITrj4Qg7JW97IaN7J2YIOydvOu2gOuhnCDsg53qsIHtlbQg67O07IS47JqULiDsmKTripgg6rOg66eI7Jug642YIOydvCDtlZjrgpjrpbwg7Ken6rKMIOunkO2VtCDso7zripQg6rKD64-EIOyii-yVhOyalC4iLCJ3ZWVrQ2F1dGlvbiI6Iu2ajOuztSDsi5zqsITsnYQg66-466Oo6rOgIOuwlOyBnCDsnbzsoJXsnYQg7Jew64us7JWEIOyeoeq4sCJ9",
+        "r1": "r1.WyJwZXJzb25hbCIsIgRKBXMCMuuCoCIsIgRKBXMCMuuCoCIsIjUiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIFVQQoBSsFIwZ6AScCPAMvBnICbOyImCAFZC4gBy3spJEg7ZWcIANhAk4FSwI-BiQEMgYwBFoCLgNuLiIsIgJOBVXsoIQgMTADewQgAmkuIANF642UIAc3AlcsIAR6BVECOANRAmIGNgNuLiIsIgZ-BDAGUAJeAUUEOSIsIgRKBXMCMu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiAk4FVeyghCAxMAN7BCACaS4gA0XrjZQgBzcCVywgBHoFUQI4A1ECYgY2A24uIiwiAlQEJANdBGgDKwJuBXMEWgJo6rKMIAY_LiAGdgQwATUHMwF1BEQBOwVt7IiYIAVkLiABLwRMBFYEdgVNBDgDbi4gBTcBWeydvCAHKQZiAzcGRAE5Bj8uIiwiB00EWgNNA1sFWQUxBXQiXQ",
+        "f1": "f1.WyIyMDI2LTEyLTEwIiwiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIjUiLDEyLDEzLDE0LDI4LDE5LDE0LDM5LDM0XQ"
+      }
+    },
+    {
+      "name": "truncated-week-4",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "personal",
+        "headline": "속도를 잠깐 낮추는 날",
+        "summary": "속도를 잠깐 낮추는 날",
+        "mascot": "5",
+        "score": 0,
+        "day": "2026-12-10",
+        "today": "일정 사이에 여유가 없으면 평소라면 가볍게 넘길 말도 크게 들릴 수 있어요. 하루 중 한 번만이라도 다음 일로 넘어가기 전에 생각을 정리할 시간을 남겨 보세요.",
+        "todayAdvice": "다음 일정 전 10분을 비워 두세요. 무엇을 더 할지 대신, 어떤 일을 내일로 미뤄도 되는지 정해 보세요.",
+        "todayCaution": "피곤한 상태에서 중요한 대화나 결정을 서두르기",
+        "week": "속도를 잠깐 낮추는 한 주",
+        "weekDates": "12월7일 ~ 12월13일",
+        "weekSummary": "다음 일정 전 10분을 비워 두세요. 무엇을 더 할지 대신, 어떤 일을 내일로 미뤄도 되는지 정해 보세요.",
+        "weekAdvice": "답을 빨리 받고 싶은 마음이 들면 잠깐 시간을 두는 게 좋아요. 편안한 상태에서 건네는 한마디가 길게 설명하는 것보다 자연스러울 수 있어요. 각자 쉬는 시간도 약속의 일부로 생각해 보세요. 오늘 고마웠던 일",
+        "weekCaution": "회복 시간을 미루고 바쁜 일정을 연달아 잡기"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyGjeuPhOulvCDsnqDquZAg64Ku7LaU64qUIOuCoCIsInN1bW1hcnkiOiLsho3rj4Trpbwg7J6g6rmQIOuCruy2lOuKlCDrgqAiLCJtYXNjb3QiOiI1Iiwic2NvcmUiOjAsImRheSI6IjIwMjYtMTItMTAiLCJ0b2RheSI6IuydvOyglSDsgqzsnbTsl5Ag7Jes7Jyg6rCAIOyXhuycvOuptCDtj4nshozrnbzrqbQg6rCA67ON6rKMIOuEmOq4uCDrp5Drj4Qg7YGs6rKMIOuTpOumtCDsiJgg7J6I7Ja07JqULiDtlZjro6gg7KSRIO2VnCDrsojrp4zsnbTrnbzrj4Qg64uk7J2MIOydvOuhnCDrhJjslrTqsIDquLAg7KCE7JeQIOyDneqwgeydhCDsoJXrpqztlaAg7Iuc6rCE7J2EIOuCqOqyqCDrs7TshLjsmpQuIiwidG9kYXlBZHZpY2UiOiLri6TsnYwg7J287KCVIOyghCAxMOu2hOydhCDruYTsm4wg65GQ7IS47JqULiDrrLTsl4fsnYQg642UIO2VoOyngCDrjIDsi6AsIOyWtOuWpCDsnbzsnYQg64K07J2866GcIOuvuOukhOuPhCDrkJjripTsp4Ag7KCV7ZW0IOuztOyEuOyalC4iLCJ0b2RheUNhdXRpb24iOiLtlLzqs6TtlZwg7IOB7YOc7JeQ7IScIOykkeyalO2VnCDrjIDtmZTrgpgg6rKw7KCV7J2EIOyEnOuRkOultOq4sCIsIndlZWsiOiLsho3rj4Trpbwg7J6g6rmQIOuCruy2lOuKlCDtlZwg7KO8Iiwid2Vla0RhdGVzIjoiMTLsm5Q37J28IH4gMTLsm5QxM-ydvCIsIndlZWtTdW1tYXJ5Ijoi64uk7J2MIOydvOyglSDsoIQgMTDrtoTsnYQg67mE7JuMIOuRkOyEuOyalC4g66y07JeH7J2EIOuNlCDtlaDsp4Ag64yA7IugLCDslrTrlqQg7J287J2EIOuCtOydvOuhnCDrr7jrpITrj4Qg65CY64qU7KeAIOygle2VtCDrs7TshLjsmpQuIiwid2Vla0FkdmljZSI6IuuLteydhCDruajrpqwg67Cb6rOgIOyLtuydgCDrp4jsnYzsnbQg65Ok66m0IOyeoOq5kCDsi5zqsITsnYQg65GQ64qUIOqyjCDsoovslYTsmpQuIO2OuOyViO2VnCDsg4Htg5zsl5DshJwg6rG064Sk64qUIO2VnOuniOuUlOqwgCDquLjqsowg7ISk66qF7ZWY64qUIOqyg-uztOuLpCDsnpDsl7DsiqTrn6zsmrgg7IiYIOyeiOyWtOyalC4g6rCB7J6QIOyJrOuKlCDsi5zqsITrj4Qg7JW97IaN7J2YIOydvOu2gOuhnCDsg53qsIHtlbQg67O07IS47JqULiDsmKTripgg6rOg66eI7Jug642YIOydvCIsIndlZWtDYXV0aW9uIjoi7ZqM67O1IOyLnOqwhOydhCDrr7jro6jqs6Ag67CU7IGcIOydvOygleydhCDsl7Dri6zslYQg7J6h6riwIn0",
+        "r1": "r1.WyJwZXJzb25hbCIsIgRKBXMCMuuCoCIsIgRKBXMCMuuCoCIsIjUiLG51bGwsMCxudWxsLG51bGwsIjIwMjYtMTItMTAiLCIFVQQoBSsFIwZ6AScCPAMvBnICbOyImCAFZC4gBy3spJEg7ZWcIANhAk4FSwI-BiQEMgYwBFoCLgNuLiIsIgJOBVXsoIQgMTADewQgAmkuIANF642UIAc3AlcsIAR6BVECOANRAmIGNgNuLiIsIgZ-BDAGUAJeAUUEOSIsIgRKBXMCMu2VnCDso7wiLCIxMuyblDfsnbwgfiAxMuyblDEz7J28IiwiAk4FVeyghCAxMAN7BCACaS4gA0XrjZQgBzcCVywgBHoFUQI4A1ECYgY2A24uIiwiAlQEJANdBGgDKwJuBXMEWgJo6rKMIAY_LiAGdgQwATUHMwF1BEQBOwVt7IiYIAVkLiABLwRMBFYEdgVNBDgDbi4gBTcBWeydvCIsIgdNBFoDTQNbBVkFMQV0Il0"
+      }
+    },
+    {
+      "name": "couple-0",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "couple",
+        "headline": "우리의 커플 궁합",
+        "summary": "익숙함 속에 작은 변화를 넣어",
+        "mascot": "1",
+        "mascot2": "12",
+        "score": 70,
+        "animal1": "자(子) 쥐",
+        "animal2": "해(亥) 돼지"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoiY291cGxlIiwiaGVhZGxpbmUiOiLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsInN1bW1hcnkiOiLsnbXsiJntlagg7IaN7JeQIOyekeydgCDrs4DtmZTrpbwg64Sj7Ja0IiwibWFzY290IjoiMSIsIm1hc2NvdDIiOiIxMiIsInNjb3JlIjo3MCwiYW5pbWFsMSI6IuyekCjlrZApIOylkCIsImFuaW1hbDIiOiLtlbQo5LqlKSDrj7zsp4AifQ",
+        "r1": "r1.WyJjb3VwbGUiLCLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsIuydteyIme2VqCDsho3sl5AgBXHrs4DtmZTrpbwg64Sj7Ja0IiwiMSIsIjEyIiw3MCwi7J6QKOWtkCkg7KWQIiwi7ZW0KOS6pSkg64-87KeAIl0"
+      }
+    },
+    {
+      "name": "couple-1",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "couple",
+        "headline": "우리의 커플 궁합",
+        "summary": "내 속도부터 설명한 뒤 약속을 잡아",
+        "mascot": "1",
+        "mascot2": "12",
+        "score": 71,
+        "animal1": "자(子) 쥐",
+        "animal2": "해(亥) 돼지"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoiY291cGxlIiwiaGVhZGxpbmUiOiLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsInN1bW1hcnkiOiLrgrQg7IaN64-E67aA7YSwIOyEpOuqhe2VnCDrkqQg7JW97IaN7J2EIOyeoeyVhCIsIm1hc2NvdCI6IjEiLCJtYXNjb3QyIjoiMTIiLCJzY29yZSI6NzEsImFuaW1hbDEiOiLsnpAo5a2QKSDspZAiLCJhbmltYWwyIjoi7ZW0KOS6pSkg64-87KeAIn0",
+        "r1": "r1.WyJjb3VwbGUiLCLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsIuuCtCDsho3rj4TrtoDthLAg7ISk66qF7ZWcIOuSpCAEdAV2IiwiMSIsIjEyIiw3MSwi7J6QKOWtkCkg7KWQIiwi7ZW0KOS6pSkg64-87KeAIl0"
+      }
+    },
+    {
+      "name": "couple-2",
+      "sourceCommit": "fcc166f91f77fb701e7ae33a76ca6f2cc70df0bd",
+      "info": {
+        "kind": "couple",
+        "headline": "우리의 커플 궁합",
+        "summary": "상대가 원하는 방식부터 물어",
+        "mascot": "1",
+        "mascot2": "12",
+        "score": 72,
+        "animal1": "자(子) 쥐",
+        "animal2": "해(亥) 돼지"
+      },
+      "tokens": {
+        "raw": "eyJraW5kIjoiY291cGxlIiwiaGVhZGxpbmUiOiLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsInN1bW1hcnkiOiLsg4HrjIDqsIAg7JuQ7ZWY64qUIOuwqeyLneu2gO2EsCDrrLzslrQiLCJtYXNjb3QiOiIxIiwibWFzY290MiI6IjEyIiwic2NvcmUiOjcyLCJhbmltYWwxIjoi7J6QKOWtkCkg7KWQIiwiYW5pbWFsMiI6Iu2VtCjkuqUpIOuPvOyngCJ9",
+        "r1": "r1.WyJjb3VwbGUiLCLsmrDrpqzsnZgg7Luk7ZSMIOq2ge2VqSIsIgQuBTsDX-usvOyWtCIsIjEiLCIxMiIsNzIsIuyekCjlrZApIOylkCIsIu2VtCjkuqUpIOuPvOyngCJd"
+      }
+    }
+  ],
+  "longBoundaryCase": {
+    "_comment": "Constructed valid edge case, not an observed app-generated failure. Uses longest approved phrases and legal date-range whitespace to trigger the baseline guard.",
+    "info": {
+      "kind": "personal",
+      "headline": "손을 움직이는 사이 잦아드는 생각",
+      "summary": "수건을 개거나 과일 껍질을 벗기듯 손에 익은 동작이 유난히 편안해요. 손끝에 정신이 팔린 사이 복잡한 생각도 잠잠해져요.",
+      "mascot": "12",
+      "score": 0,
+      "day": "2026-12-10",
+      "today": "수건을 개거나 과일 껍질을 벗기듯 손에 익은 동작이 유난히 편안해요. 손끝에 정신이 팔린 사이 복잡한 생각도 잠잠해져요.",
+      "todayAdvice": "하루를 돌아보며 나도 모르게 긴장이 풀렸던 장소와 그때 곁에 있던 사람을 떠올려 봐요.",
+      "todayCaution": "기분이 가라앉은 이유를 당장 알아내려 하기",
+      "week": "작게 시작하기 좋은 한 주",
+      "weekDates": "12월7일~12월13일                       ",
+      "weekSummary": "미뤄 둔 일 하나에 타이머를 15분 맞추세요. 그 시간엔 자료 한 개 찾기처럼 바로 끝낼 수 있는 것부터 해 보세요.",
+      "weekAdvice": "답을 빨리 받고 싶은 마음이 들면 잠깐 시간을 두는 게 좋아요. 편안한 상태에서 건네는 한마디가 길게 설명하는 것보다 자연스러울 수 있어요. 각자 쉬는 시간도 약속의 일부로 생각해 보세요. 오늘 고마웠던 일 하나를 짧게 말해 주는 것도 좋아요.",
+      "weekCaution": "기존 일정은 그대로 두고 새 계획만 늘리기"
+    },
+    "raw": "eyJraW5kIjoicGVyc29uYWwiLCJoZWFkbGluZSI6IuyGkOydhCDsm4Dsp4HsnbTripQg7IKs7J20IOyepuyVhOuTnOuKlCDsg53qsIEiLCJzdW1tYXJ5Ijoi7IiY6rG07J2EIOqwnOqxsOuCmCDqs7zsnbwg6ruN7KeI7J2EIOuyl-q4sOuTryDshpDsl5Ag7J217J2AIOuPmeyekeydtCDsnKDrgpztnogg7Y647JWI7ZW07JqULiDshpDrgZ3sl5Ag7KCV7Iug7J20IO2MlOumsCDsgqzsnbQg67O17J6h7ZWcIOyDneqwgeuPhCDsnqDsnqDtlbTsoLjsmpQuIiwibWFzY290IjoiMTIiLCJzY29yZSI6MCwiZGF5IjoiMjAyNi0xMi0xMCIsInRvZGF5Ijoi7IiY6rG07J2EIOqwnOqxsOuCmCDqs7zsnbwg6ruN7KeI7J2EIOuyl-q4sOuTryDshpDsl5Ag7J217J2AIOuPmeyekeydtCDsnKDrgpztnogg7Y647JWI7ZW07JqULiDshpDrgZ3sl5Ag7KCV7Iug7J20IO2MlOumsCDsgqzsnbQg67O17J6h7ZWcIOyDneqwgeuPhCDsnqDsnqDtlbTsoLjsmpQuIiwidG9kYXlBZHZpY2UiOiLtlZjro6jrpbwg64-M7JWE67O066mwIOuCmOuPhCDrqqjrpbTqsowg6ri07J6l7J20IO2SgOuguOuNmCDsnqXshozsmYAg6re465WMIOqzgeyXkCDsnojrjZgg7IKs656M7J2EIOuWoOyYrOugpCDrtJDsmpQuIiwidG9kYXlDYXV0aW9uIjoi6riw67aE7J20IOqwgOudvOyVieydgCDsnbTsnKDrpbwg64u57J6lIOyVjOyVhOuCtOugpCDtlZjquLAiLCJ3ZWVrIjoi7J6R6rKMIOyLnOyeke2VmOq4sCDsoovsnYAg7ZWcIOyjvCIsIndlZWtEYXRlcyI6IjEy7JuUN-ydvH4xMuyblDEz7J28ICAgICAgICAgICAgICAgICAgICAgICAiLCJ3ZWVrU3VtbWFyeSI6IuuvuOukhCDrkZQg7J28IO2VmOuCmOyXkCDtg4DsnbTrqLjrpbwgMTXrtoQg66ee7LaU7IS47JqULiDqt7gg7Iuc6rCE7JeUIOyekOujjCDtlZwg6rCcIOywvuq4sOyymOufvCDrsJTroZwg64Gd64K8IOyImCDsnojripQg6rKD67aA7YSwIO2VtCDrs7TshLjsmpQuIiwid2Vla0FkdmljZSI6IuuLteydhCDruajrpqwg67Cb6rOgIOyLtuydgCDrp4jsnYzsnbQg65Ok66m0IOyeoOq5kCDsi5zqsITsnYQg65GQ64qUIOqyjCDsoovslYTsmpQuIO2OuOyViO2VnCDsg4Htg5zsl5DshJwg6rG064Sk64qUIO2VnOuniOuUlOqwgCDquLjqsowg7ISk66qF7ZWY64qUIOqyg-uztOuLpCDsnpDsl7DsiqTrn6zsmrgg7IiYIOyeiOyWtOyalC4g6rCB7J6QIOyJrOuKlCDsi5zqsITrj4Qg7JW97IaN7J2YIOydvOu2gOuhnCDsg53qsIHtlbQg67O07IS47JqULiDsmKTripgg6rOg66eI7Jug642YIOydvCDtlZjrgpjrpbwg7Ken6rKMIOunkO2VtCDso7zripQg6rKD64-EIOyii-yVhOyalC4iLCJ3ZWVrQ2F1dGlvbiI6Iuq4sOyhtCDsnbzsoJXsnYAg6re464yA66GcIOuRkOqzoCDsg4gg6rOE7ZqN66eMIOuKmOumrOq4sCJ9",
+    "r1": "r1.WyJwZXJzb25hbCIsIuyGkOydhCDsm4Dsp4HsnbTripQg7IKs7J20IOyepuyVhOuTnOuKlCDsg53qsIEiLCLsiJjqsbTsnYQg6rCc6rGw64KYIOqzvOydvCDqu43sp4jsnYQg67KX6riw65OvIOyGkOyXkCDsnbXsnYAg64-Z7J6R7J20IOycoOuCnO2eiCDtjrjslYjtlbTsmpQuIOyGkOuBneyXkCDsoJXsi6DsnbQg7YyU66awIOyCrOydtCDrs7XsnqHtlZwg7IOd6rCB64-EIOyeoOyeoO2VtOyguOyalC4iLCIxMiIsbnVsbCwwLG51bGwsbnVsbCwiMjAyNi0xMi0xMCIsIuyImOqxtOydhCDqsJzqsbDrgpgg6rO87J28IOq7jeyniOydhCDrspfquLDrk68g7IaQ7JeQIOydteydgCDrj5nsnpHsnbQg7Jyg64Kc7Z6IIO2OuOyViO2VtOyalC4g7IaQ64Gd7JeQIOygleyLoOydtCDtjJTrprAg7IKs7J20IOuzteyeoe2VnCDsg53qsIHrj4Qg7J6g7J6g7ZW07KC47JqULiIsIu2VmOujqOulvCDrj4zslYTrs7TrqbAg64KY64-EIOuqqOultOqyjCDquLTsnqXsnbQg7ZKA66C4642YIOyepeyGjOyZgCABa-qzgeyXkCDsnojrjZgg7IKs656M7J2EIOuWoOyYrOugpCDrtJDsmpQuIiwi6riw67aE7J20IOqwgOudvOyVieydgCDsnbTsnKDrpbwg64u57J6lIOyVjOyVhOuCtOugpCAHJiIsIgVvBGAGQu2VnCDso7wiLCIxMuyblDfsnbx-MTLsm5QxM-ydvCAgICAgICAgICAgICAgICAgICAgICAgIiwiA0_rkZQg7J28IAcrBnQxNeu2hCADOi4g6re4IARYBWvtlZwg6rCcIAZoA1kBfeyImCAFYQE97ZW0IANuLiIsIgJUBCQDXQRoAysCbgVzBFoCaOqyjCAGPy4gBnYEMAE1BzMBdQREATsFbeyImCAFZC4gAS8ETARWBHYFTQQ4A24uIAU3AVnsnbwgBykGYgM3BkQBOQY_LiIsIgFxBVcBaQJm7IOIIAFTAkUiXQ",
+    "baselineWebLength": 1125
+  },
+  "annual": {
+    "sourceRepo": "lolhtkorea-svg/dalgeul-android",
+    "sourceCommit": "e3c08ddc85b3f1e1839d242082742c00d8f4c10a",
+    "_comment": "Published editorial summaries only, no birth profiles or app secrets.",
+    "titles": [
+      "2027년 새해운세 · 키운 것을 밖으로 꺼내는 해",
+      "2027년 새해운세 · 함께하되 내 속도를 지키는 해",
+      "2027년 새해운세 · 돌봄을 발판으로 삼는 해",
+      "2027년 새해운세 · 다듬어서 쓸모를 찾는 해",
+      "2027년 새해운세 · 힘을 쓸 곳을 고르는 해"
+    ],
+    "readings": [
+      {
+        "code": "111",
+        "summary": "토정비결 111괘 · 얼음이 풀린 자리에 새순이 돋아요. 한동안 멈춰 두었던 일을 작은 단계부터 다시 시작해 보세요."
+      },
+      {
+        "code": "112",
+        "summary": "토정비결 112괘 · 둥근 달도 조금씩 모양을 바꿔요. 일이 잘될 때 시간과 체력을 조금 남겨 두세요."
+      },
+      {
+        "code": "113",
+        "summary": "토정비결 113괘 · 버들가지에 앉은 꾀꼬리가 눈에 띄어요. 혼자 간직하던 솜씨를 한 사람에게 먼저 보여 주세요."
+      },
+      {
+        "code": "121",
+        "summary": "토정비결 121괘 · 바둑돌 한 점이 다음 수를 바꿔요. 큰 결정을 앞두었다면 서두르기 전에 두 번째 선택도 떠올려 보세요."
+      },
+      {
+        "code": "122",
+        "summary": "토정비결 122괘 · 호랑이를 그리려다가 뜻밖의 모양이 남아요. 처음에는 손에 맞는 크기로 시도해 보세요."
+      },
+      {
+        "code": "123",
+        "summary": "토정비결 123괘 · 새 주인이 와도 옛 약속은 남아 있어요. 새 역할을 맡으면 앞사람과 정한 조건부터 확인하세요."
+      },
+      {
+        "code": "131",
+        "summary": "토정비결 131괘 · 술잔을 기울이다 날 저무는 줄 모르는 모습이에요. 편한 만남을 즐기되 돌아갈 시간 하나는 정해 두세요."
+      },
+      {
+        "code": "132",
+        "summary": "토정비결 132괘 · 강가의 풀처럼 작은 노력이 무성해져요. 봄부터 꾸준히 하고 싶은 일에 시간을 떼어 두세요."
+      },
+      {
+        "code": "133",
+        "summary": "토정비결 133괘 · 눈길에 선 소나무처럼 혼자 견딜 때가 있어요. 내 기준을 지키면서 안부를 나눌 사람을 곁에 두세요."
+      },
+      {
+        "code": "141",
+        "summary": "토정비결 141괘 · 넓은 물결 위에 작은 배가 떠 있어요. 움직이기 전 머물 곳과 도움을 청할 곳부터 알아보세요."
+      },
+      {
+        "code": "142",
+        "summary": "토정비결 142괘 · 여럿이 함께 만든 것은 오래 남아요. 나 혼자 잘하는 일보다 함께 완성할 일을 골라 보세요."
+      },
+      {
+        "code": "143",
+        "summary": "토정비결 143괘 · 밤비 속 길에서는 앞뒤가 흐려져요. 답이 보일 때까지 결정을 하루 미뤄도 괜찮아요."
+      },
+      {
+        "code": "151",
+        "summary": "토정비결 151괘 · 나무 위에서는 물고기를 만나기 어려워요. 애써도 진전이 없다면 목표보다 방법부터 바꿔 보세요."
+      },
+      {
+        "code": "152",
+        "summary": "토정비결 152괘 · 들보의 불씨를 처마 밑 새는 모르고 있어요. 평소 지나쳤던 작은 이상 신호를 한 번 살펴보세요."
+      },
+      {
+        "code": "153",
+        "summary": "토정비결 153괘 · 흉년에도 누군가에게는 먹을 것이 돌아가요. 모두가 어렵다고 할 때 내 곁의 작은 기회를 살펴보세요."
+      },
+      {
+        "code": "161",
+        "summary": "토정비결 161괘 · 가랑비를 맞은 매화 한 가지가 먼저 피어요. 요란하게 알리지 않아도 작은 시작을 돌봐 주세요."
+      },
+      {
+        "code": "162",
+        "summary": "토정비결 162괘 · 여름 구름 아래 물고기와 용이 함께 움직여요. 사람이 모이는 자리에 내 관심사를 들고 가 보세요."
+      },
+      {
+        "code": "163",
+        "summary": "토정비결 163괘 · 흰 이슬이 내리면 여름 부채의 일도 끝나요. 한철을 다한 습관은 놓아주어도 좋아요."
+      },
+      {
+        "code": "211",
+        "summary": "토정비결 211괘 · 낮에는 밭을 갈고 밤에는 글을 읽는 모습이에요. 일상에 붙인 짧은 배움이 나중에 내 이름을 빛내 줘요."
+      },
+      {
+        "code": "212",
+        "summary": "토정비결 212괘 · 쇠가 불을 거쳐 제 모양을 얻어요. 한 번에 완성하려 하지 말고 고칠 기회를 남겨 두세요."
+      },
+      {
+        "code": "213",
+        "summary": "토정비결 213괘 · 고요한 땅에도 갑자기 바람이 일어요. 예상 밖의 지출에 쓸 여유를 조금 챙겨 두세요."
+      },
+      {
+        "code": "221",
+        "summary": "토정비결 221괘 · 내 몫을 넘겨짚으면 일의 순서가 흐트러져요. 부탁을 받기 전에 맡을 수 있는 범위를 먼저 말해 보세요."
+      },
+      {
+        "code": "222",
+        "summary": "토정비결 222괘 · 맑은 하늘에도 잠시 비가 내려요. 일정이 바뀔 때 쓸 간단한 대안을 마련해 두세요."
+      },
+      {
+        "code": "223",
+        "summary": "토정비결 223괘 · 한 가지에서 꽃이 질 때 다른 가지에서 꽃이 피어요. 끝나는 일 곁에서 새로 열린 자리를 살펴보세요."
+      },
+      {
+        "code": "231",
+        "summary": "토정비결 231괘 · 때가 왔을 때 내딛는 한 걸음에 힘이 실려요. 준비해 둔 일이 있다면 시작할 날짜를 잡아 보세요."
+      },
+      {
+        "code": "232",
+        "summary": "토정비결 232괘 · 밤길에서 호랑이와 마주친 모습이에요. 앞으로 갈지 물러설지 막막하면 동행에게 길을 물어보세요."
+      },
+      {
+        "code": "233",
+        "summary": "토정비결 233괘 · 물속의 용이 여의주를 얻어요. 준비해 온 솜씨에 꼭 맞는 도구나 동료를 찾아보세요."
+      },
+      {
+        "code": "241",
+        "summary": "토정비결 241괘 · 집에서는 풀리지 않던 생각이 밖에서는 가벼워져요. 익숙한 자리를 잠시 떠나 생각을 정리해 보세요."
+      },
+      {
+        "code": "242",
+        "summary": "토정비결 242괘 · 같은 터에도 주인이 바뀌는 때가 와요. 새 일을 시작할 때 이전 사람의 기록을 살펴보세요."
+      },
+      {
+        "code": "243",
+        "summary": "토정비결 243괘 · 여러 입을 거친 말은 엉뚱한 이에게 닿아요. 중요한 소식은 당사자에게 직접 확인해 보세요."
+      },
+      {
+        "code": "251",
+        "summary": "토정비결 251괘 · 먼 신선을 찾아 나서면 발밑의 길을 놓치기 쉬워요. 막연한 기대에서 오늘 할 일 하나를 골라 보세요."
+      },
+      {
+        "code": "252",
+        "summary": "토정비결 252괘 · 마음 놓고 쉴 자리부터 필요한 해예요. 일정을 더 채우기 전에 내 생활의 거점을 돌보세요."
+      },
+      {
+        "code": "253",
+        "summary": "토정비결 253괘 · 봄 성안에 꽃이 가득 피어요. 모처럼 무르익은 일을 가까운 사람과 함께 즐겨 보세요."
+      },
+      {
+        "code": "261",
+        "summary": "토정비결 261괘 · 낯선 곳에서 옛 벗을 만나는 그림이에요. 먼 곳으로 갈 때 오랜 인연에게 먼저 안부를 보내 보세요."
+      },
+      {
+        "code": "262",
+        "summary": "토정비결 262괘 · 비가 늦어지면 밭일의 계획도 달라져요. 기다리는 일이 길어질 때 쓸 두 번째 계획을 준비하세요."
+      },
+      {
+        "code": "263",
+        "summary": "토정비결 263괘 · 밝은 달 아래 혼자 두드리는 그릇에도 가락이 있어요. 나만의 속도로 즐길 취미를 하나 곁에 두세요."
+      },
+      {
+        "code": "311",
+        "summary": "토정비결 311괘 · 강에 닿았는데 건널 배가 보이지 않아요. 출발 전에 마지막 연결편까지 확인해 보세요."
+      },
+      {
+        "code": "312",
+        "summary": "토정비결 312괘 · 반가운 소식이 사람 사이를 이어요. 마음을 전하고 싶은 사람이 있다면 짧은 인사부터 건네세요."
+      },
+      {
+        "code": "313",
+        "summary": "토정비결 313괘 · 바쁜 한낮에도 낯선 일이 끼어들 수 있어요. 한꺼번에 답하기보다 급한 것 하나부터 처리하세요."
+      },
+      {
+        "code": "321",
+        "summary": "토정비결 321괘 · 오래 묵힌 문제는 한 번에 풀기 어려워요. 작게 걸리는 부분이 있을 때 일찍 도움을 구하세요."
+      },
+      {
+        "code": "322",
+        "summary": "토정비결 322괘 · 늦봄 꽃이 진 자리에서 열매가 맺혀요. 눈에 띄던 단계가 끝나도 마무리까지 돌봐 주세요."
+      },
+      {
+        "code": "323",
+        "summary": "토정비결 323괘 · 활은 있는데 화살이 없는 모습이에요. 중요한 날에는 큰 장비보다 빠지기 쉬운 준비물을 확인하세요."
+      },
+      {
+        "code": "331",
+        "summary": "토정비결 331괘 · 노련한 장사꾼은 손안에 든 것의 값을 알아요. 새 기회를 잡기 전에 가진 기술과 비용을 적어 보세요."
+      },
+      {
+        "code": "332",
+        "summary": "토정비결 332괘 · 낯선 산기슭에 작은 집을 세워요. 달라진 환경에서 매일 되풀이할 일 하나를 정해 보세요."
+      },
+      {
+        "code": "333",
+        "summary": "토정비결 333괘 · 여러 번 쏜 화살이 잇달아 과녁에 닿아요. 손에 익은 일을 이어 갈 때 실력이 잘 드러나요."
+      },
+      {
+        "code": "341",
+        "summary": "토정비결 341괘 · 긴 길 위에 산이 또 보여요. 한 해 목표를 나누고 중간에 쉴 지점을 표시해 두세요."
+      },
+      {
+        "code": "342",
+        "summary": "토정비결 342괘 · 젊은 발걸음이 활기찬 거리로 나가요. 처음 찾는 자리에서는 직접 보고 배우는 시간을 가져 보세요."
+      },
+      {
+        "code": "343",
+        "summary": "토정비결 343괘 · 산길과 물길을 두루 오가는 해예요. 이동이 잦다면 약속 사이에 여유를 두세요."
+      },
+      {
+        "code": "351",
+        "summary": "토정비결 351괘 · 귀한 구슬도 언제 어떻게 쓰는지가 중요해요. 보여 주기 위한 선택보다 내게 필요한 쓰임을 살펴보세요."
+      },
+      {
+        "code": "352",
+        "summary": "토정비결 352괘 · 구름을 부른 용이 땅에 비를 내려요. 내가 얻은 자원이나 경험을 필요한 사람과 나눠 보세요."
+      },
+      {
+        "code": "353",
+        "summary": "토정비결 353괘 · 작은 나라가 두 강국 사이에 서 있어요. 양쪽 의견을 듣되 내가 지킬 조건을 적어 두세요."
+      },
+      {
+        "code": "361",
+        "summary": "토정비결 361괘 · 일이 끝난 뒤 협력한 이의 처지가 달라져요. 함께 시작할 때 마무리 뒤의 몫까지 이야기해 두세요."
+      },
+      {
+        "code": "362",
+        "summary": "토정비결 362괘 · 한자리에서 서로 음식을 나누는 풍경이에요. 격식보다 편안한 식사 한 끼가 대화를 열어 줄 수 있어요."
+      },
+      {
+        "code": "363",
+        "summary": "토정비결 363괘 · 되풀이한 공부 끝에 이름이 불리는 모습이에요. 내가 해낸 일을 정리해 지원할 자리에 보여 주세요."
+      },
+      {
+        "code": "411",
+        "summary": "토정비결 411괘 · 잎이 떨어진 나무의 생기는 겉으로 보이지 않아요. 지친 때에 서둘러 결론을 내리지 마세요."
+      },
+      {
+        "code": "412",
+        "summary": "토정비결 412괘 · 봄바람 속에서 말이 가볍게 달려요. 힘이 붙은 일은 속도를 유지할 만큼의 계획으로 이어 가세요."
+      },
+      {
+        "code": "413",
+        "summary": "토정비결 413괘 · 목마른 용이 물을 만나 다른 이도 도와요. 내게 맞는 환경을 찾았다면 곁의 사람에게도 손을 내미세요."
+      },
+      {
+        "code": "421",
+        "summary": "토정비결 421괘 · 한 고비를 넘고도 발밑을 살필 때예요. 해결했다고 여긴 일의 마지막 확인을 놓치지 마세요."
+      },
+      {
+        "code": "422",
+        "summary": "토정비결 422괘 · 가까운 사이에도 사소한 이해가 어긋날 수 있어요. 친한 사람과 나누는 돈이나 역할은 분명히 정하세요."
+      },
+      {
+        "code": "423",
+        "summary": "토정비결 423괘 · 정원에 꽃이 피자 벌과 나비가 찾아와요. 먼저 내 자리를 가꾸면 사람을 맞을 기회도 생겨요."
+      },
+      {
+        "code": "431",
+        "summary": "토정비결 431괘 · 익숙한 질서가 뒤집힌 듯 느껴질 수 있어요. 모든 것을 한 번에 고치려 하지 말고 일상을 먼저 챙기세요."
+      },
+      {
+        "code": "432",
+        "summary": "토정비결 432괘 · 먼 곳에서 정성을 담은 선물이 와요. 예상하지 못한 곳에서 오는 제안에도 귀를 열어 두세요."
+      },
+      {
+        "code": "433",
+        "summary": "토정비결 433괘 · 다리 밑에 가려진 일은 밖에서 잘 보이지 않아요. 추측을 보태기 전에 빠진 사실을 확인해 보세요."
+      },
+      {
+        "code": "441",
+        "summary": "토정비결 441괘 · 새 떼가 날고 매가 날개를 펴요. 기회가 보일 때 움직일 수 있도록 준비해 두세요."
+      },
+      {
+        "code": "442",
+        "summary": "토정비결 442괘 · 큰 바다에서 외로운 노가 바람을 만나요. 혼자 다 떠맡기 전에 함께 방향을 볼 사람을 찾으세요."
+      },
+      {
+        "code": "443",
+        "summary": "토정비결 443괘 · 한여름 누각에서 잠시 바람을 쐬어요. 일이 몰릴 때에도 내 일정에 쉬는 자리를 남겨 보세요."
+      },
+      {
+        "code": "451",
+        "summary": "토정비결 451괘 · 해가 기울자 돌아가는 걸음이 빨라져요. 끝날 시간을 먼저 정하면 마지막에 덜 서두르게 돼요."
+      },
+      {
+        "code": "452",
+        "summary": "토정비결 452괘 · 꿈속에서 만난 조력자가 진짜인지 살펴보는 때예요. 좋은 제안일수록 실제 조건을 함께 확인하세요."
+      },
+      {
+        "code": "453",
+        "summary": "토정비결 453괘 · 둥근 달의 맑은 빛이 가득 차요. 마음이 넉넉한 때에 미뤄 둔 고마움을 표현해 보세요."
+      },
+      {
+        "code": "461",
+        "summary": "토정비결 461괘 · 갈등을 피해 자리를 옮겨도 앙금은 남을 수 있어요. 안전하게 대화할 때와 방법을 정해 보세요."
+      },
+      {
+        "code": "462",
+        "summary": "토정비결 462괘 · 구름이 걷히자 바다와 하늘이 한눈에 들어와요. 상황이 맑아졌을 때 올해의 방향을 정해 보세요."
+      },
+      {
+        "code": "463",
+        "summary": "토정비결 463괘 · 동쪽에 오른 달이 어둠을 밝혀요. 밤새 풀리지 않던 일도 한발 물러서서 다시 바라보세요."
+      },
+      {
+        "code": "511",
+        "summary": "토정비결 511괘 · 곧게 자란 나무들 사이에도 얽힘이 생겨요. 남의 다툼에 끼기 전 내 역할을 분명히 하세요."
+      },
+      {
+        "code": "512",
+        "summary": "토정비결 512괘 · 좁은 연못의 물고기에게는 헤엄칠 자리가 필요해요. 막힌 상황에서 애쓰기보다 환경을 넓혀 보세요."
+      },
+      {
+        "code": "513",
+        "summary": "토정비결 513괘 · 작은 못의 물고기가 바다로 나가요. 익숙한 실력을 조금 넓은 자리에서 시험해 보세요."
+      },
+      {
+        "code": "521",
+        "summary": "토정비결 521괘 · 패한 뒤 강을 건너기가 망설여져요. 체면을 지키는 것보다 돌아가 다시 배울 길을 택해 보세요."
+      },
+      {
+        "code": "522",
+        "summary": "토정비결 522괘 · 제철을 맞은 복숭아와 자두꽃이 활짝 피어요. 기다리던 조건이 갖춰졌다면 일을 꺼내 보세요."
+      },
+      {
+        "code": "523",
+        "summary": "토정비결 523괘 · 두 호랑이의 다툼에 주변 사람도 놀라요. 편을 들기 전에 갈등에서 한 걸음 떨어져 보세요."
+      },
+      {
+        "code": "531",
+        "summary": "토정비결 531괘 · 용의 뿔이 자란 뒤에야 하늘길이 열려요. 다음 단계로 가기 전에 한 가지 기초를 익히세요."
+      },
+      {
+        "code": "532",
+        "summary": "토정비결 532괘 · 그림 속 떡은 눈에 보여도 먹을 수 없어요. 제안을 받으면 실제로 손에 남는 것이 무엇인지 살펴보세요."
+      },
+      {
+        "code": "533",
+        "summary": "토정비결 533괘 · 양손에 활을 쥐면 한 과녁에도 집중하기 어려워요. 동시에 붙든 일 중 하나를 잠시 내려놓으세요."
+      },
+      {
+        "code": "541",
+        "summary": "토정비결 541괘 · 물러날 줄 아는 것도 한 수예요. 계속 힘만 드는 약속에는 멈출 기준을 정해 두세요."
+      },
+      {
+        "code": "542",
+        "summary": "토정비결 542괘 · 손에 쥔 칼은 쓰는 방향에 따라 달라져요. 감정이 높은 순간에는 날 선 답장을 잠시 미루세요."
+      },
+      {
+        "code": "543",
+        "summary": "토정비결 543괘 · 앞선 이들이 남긴 터에 발을 딛고 있어요. 가족의 경험이나 오래된 기록에서 실마리를 찾아보세요."
+      },
+      {
+        "code": "551",
+        "summary": "토정비결 551괘 · 정원에 들어온 불청객이 어린 싹을 건드려요. 시작한 지 얼마 안 된 일을 무리한 요구에서 지켜 주세요."
+      },
+      {
+        "code": "552",
+        "summary": "토정비결 552괘 · 마주 앉아 바둑을 두며 근심을 내려놓아요. 오래 편하게 지낸 이와 조용한 시간을 가져 보세요."
+      },
+      {
+        "code": "553",
+        "summary": "토정비결 553괘 · 맑은 밤에 좋은 벗과 잔을 나누는 그림이에요. 특별한 날을 기다리지 말고 먼저 약속을 잡아 보세요."
+      },
+      {
+        "code": "561",
+        "summary": "토정비결 561괘 · 갑작스런 바람이 모자를 날려요. 바쁜 날일수록 챙길 물건과 약속을 짧게 확인하세요."
+      },
+      {
+        "code": "562",
+        "summary": "토정비결 562괘 · 솥에 넣은 재료가 시간을 거쳐 하나로 어우러져요. 정성 들인 과정이 익을 시간을 남겨 두세요."
+      },
+      {
+        "code": "563",
+        "summary": "토정비결 563괘 · 깊은 산에 들어가 먼저 작은 집을 지어요. 긴 계획은 마음 놓고 일할 자리부터 마련해 보세요."
+      },
+      {
+        "code": "611",
+        "summary": "토정비결 611괘 · 뜻밖의 파도 앞에서 당장 손쓸 길이 안 보여요. 우선 지킬 것을 정하고 도움을 요청하세요."
+      },
+      {
+        "code": "612",
+        "summary": "토정비결 612괘 · 산에 심은 난초를 옮기지 않고 돌봐요. 자주 방향을 바꾸기보다 한 자리에서 쌓이는 변화를 보세요."
+      },
+      {
+        "code": "613",
+        "summary": "토정비결 613괘 · 인연을 통해 높은 가지에 손이 닿아요. 함께 배우고 싶은 사람에게 구체적인 부탁을 건네세요."
+      },
+      {
+        "code": "621",
+        "summary": "토정비결 621괘 · 바라는 일은 많은데 첫걸음이 늦어지는 모습이에요. 소원 하나를 오늘 끝낼 행동으로 바꿔 보세요."
+      },
+      {
+        "code": "622",
+        "summary": "토정비결 622괘 · 낚싯바늘을 피하고 보니 그물도 있어요. 눈앞의 문제를 해결한 뒤 주변 조건도 한 번 살피세요."
+      },
+      {
+        "code": "623",
+        "summary": "토정비결 623괘 · 새로운 곳에서 책임 있는 자리를 맡아요. 인정을 받는 만큼 무엇을 결정해야 하는지 먼저 확인하세요."
+      },
+      {
+        "code": "631",
+        "summary": "토정비결 631괘 · 계수나무 꽃이 지고 다음 봄을 기다려요. 이번에 놓친 기회는 다음 시기를 적어 두고 준비하세요."
+      },
+      {
+        "code": "632",
+        "summary": "토정비결 632괘 · 갑자기 몰아친 소식에 여러 일이 흔들려요. 급한 날에는 꼭 필요한 일정부터 지키세요."
+      },
+      {
+        "code": "633",
+        "summary": "토정비결 633괘 · 가까운 이와의 다툼은 오래 마음에 남아요. 이기려 하기보다 어디서 서운했는지 한 가지씩 말해 보세요."
+      },
+      {
+        "code": "641",
+        "summary": "토정비결 641괘 · 세심한 눈과 과감한 마음이 짝을 이뤄요. 준비할 때 꼼꼼히 보고 정한 뒤에는 한 걸음 내디디세요."
+      },
+      {
+        "code": "642",
+        "summary": "토정비결 642괘 · 바다에서 토끼를 찾듯 애쓰는 방향이 어긋날 수 있어요. 사람이나 정보를 찾을 장소를 바꿔 보세요."
+      },
+      {
+        "code": "643",
+        "summary": "토정비결 643괘 · 어두운 길에서 등불 하나를 만나요. 막막할 때 믿을 만한 사람의 경험을 들어 보세요."
+      },
+      {
+        "code": "651",
+        "summary": "토정비결 651괘 · 새장 문이 열리자 새가 높이 날아요. 나를 묶던 조건이 풀리면 해보고 싶던 일부터 떠올려 보세요."
+      },
+      {
+        "code": "652",
+        "summary": "토정비결 652괘 · 눈 속의 매화가 먼저 봄빛을 띠어요. 남들이 쉬는 때에도 나에게 맞는 작은 연습을 이어 가세요."
+      },
+      {
+        "code": "653",
+        "summary": "토정비결 653괘 · 일을 이룬 사람이 떠나면 그간의 수고가 묻히기 쉬워요. 마무리에는 과정을 기록하고 공을 나누세요."
+      },
+      {
+        "code": "661",
+        "summary": "토정비결 661괘 · 높은 곳의 계수나무 가지에 먼저 손이 닿아요. 준비한 기회가 열릴 때 내 이름으로 지원해 보세요."
+      },
+      {
+        "code": "662",
+        "summary": "토정비결 662괘 · 눈앞의 푸른 산이 낯선 풍경으로 다가와요. 익숙한 생활권에서 처음 걷는 길을 골라 보세요."
+      },
+      {
+        "code": "663",
+        "summary": "토정비결 663괘 · 가을 단풍에는 봄꽃과 다른 빛이 있어요. 조금 늦게 드러난 성과도 제대로 기념해 주세요."
+      },
+      {
+        "code": "711",
+        "summary": "토정비결 711괘 · 꽃을 찾으러 나선 날 마침 꽃이 펴요. 관심만 두던 곳에 직접 가 보는 한 해로 삼으세요."
+      },
+      {
+        "code": "712",
+        "summary": "토정비결 712괘 · 비늘은 빛나도 뿔이 자라기까지 시간이 필요해요. 보이는 가능성을 끝까지 기를 시간을 주세요."
+      },
+      {
+        "code": "713",
+        "summary": "토정비결 713괘 · 용과 호랑이가 때를 만나 한자리에 모여요. 서로 다른 장점을 가진 사람과 함께할 일을 찾아보세요."
+      },
+      {
+        "code": "721",
+        "summary": "토정비결 721괘 · 서로 다른 기운이 만나 새것이 자라나요. 생각이 다른 상대와 작은 공동 목표를 정해 보세요."
+      },
+      {
+        "code": "722",
+        "summary": "토정비결 722괘 · 한낮에도 결정이 늦어지면 좋은 일에 걸림돌이 생겨요. 선택에 필요한 조건과 결정할 날을 먼저 정하세요."
+      },
+      {
+        "code": "723",
+        "summary": "토정비결 723괘 · 한 바다를 건넜어도 다음 나루의 준비가 필요해요. 첫 성과 뒤에 쓸 힘과 시간을 남겨 두세요."
+      },
+      {
+        "code": "731",
+        "summary": "토정비결 731괘 · 여러 문을 두드릴수록 열리는 곳도 많아져요. 한 곳의 답만 기다리지 말고 관심 있는 곳에 연락해 보세요."
+      },
+      {
+        "code": "732",
+        "summary": "토정비결 732괘 · 큰 천둥 한 번에 모두가 놀라는 모습이에요. 갑작스러운 소식은 사실을 확인한 뒤 움직이세요."
+      },
+      {
+        "code": "733",
+        "summary": "토정비결 733괘 · 물고기가 용으로 바뀌듯 역할이 크게 달라질 수 있어요. 새 역할을 맡으면 배울 것부터 찾아보세요."
+      },
+      {
+        "code": "741",
+        "summary": "토정비결 741괘 · 여러 말의 걸음이 맞아 수레가 힘차게 달려요. 함께할 때 각자 맡을 일과 속도를 맞춰 보세요."
+      },
+      {
+        "code": "742",
+        "summary": "토정비결 742괘 · 갈 길을 일찍 살피면 내 차례를 알아보기 쉬워요. 지원이나 신청 일정은 미리 적어 두세요."
+      },
+      {
+        "code": "743",
+        "summary": "토정비결 743괘 · 이른 아침 길을 떠나며 채비를 돌아봐요. 남의 시선보다 실제 여정에 맞는 준비를 고르세요."
+      },
+      {
+        "code": "751",
+        "summary": "토정비결 751괘 · 사흘 길이 하루 만에 줄어드는 기세예요. 일이 빨라질 때 놓친 점검 한 가지를 챙기세요."
+      },
+      {
+        "code": "752",
+        "summary": "토정비결 752괘 · 하늘 가운데 달빛이 먼 곳까지 비춰요. 내가 알게 된 정보를 도움이 될 사람에게 나눠 보세요."
+      },
+      {
+        "code": "753",
+        "summary": "토정비결 753괘 · 강은 바라보는 곳에 따라 깊이가 달라요. 겉보기로 단정하기 전에 직접 작은 시험을 해보세요."
+      },
+      {
+        "code": "761",
+        "summary": "토정비결 761괘 · 한 사람의 행동이 여러 이에게 번져요. 결정을 하기 전 영향을 받을 사람에게 먼저 알려 주세요."
+      },
+      {
+        "code": "762",
+        "summary": "토정비결 762괘 · 때와 장소에 맞춰 움직이면 길이 열려요. 원래 계획을 지키는 일만큼 바꿀 여지도 남겨 보세요."
+      },
+      {
+        "code": "763",
+        "summary": "토정비결 763괘 · 높이 나는 용이 멀리 보는 사람을 만나요. 더 배워 보고 싶은 분야의 선배에게 질문을 건네세요."
+      },
+      {
+        "code": "811",
+        "summary": "토정비결 811괘 · 탁 트인 하늘에 해와 달이 또렷해요. 고민이 정리되는 순간 올해 지킬 기준을 글로 남겨 보세요."
+      },
+      {
+        "code": "812",
+        "summary": "토정비결 812괘 · 험한 곳을 지나도 중심을 되찾는 모습이에요. 어려운 일을 넘긴 뒤에는 무엇이 도움이 됐는지 기록하세요."
+      },
+      {
+        "code": "813",
+        "summary": "토정비결 813괘 · 머물 자리와 피할 자리를 고르는 해예요. 내 에너지가 살아나는 환경에 시간을 더 써 보세요."
+      },
+      {
+        "code": "821",
+        "summary": "토정비결 821괘 · 용과 호랑이를 번갈아 타듯 변화가 잦아요. 한 가지 방식에 매이지 말고 익숙한 대안을 챙기세요."
+      },
+      {
+        "code": "822",
+        "summary": "토정비결 822괘 · 따뜻한 기운이 조금씩 쌓여 생명이 자라요. 눈에 띄지 않는 초기의 변화도 꾸준히 돌보세요."
+      },
+      {
+        "code": "823",
+        "summary": "토정비결 823괘 · 서리 내린 뒤 잎이 뿌리로 돌아가요. 바깥일을 줄이고 생활의 기본을 다시 다져 보세요."
+      },
+      {
+        "code": "831",
+        "summary": "토정비결 831괘 · 산속에서 조용히 지내며 자기 마음을 알아가요. 남의 기대를 잠시 내려놓고 원하는 일을 적어 보세요."
+      },
+      {
+        "code": "832",
+        "summary": "토정비결 832괘 · 깊은 물에 낚싯줄을 드리우고 기다리는 그림이에요. 준비를 해 뒀다면 답을 재촉하지 마세요."
+      },
+      {
+        "code": "833",
+        "summary": "토정비결 833괘 · 고요한 일상 안에 뜻밖의 맛이 있어요. 바쁘지 않은 한때를 좋아하는 일에 써 보세요."
+      },
+      {
+        "code": "841",
+        "summary": "토정비결 841괘 · 바쁘게 오가다 보면 내 몫을 잊기 쉬워요. 해야 할 일과 하고 싶은 일을 나눠 적어 보세요."
+      },
+      {
+        "code": "842",
+        "summary": "토정비결 842괘 · 땔감과 물을 마련하는 일에도 소소한 기쁨이 있어요. 살림이나 일상에서 편해진 점을 찾아보세요."
+      },
+      {
+        "code": "843",
+        "summary": "토정비결 843괘 · 예전 인연이 다시 찾아와 힘을 보태요. 고마웠던 사람에게 먼저 안부를 건네 보세요."
+      },
+      {
+        "code": "851",
+        "summary": "토정비결 851괘 · 작은 불신이 여럿의 마음을 흔들 수 있어요. 소문이 돌면 함께 확인할 사실부터 모으세요."
+      },
+      {
+        "code": "852",
+        "summary": "토정비결 852괘 · 낯선 길의 가치는 겉모습만으로 알기 어려워요. 새로 만난 사람에게 경험을 들을 시간을 주세요."
+      },
+      {
+        "code": "853",
+        "summary": "토정비결 853괘 · 산에 들어가 호랑이를 잡으려면 감당할 위험도 커요. 큰 도전 앞에서 멈출 기준을 세워 두세요."
+      },
+      {
+        "code": "861",
+        "summary": "토정비결 861괘 · 해 질 무렵 돌아가는 길은 마음이 바빠져요. 마감일 전에 한숨 돌릴 시간을 남겨 두세요."
+      },
+      {
+        "code": "862",
+        "summary": "토정비결 862괘 · 큰 소리에 숲의 짐승이 한꺼번에 놀라요. 주변의 불안에 휩쓸릴 때는 내 상황부터 확인하세요."
+      },
+      {
+        "code": "863",
+        "summary": "토정비결 863괘 · 부드러운 봄바람에 꽃이 넉넉히 피어요. 여유가 생기면 혼자 즐기던 기쁨을 가까운 이와 나눠 보세요."
+      }
+    ]
+  }
+}
