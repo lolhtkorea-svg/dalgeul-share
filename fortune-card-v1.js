@@ -306,7 +306,8 @@
     // change meaning when a web preview is handed back to the native app.
     const canonical = encode(info);
     requireValid(canonical.length <= 9000);
-    return {info, token:canonical};
+    const needsModernApp = couple ? publishedCoupleTitles.includes(info.summary) : dailyByTitle.has(info.headline);
+    return {info, token:canonical, needsModernApp};
   }
   window.DalgeulFortuneCard = Object.freeze({webToken, toAppToken, read});
 })();

@@ -26,7 +26,7 @@ function harness(info = dailyCase(0,0,false,true), options = {}) {
     return result;
   }
   node('install').href = 'https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next';
-  const location = {hash:'#'+(options.token || encode(info)),reload(){calls.reload++;}};
+  const location = {hash:'#'+(options.token || encode(info)),search:options.search || '',reload(){calls.reload++;}};
   Object.defineProperty(location,'href',{set(value){calls.navigation.push(value);}});
   const document = {hidden:false,getElementById:node,querySelector:node,
     addEventListener(name,fn){events['document:'+name] = fn;},createElement:tag=>node(tag+'-'+nodes.size),
@@ -173,8 +173,10 @@ test('hash change invalidates captured send/copy handlers and pending image resp
   assert.equal(pending.node('prepare-share').disabled,true);assert.equal(pending.node('prepare-share').onclick,null);
 });
 
-test('f2 and old links hand off canonical data using the verified v89 package and Play fallback',async()=>{
-  for(const info of [dailyCase(0,0,false,true),fixtures.longBoundaryCase.info,coupleCase(35)]) {
+test('new cards select the versioned receiver, old cards keep their original receiver, and missing apps return to the same full web result',async()=>{
+  const cases = [[dailyCase(0,0,false,true),'result-v2'],[fixtures.longBoundaryCase.info,'result-v2'],
+    [coupleCase(35),'result-v2'],...[...fixtures.legacy].map(item=>[item.info,'result'])];
+  for(const [info,host] of cases) {
     const initial=harness(info);const token=initial.window.DalgeulFortuneCard.webToken(info,initial.window.DalgeulResultLink.pack(info));
     for(const userAgent of ['Android test','Desktop test']) {
       const h=harness(info,{token,userAgent});await h.result();assert.equal(h.calls.navigation.length,0);
@@ -182,10 +184,15 @@ test('f2 and old links hand off canonical data using the verified v89 package an
       const uri=h.calls.navigation[0];const data=uri.match(/[?&]data=([^#&]+)/)[1];
       assert.match(data,/^[A-Za-z0-9_-]{10,9000}$/);assert.deepEqual(decode(data),info);
       if(userAgent.startsWith('Android')) {
-        assert.match(uri,/^intent:\/\/result\?/);assert.match(uri,/;scheme=dalgeul;package=kr\.dalgeul\.saju\.next;/);
+        assert.ok(uri.startsWith('intent://'+host+'?'));assert.match(uri,/;scheme=dalgeul;package=kr\.dalgeul\.saju\.next;/);
         const fallback=decodeURIComponent(uri.match(/S\.browser_fallback_url=([^;]+)/)[1]);
-        assert.equal(fallback,'https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next');
-      } else assert.match(uri,/^dalgeul:\/\/result\?/);
+        assert.equal(fallback,'https://lolhtkorea-svg.github.io/dalgeul-share/?view=web#'+token);
+        const browser=harness(info,{token,search:'?view=web',userAgent});
+        await browser.result();
+        assert.equal(browser.node('open').hidden,true);
+        assert.equal(browser.node('lead').textContent,info.kind==='couple'?info.summary:info.headline);
+        assert.equal(browser.calls.navigation.length,0);
+      } else assert.ok(uri.startsWith('dalgeul://'+host+'?'));
     }
   }
 });

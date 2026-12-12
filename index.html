@@ -31,18 +31,18 @@ button{appearance:none;border:0;border-radius:14px;background:linear-gradient(12
 <img class="intro-logo" src="preview.png" alt="달결 공식 아이콘">
 <h1>달결 · 운세 결과</h1>
 <p class="sub" id="lead">친구가 보낸 달결 결과를 확인하세요.</p>
-<button id="open" type="button" disabled>달결 앱에서 결과 보기</button>
-<p class="note"><a id="install" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next">Google Play에서 달결 설치</a> · <a href="testers/">비공개 테스트 참여 안내</a><br>설치한 뒤 이 카드로 돌아오면 친구가 보낸 결과를 열 수 있어요.</p>
-<p class="note" id="status" role="status" aria-live="polite"></p>
 <section class="preview" aria-label="공유받은 결과">
 <h2 id="heading">공유 결과 확인</h2>
 <p id="summary">공유된 결과를 확인하고 있습니다.</p>
 </section>
+<button id="open" type="button" disabled>달결 앱에서 결과 보기</button>
+<p class="note" id="status" role="status" aria-live="polite"></p>
+<p class="note"><a id="install" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next">Google Play에서 달결 설치·업데이트</a> · <a href="testers/">비공개 테스트 참여 안내</a></p>
 <p class="note">보낸 사람과 실제 계산 결과는 확인할 수 없어요. 재미로만 봐 주세요.</p>
 <p class="note"><a href="privacy.html">개인정보처리방침</a></p>
 </main>
 <script src="result-link-v1.js"></script>
-<script src="fortune-card-v1.js?v=89.1"></script>
+<script src="fortune-card-v1.js?v=90"></script>
 <script>
 "use strict";
 // The result is decoded in the browser. There is no application analytics or storage.
@@ -60,7 +60,7 @@ const button=document.getElementById("open");
 const status=document.getElementById("status");
 function reject(){document.getElementById("heading").textContent="공유 링크를 확인해 주세요";document.getElementById("summary").textContent="공유 링크가 올바르지 않거나 일부가 잘렸습니다.";document.getElementById("status").textContent="달결에서 공유하기를 다시 눌러 새 링크를 보내주세요.";document.getElementById("status").id="error";}
 try{
-  const {info:obj,token}=await window.DalgeulFortuneCard.read(initialResultHash.slice(1));
+  const {info:obj,token,needsModernApp}=await window.DalgeulFortuneCard.read(initialResultHash.slice(1));
   if(resultChanged || location.hash !== initialResultHash)return;
   document.getElementById("heading").textContent=obj.kind==="couple"?"💕 공유받은 연애·궁합운":"✨ 공유받은 운세";
   const preview=document.querySelector(".preview");
@@ -86,6 +86,12 @@ try{
   }
   document.querySelector("h1").textContent=obj.kind==="couple"?"달결 · 우리 궁합 "+(Number.isInteger(obj.score)?obj.score+"%":""):"달결 · 운세 결과";
   document.getElementById("lead").textContent=obj.kind==="couple"?obj.summary:obj.headline;
+  // An Android browser returns here when no compatible receiver handles the intent.
+  if(location.search==="?view=web"){
+    button.hidden=true;
+    status.textContent="웹에서 공유받은 결과를 열었어요. 앱에서도 보려면 Google Play에서 달결을 설치하거나 업데이트해 주세요.";
+    return;
+  }
   button.disabled=false;
   let openingTimer;
   document.addEventListener("visibilitychange",()=>{
@@ -98,17 +104,20 @@ try{
     if(resultChanged || location.hash !== initialResultHash)return;
     clearTimeout(openingTimer);
     button.disabled=true;
-    status.textContent="달결 앱으로 연결하고 있어요. 앱이 열리지 않아도 위의 결과는 계속 볼 수 있습니다.";
+    status.textContent="달결 앱으로 연결하고 있어요. 이 페이지에서도 같은 결과를 읽을 수 있어요.";
+    // Only Build 90+ registers result-v2. Older apps can still open compatible
+    // cards using the original host. All cards retain a complete web preview.
+    const host=needsModernApp === false ? "result" : "result-v2";
     if (/Android/i.test(navigator.userAgent)) {
-      const store=encodeURIComponent(document.getElementById("install").href);
-      location.href="intent://result?data="+encodeURIComponent(token)+"#Intent;scheme=dalgeul;package=kr.dalgeul.saju.next;S.browser_fallback_url="+store+";end";
+      const web=encodeURIComponent("https://lolhtkorea-svg.github.io/dalgeul-share/?view=web"+initialResultHash);
+      location.href="intent://"+host+"?data="+encodeURIComponent(token)+"#Intent;scheme=dalgeul;package=kr.dalgeul.saju.next;S.browser_fallback_url="+web+";end";
     } else {
-      location.href="dalgeul://result?data="+encodeURIComponent(token);
+      location.href="dalgeul://"+host+"?data="+encodeURIComponent(token);
     }
     openingTimer=setTimeout(()=>{
       if(resultChanged || location.hash !== initialResultHash)return;
       button.disabled=false;
-      if(!document.hidden)status.textContent="앱이 열리지 않으면 위의 Google Play 링크에서 설치한 뒤 이 카드로 돌아와 주세요.";
+      if(!document.hidden)status.textContent="앱이 열리지 않으면 이 페이지에서 결과를 읽거나 Google Play에서 달결을 업데이트해 주세요.";
     },1800);
   });
 }catch(e){if(!resultChanged && location.hash===initialResultHash)reject()}

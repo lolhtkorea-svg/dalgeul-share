@@ -1,6 +1,6 @@
 {
   "name": "dalgeul-share",
-  "version": "89.1.0",
+  "version": "90.0.0",
   "private": true,
   "description": "Offline compatibility and privacy tests for Dalgeul share pages",
   "scripts": {
