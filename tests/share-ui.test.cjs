@@ -23,7 +23,7 @@ function harness(info = dailyCase(0,0,false,true), options = {}) {
   let timerId = 0;
   function node(id) {
     if (nodes.has(id)) return nodes.get(id);
-    const result = {id,hidden:['copy-result','view-result','error'].includes(id),disabled:false,
+    const result = {id,hidden:['copy-result','view-result','error','after-reading'].includes(id),disabled:false,
       textContent:'',href:'',children:[],listeners:{},
       append(...items) { this.children.push(...items); },
       addEventListener(name,fn) { this.listeners[name] = fn; },
@@ -71,6 +71,48 @@ function harness(info = dailyCase(0,0,false,true), options = {}) {
     async click(id){const item=node(id);if(!item.disabled)await (item.onclick || item.listeners.click)?.();await tick();}};
 }
 async function tick(){for(let i=0;i<3;i++)await new Promise(resolve=>setImmediate(resolve));}
+
+test('optional links are below app controls and only shown on valid readings',async()=>{
+  const section=resultHtml.match(/<section id="after-reading" hidden[^>]*>([\s\S]*?)<\/section>/);
+  assert.ok(section && section.index>resultHtml.indexOf(openTag));
+  const links=['weekend.html','https://www.instagram.com/dalgeul_official/',
+    'https://www.youtube.com/@dalgeul_official','https://www.tiktok.com/@dalgeul_official'];
+  assert.deepEqual([...section[1].matchAll(/<a [^>]*href="([^"]+)"[^>]*rel="[^"]*noreferrer[^"]*"/g)].map(m=>m[1]),links);
+  for(const h of [harness(),harness(coupleCase(35),{userAgent:'iPhone'})]){
+    await h.result();
+    assert.equal(h.node('after-reading').hidden,false);
+    assert.equal(h.node('install').href,playHref);
+    assert.equal(h.calls.navigation.length,0);
+  }
+  const bad=harness(undefined,{token:'f1.invalid!'});
+  await bad.result();
+  assert.equal(bad.node('after-reading').hidden,true);
+});
+
+test('weekend suggestions work offline, only the fixed question URL can be copied',async()=>{
+  const html=fs.readFileSync(path.join(repoRoot,'weekend.html'),'utf8');
+  const url='https://lolhtkorea-svg.github.io/dalgeul-share/weekend.html';
+  const elements={place:{value:''},pace:{value:''}};
+  const nodes={},copies=[];
+  const document={getElementById(id){return nodes[id]??={elements,addEventListener(name,cb){this[name]=cb;}};}};
+  const navigator={clipboard:{writeText:v=>copies.push(v)}};
+  vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],{document,navigator,location:{hash:'#private',search:'?private'}});
+  assert.equal(nodes.plan.hidden,true);
+  elements.place.value='B'; nodes.choices.change();
+  assert.equal(nodes.plan.hidden,true);
+  for(const [key,title] of Object.entries({AA:'영화',AB:'볼링',BA:'산책',BB:'자전거'})){
+    [elements.place.value,elements.pace.value]=key;
+    nodes.choices.change();
+    assert.equal(nodes.plan.hidden,false);
+    assert.ok(nodes.pick.textContent.includes(title));
+    await nodes.copy.click();
+    assert.equal(copies.at(-1),url);
+  }
+  delete navigator.clipboard;
+  await nodes.copy.click();
+  assert.ok(nodes.status.textContent.endsWith(url));
+  assert.ok(!nodes.status.textContent.includes('private'));
+});
 
 test('frozen reproduction source is exactly the deployed v89 snapshot',()=>{
   const metadata=JSON.parse(fs.readFileSync(path.join(repoRoot,'tests/fixtures/v89/source.json'),'utf8'));

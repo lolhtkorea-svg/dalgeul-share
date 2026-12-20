@@ -19,6 +19,7 @@ test('Pages staging contains only public assets and cannot overwrite an existing
     assert.deepEqual(files,[
       '.nojekyll','compose.html','config.js','fortune-card-v1.js','index.html','preview.png','privacy.html',
       'result-link-v1.js','share.js','testers/card.jpg','testers/guide.png','testers/icon.png','testers/index.html',
+      'weekend.html',
     ]);
     for(const name of files.filter(name=>name!=='.nojekyll'))assert.deepEqual(fs.readFileSync(path.join(output,name)),fs.readFileSync(path.join(repoRoot,name)));
     assert.throws(()=>execFileSync(python,[script,'--output',output],{stdio:'pipe'}),/Destination already exists/);

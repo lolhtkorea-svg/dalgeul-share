@@ -57,6 +57,13 @@ a{color:#ffe2a9;text-underline-offset:4px}
 .note{color:#ddcfe4;text-align:center;font-size:13px;line-height:1.65;margin:12px 2px 0}
 .note:empty{display:none}
 #status,#error{font-size:14px;color:#f5e4ff}
+#after-reading{margin-top:24px;padding-top:22px;border-top:1px solid #ffffff24}
+#after-reading h2{font-size:18px;letter-spacing:-.5px}
+#after-reading nav{display:flex;gap:8px;flex-wrap:wrap}
+#after-reading a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:14px;background:#ffffff0e;border:1px solid #ffffff29;text-decoration:none;font-size:14px;flex:1 1 80px;padding:8px 4px}
+#after-reading a:hover{background:#ffffff20}
+#after-reading .date-quiz{padding:13px 15px;margin:12px 0 16px;justify-content:space-between;color:#fff4de;background:linear-gradient(105deg,#64344d,#492c55);font-size:16px;font-weight:650}
+#after-reading p{font-size:14px;color:#e1cfe6;margin:8px 0}
 footer{margin-top:22px;padding-top:3px;border-top:1px solid #ffffff24}
 footer a{display:inline-block;padding:10px}
 @media(max-width:360px){main{padding:18px 12px 26px}.preview{padding:20px 15px}.brand span{font-size:12px}}
@@ -80,6 +87,16 @@ footer a{display:inline-block;padding:10px}
 <p class="note" id="status" role="status" aria-live="polite"></p>
 <p class="note">안드로이드용 · 운세와 궁합은 무료 · 광고 포함</p>
 </div>
+<section id="after-reading" hidden aria-label="달결에서 더 보기">
+<h2>이번 주말엔 둘이서 뭐 할까?</h2>
+<a class="date-quiz" href="weekend.html" rel="noreferrer">두 가지 질문으로 데이트 고르기 <span aria-hidden="true">→</span></a>
+<p>오늘의 운세와 커플 질문을 매일 한 편씩 만나 보세요.</p>
+<nav aria-label="달결 공식 채널">
+<a href="https://www.instagram.com/dalgeul_official/" rel="noopener noreferrer" target="_blank">인스타그램</a>
+<a href="https://www.youtube.com/@dalgeul_official" rel="noopener noreferrer" target="_blank">유튜브</a>
+<a href="https://www.tiktok.com/@dalgeul_official" rel="noopener noreferrer" target="_blank">틱톡</a>
+</nav>
+</section>
 <footer class="note">
 <p>공유된 풀이는 재미로만 참고해 주세요.</p>
 <a href="privacy.html">개인정보처리방침</a>
@@ -144,6 +161,7 @@ try{
       ["",obj.week],["이번 주 흐름",obj.weekSummary],["연애·관계 운세",obj.weekAdvice],["주의할 점",obj.weekCaution]
     ]);
   }
+  document.getElementById('after-reading').hidden=false;
   // Preserve the web reading after a failed Android intent. Never launch the app on load.
   if(location.search==="?view=web"||/iPhone|iPad|iPod/i.test(navigator.userAgent)){
     button.hidden=true;
