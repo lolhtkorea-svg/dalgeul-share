@@ -19,27 +19,71 @@
 <meta name="twitter:title" content="달결 ✨ 운세 결과">
 <meta name="twitter:image" content="https://lolhtkorea-svg.github.io/dalgeul-share/preview.png">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(150deg,#160f26,#392445 68%,#24162c);color:#fff2d9;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;display:grid;place-items:center;padding:24px}
-main{max-width:450px;width:100%;border-radius:25px;border:2px solid #e7bd67;background:#291e37;box-shadow:0 0 30px #d2a14b55;padding:25px;text-align:center}
-.mark{font-size:34px;color:#ffda86}h1{margin:8px 0 15px;font-size:27px}.sub{color:#e4d4e6;font-size:14px;line-height:1.75}.preview{background:#372942;border:1px solid #ae8b66;border-radius:17px;margin:23px 0;padding:22px 16px;overflow-wrap:anywhere}.preview h2{font-size:20px;margin:6px 0;color:#ffdfa1}.preview p{font-size:15px;line-height:1.65;color:#f4e5ef}.preview .fortune-block{text-align:left;padding:15px 5px;border-top:1px solid #765c76}.preview .fortune-block h3{font-size:18px;color:#ffe3a4;margin:8px 0}.preview .fortune-block small{color:#bfb0ce}.preview .fortune-block strong{display:block;color:#f6d18d;margin-top:10px}.preview .fortune-block p{margin:6px 0 14px}.intro-logo{display:block;width:78px;height:78px;border-radius:20px;margin:0 auto 12px;object-fit:contain}
-button{appearance:none;border:0;border-radius:14px;background:linear-gradient(120deg,#fce9ac,#d4a354,#fff1be);color:#352034;padding:17px 16px;width:100%;font-size:18px;font-weight:850;cursor:pointer}
-.note{font-size:12px;color:#d0bdce;line-height:1.7;margin:16px 0 0}button:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:3px}a{color:#ffdfa1;text-underline-offset:3px}button:disabled{opacity:.55;cursor:default}#error{color:#ffcbca}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  margin:0;min-height:100vh;color:#fff8eb;
+  background:radial-gradient(ellipse at 15% 5%,#542946 0,transparent 46%),linear-gradient(165deg,#251538,#130e24);
+  font:16px/1.6 system-ui,-apple-system,"Noto Sans KR",sans-serif;
+  word-break:keep-all;overflow-wrap:anywhere
+}
+main{width:100%;max-width:492px;margin:auto;padding:26px 18px 32px}
+.brand{display:flex;align-items:center;gap:11px;margin:0 3px 20px}
+.intro-logo{width:46px;height:46px;border-radius:13px;box-shadow:0 3px 16px #10051650}
+.brand b{font-size:22px;letter-spacing:-1px}
+.brand span{margin-left:auto;color:#edce9b;font-size:13px}
+.preview{border:1px solid #c094627d;border-radius:24px;background:linear-gradient(150deg,#49274a,#241933 60%);padding:24px 20px;box-shadow:0 10px 36px #10091c33}
+header{text-align:center}
+.stars{color:#edca8b;letter-spacing:5px;font-size:15px;line-height:1}
+h1{margin:12px 0 7px;font:700 clamp(23px,6.5vw,30px)/1.4 Georgia,"Batang",serif;color:#ffdda3}
+h2,h3,p{margin:0}
+#lead{font-size:17px;font-weight:650;color:#fff9f2}
+#heading{font-size:16px;margin:12px 0 5px;color:#ffdfa1}
+#summary{font-size:15px;color:#ecdfec}
+.fortune-block{margin-top:20px;padding-top:18px;border-top:1px solid #f9d99e44}
+.fortune-block h3{font-size:17px;color:#ffe1ab}
+.fortune-block strong{display:block;color:#ffda9f;font-size:15px;margin:14px 0 3px}
+.fortune-block p{color:#f6ecf7;line-height:1.72}
+.actions{margin-top:16px;text-align:center}
+button,#install{appearance:none;display:block;width:100%;border-radius:16px;font:inherit;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;min-height:52px}
+#install{background:linear-gradient(112deg,#ffefc4,#f5cb84);color:#342037;padding:11px 14px;box-shadow:0 5px 17px #12061550}
+#install-title{display:block;font-size:20px;line-height:1.45}
+#install small{display:block;font-size:14px;font-weight:600}
+button{border:1px solid #b8a1c5;background:#352641;color:#fff6ea;padding:13px;margin-top:10px}
+button:disabled{opacity:.55;cursor:default}
+#open:disabled:not([hidden]){opacity:.72}
+a:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}
+a{color:#ffe2a9;text-underline-offset:4px}
+.note{color:#ddcfe4;text-align:center;font-size:13px;line-height:1.65;margin:12px 2px 0}
+.note:empty{display:none}
+#status,#error{font-size:14px;color:#f5e4ff}
+footer{margin-top:22px;padding-top:3px;border-top:1px solid #ffffff24}
+footer a{display:inline-block;padding:10px}
+@media(max-width:360px){main{padding:18px 12px 26px}.preview{padding:20px 15px}.brand span{font-size:12px}}
 </style>
 </head>
 <body>
 <main>
-<img class="intro-logo" src="preview.png" alt="달결 공식 아이콘">
-<h1>달결 · 운세 결과</h1>
-<p class="sub" id="lead">친구가 보낸 달결 결과를 확인하세요.</p>
+<div class="brand"><img class="intro-logo" width="46" height="46" src="preview.png" alt=""><b>달결</b><span>친구가 보낸 운세</span></div>
 <section class="preview" aria-label="공유받은 결과">
+<header>
+<div class="stars" aria-hidden="true">✧ ✦ ✧</div>
+<h1>공유받은 운세</h1>
+<p id="lead"></p>
 <h2 id="heading">공유 결과 확인</h2>
 <p id="summary">공유된 결과를 확인하고 있습니다.</p>
+</header>
 </section>
-<button id="open" type="button" disabled>달결 앱에서 결과 보기</button>
+<div class="actions">
+<a id="install" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next&amp;utm_source=result_share&amp;utm_campaign=dalgeul_share" rel="noreferrer"><span id="install-title">달결 시작하기</span><small>Google Play에서 설치 · 업데이트</small></a>
+<button id="open" type="button" disabled hidden>달결 앱에서 결과 보기</button>
 <p class="note" id="status" role="status" aria-live="polite"></p>
-<p class="note"><a id="install" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next">Google Play에서 달결 설치·업데이트</a> · <a href="testers/">비공개 테스트 참여 안내</a></p>
-<p class="note">보낸 사람과 실제 계산 결과는 확인할 수 없어요. 재미로만 봐 주세요.</p>
-<p class="note"><a href="privacy.html">개인정보처리방침</a></p>
+<p class="note">안드로이드용 · 운세와 궁합은 무료 · 광고 포함</p>
+</div>
+<footer class="note">
+<p>공유된 풀이는 재미로만 참고해 주세요.</p>
+<a href="privacy.html">개인정보처리방침</a>
+</footer>
 </main>
 <script src="result-link-v1.js"></script>
 <script src="fortune-card-v1.js?v=90"></script>
@@ -58,14 +102,30 @@ window.addEventListener("hashchange",()=>{
 (async function () {
 const button=document.getElementById("open");
 const status=document.getElementById("status");
-function reject(){document.getElementById("heading").textContent="공유 링크를 확인해 주세요";document.getElementById("summary").textContent="공유 링크가 올바르지 않거나 일부가 잘렸습니다.";document.getElementById("status").textContent="달결에서 공유하기를 다시 눌러 새 링크를 보내주세요.";document.getElementById("status").id="error";}
+const title=document.querySelector("h1");
+const heading=document.getElementById("heading");
+const summary=document.getElementById("summary");
+function reject(){
+  button.hidden=true;
+  button.disabled=true;
+  title.textContent="공유 링크를 확인해 주세요";
+  heading.hidden=true;
+  summary.textContent="링크가 잘렸거나 올바르지 않아요. 보낸 분에게 달결에서 다시 공유해 달라고 요청해 주세요.";
+  status.id="error";
+  status.textContent="새 링크를 받으면 앱 설치 없이도 결과를 볼 수 있어요.";
+}
 try{
   const {info:obj,token,needsModernApp}=await window.DalgeulFortuneCard.read(initialResultHash.slice(1));
   if(resultChanged || location.hash !== initialResultHash)return;
-  document.getElementById("heading").textContent=obj.kind==="couple"?"💕 공유받은 연애·궁합운":"✨ 공유받은 운세";
+  const couple=obj.kind==="couple";
+  const daily=obj.kind==="personal"&&obj.today;
   const preview=document.querySelector(".preview");
-  const summary=document.getElementById("summary");
-  summary.textContent=obj.kind==="personal"&&obj.today?"공유한 날의 운세를 확인해 보세요.":obj.headline+" · "+obj.summary;
+  title.textContent=couple?"우리 궁합"+(Number.isInteger(obj.score)?" "+obj.score+"%":""):"공유받은 운세";
+  document.getElementById("lead").textContent=couple?obj.summary:obj.headline;
+  document.getElementById("install-title").textContent=couple?"우리 궁합도 보기":"내 운세도 보기";
+  heading.hidden=true;
+  summary.textContent=couple?obj.headline:daily?"":obj.summary;
+  summary.hidden=!summary.textContent||summary.textContent===document.getElementById("lead").textContent;
   function addSection(title,entries) {
     const part=document.createElement("div");part.className="fortune-block";
     const heading=document.createElement("h3");heading.textContent=title;part.append(heading);
@@ -78,20 +138,19 @@ try{
   }
   if(obj.kind==="personal"&&typeof obj.today==="string"&&obj.today){
     addSection("☀ 오늘의 운세"+(typeof obj.day==="string"?" · "+obj.day:""),[
-      ["",obj.headline],["오늘의 흐름",obj.today],["오늘의 조언",obj.todayAdvice],["주의할 점",obj.todayCaution]
+      ["오늘의 흐름",obj.today],["오늘의 조언",obj.todayAdvice],["주의할 점",obj.todayCaution]
     ]);
     if(obj.week) addSection("✦ 이번 주 운세"+(typeof obj.weekDates==="string"?" · "+obj.weekDates:""),[
       ["",obj.week],["이번 주 흐름",obj.weekSummary],["연애·관계 운세",obj.weekAdvice],["주의할 점",obj.weekCaution]
     ]);
   }
-  document.querySelector("h1").textContent=obj.kind==="couple"?"달결 · 우리 궁합 "+(Number.isInteger(obj.score)?obj.score+"%":""):"달결 · 운세 결과";
-  document.getElementById("lead").textContent=obj.kind==="couple"?obj.summary:obj.headline;
-  // An Android browser returns here when no compatible receiver handles the intent.
-  if(location.search==="?view=web"){
+  // Preserve the web reading after a failed Android intent. Never launch the app on load.
+  if(location.search==="?view=web"||/iPhone|iPad|iPod/i.test(navigator.userAgent)){
     button.hidden=true;
-    status.textContent="웹에서 공유받은 결과를 열었어요. 앱에서도 보려면 Google Play에서 달결을 설치하거나 업데이트해 주세요.";
+    status.textContent="이 화면에서 공유받은 결과를 읽을 수 있어요.";
     return;
   }
+  button.hidden=false;
   button.disabled=false;
   let openingTimer;
   document.addEventListener("visibilitychange",()=>{

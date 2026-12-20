@@ -21,8 +21,10 @@ from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-FIXTURES = json.loads((ROOT / "tests/fixtures/compat-cards.json").read_text())
+FIXTURES = json.loads((ROOT / "tests/fixtures/compat-cards.json").read_text(encoding="utf-8"))
 PUBLIC_BASE = "https://lolhtkorea-svg.github.io/dalgeul-share/"
+PLAY_HREF = ("https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next"
+             "&utm_source=result_share&utm_campaign=dalgeul_share")
 
 
 def encode(info):
@@ -150,7 +152,27 @@ class Suite:
 
     @staticmethod
     def assert_width(page):
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Horizontal overflow at 360px"
+        width = page.viewport_size["width"]
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"Horizontal overflow at {width}px"
+
+    def assert_install(self, page, kind):
+        self.assert_width(page)
+        install = page.locator("a#install")
+        assert install.get_attribute("href") == PLAY_HREF, "Play URL must be independent of the result"
+        assert "google play" in " ".join(install.inner_text().lower().split())
+        title = install.locator("#install-title")
+        assert title.is_visible()
+        text = title.inner_text().strip()
+        if kind:
+            assert ("궁합" if kind == "couple" else "운세") in text
+        else:
+            assert text and "궁합" not in text and "운세" not in text
+        assert page.locator("a[href]").evaluate_all(
+            "links => links.every(link => !link.pathname.split('/').includes('testers'))"
+        ), "Tester guide should not be linked from shared results"
+        install.click(trial=True)  # Verify hit testing without opening the store.
+        box = install.bounding_box()
+        assert box and box["height"] >= 44, "Play link needs a mobile tap target"
 
     def two_click_share(self, page):
         info = daily()
@@ -181,8 +203,9 @@ class Suite:
             fixture = next(x for x in FIXTURES["legacy"] if x["name"] == name)
             self.goto(page, "index.html", fixture["tokens"][fmt])
             page.wait_for_function("!document.getElementById('open').disabled")
+            assert page.locator("button#open").is_visible()
             assert fixture["info"]["summary"] in page.locator("body").inner_text()
-            self.assert_width(page)
+            self.assert_install(page, fixture["info"]["kind"])
             assert page.evaluate("__test.init + __test.scrap + __test.sends.length") == 0
             count += 1
         return {"legacy_link_examples": count, "formats": ["raw", "r1", "f1"]}
@@ -193,8 +216,19 @@ class Suite:
         page.wait_for_function("!document.getElementById('open').disabled")
         assert "89%" in page.locator("h1").inner_text()
         assert info["summary"] in page.locator("body").inner_text()
-        self.assert_width(page)
+        self.assert_install(page, info["kind"])
         assert page.evaluate("__test.init + __test.scrap + __test.sends.length") == 0
+
+    def web_fallback(self, page):
+        page.set_viewport_size({"width": 320, "height": 640})
+        for info in (daily(), couple()):
+            self.goto(page, "index.html?view=web", encode(info))
+            lead = info["summary"] if info["kind"] == "couple" else info["headline"]
+            page.wait_for_function("text => document.querySelector('#lead')?.textContent === text", arg=lead)
+            assert page.locator("button#open").count() == 1
+            assert page.locator("#open").is_hidden()
+            self.assert_install(page, info["kind"])
+        return {"viewport_width": 320, "result_types": ["personal", "couple"], "app_retry_hidden": True}
 
     def f2_roundtrip(self, page):
         fixture = FIXTURES.get("longBoundaryCase")
@@ -217,7 +251,7 @@ class Suite:
         assert "." not in decoded["token"]
         assert base64.urlsafe_b64decode(decoded["token"] + "=" * (-len(decoded["token"]) % 4))
         assert info["today"] in page.locator("body").inner_text()
-        self.assert_width(page)
+        self.assert_install(page, info["kind"])
         return {"compact_prefix": "f2", "compact_token_length": len(token), "roundtrip_exact": True}
 
     def image_failure_retry(self, page):
@@ -258,6 +292,13 @@ class Suite:
             assert "TEST_PRIVATE" not in page.locator("body").inner_text()
             assert page.evaluate("window.__injected === undefined")
             assert page.evaluate("__test.init + __test.scrap + __test.sends.length") == 0
+            self.goto(page, "index.html", token)
+            page.locator("#error").wait_for(state="visible")
+            assert page.locator("button#open").is_disabled()
+            self.assert_install(page, None)
+            assert "TEST_PRIVATE" not in page.locator("body").inner_text()
+            assert page.evaluate("window.__injected === undefined")
+            assert page.evaluate("__test.init + __test.scrap + __test.sends.length") == 0
         return {"rejected_examples": 3, "automatic_external_calls": 0}
 
     def changed_hash(self, page):
@@ -290,16 +331,17 @@ def main():
             except Exception as error:
                 report = {"runtime": "Chromium via Python Playwright", "status": "blocked",
                           "external_network_allowed": False, "real_messages_sent": 0,
-                          "passed": 0, "failed": 0, "blocked": 8,
+                          "passed": 0, "failed": 0, "blocked": 9,
                           "reason": "Chromium could not start; no browser test was executed.",
                           "launch_error": str(error), "tests": []}
-                options.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+                options.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 print(json.dumps({k: v for k, v in report.items() if k != "launch_error"}, ensure_ascii=False, indent=2))
                 return 2
             suite = Suite(browser, f"http://127.0.0.1:{server.server_port}/")
             suite.run("new daily card uses explicit two-click mocked sharing", suite.two_click_share)
             suite.run("legacy raw/r1/f1 results render on 360px screen", suite.legacy_rendering)
             suite.run("new weekly couple card renders", suite.new_couple_rendering)
+            suite.run("web fallback keeps a tappable Play link on 320px screens", suite.web_fallback)
             suite.run("long valid card f2 browser roundtrip and mocked sharing", suite.f2_roundtrip)
             suite.run("image preparation failure preserves alternatives and retries", suite.image_failure_retry)
             suite.run("SDK network failure preserves alternatives", suite.sdk_load_failure,
@@ -310,7 +352,7 @@ def main():
                       "external_network_allowed": False, "real_messages_sent": 0,
                       "passed": sum(r["status"] == "passed" for r in suite.results),
                       "failed": sum(r["status"] == "failed" for r in suite.results), "tests": suite.results}
-            options.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+            options.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             browser.close()
         print(json.dumps(report, ensure_ascii=False, indent=2))
         return int(report["failed"] > 0)

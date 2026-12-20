@@ -7,6 +7,12 @@ const vm = require('node:vm');
 const {webcrypto, createHash} = require('node:crypto');
 const {repoRoot, fixtures, encode, decode, plain, dailyCase, coupleCase} = require('./compat-helpers.cjs');
 
+const playHref = 'https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next&utm_source=result_share&utm_campaign=dalgeul_share';
+const resultHtml = fs.readFileSync(path.join(repoRoot,'index.html'),'utf8');
+const installTag = resultHtml.match(/<a\b[^>]*\sid\s*=\s*["']install["'][^>]*>/i)?.[0] || '';
+const installHref = installTag.match(/\shref\s*=\s*["']([^"']*)["']/i)?.[1];
+const openTag = resultHtml.match(/<button\b[^>]*\sid\s*=\s*["']open["'][^>]*>/i)?.[0] || '';
+
 // No browser, network or Kakao SDK is used here. Only callbacks supplied by the
 // production scripts are executed; every outgoing operation is a recording stub.
 function harness(info = dailyCase(0,0,false,true), options = {}) {
@@ -25,8 +31,7 @@ function harness(info = dailyCase(0,0,false,true), options = {}) {
     nodes.set(id,result);
     return result;
   }
-  node('install').href = 'https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next';
-  const location = {hash:'#'+(options.token || encode(info)),search:options.search || '',reload(){calls.reload++;}};
+  const location = {hash:'#'+(options.token ?? encode(info)),search:options.search || '',reload(){calls.reload++;}};
   Object.defineProperty(location,'href',{set(value){calls.navigation.push(value);}});
   const document = {hidden:false,getElementById:node,querySelector:node,
     addEventListener(name,fn){events['document:'+name] = fn;},createElement:tag=>node(tag+'-'+nodes.size),
@@ -56,7 +61,13 @@ function harness(info = dailyCase(0,0,false,true), options = {}) {
   }
   return {node,nodes,window,context,events,calls,location,document,timers,read,
     async compose(){await vm.runInContext(read(options.baseline ? 'tests/fixtures/v89/share.js':'share.js'),context);await tick();},
-    async result(){const html=read('index.html');const source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]).join('\n');await vm.runInContext(source,context);await tick();},
+    async result(){
+      node('install').href = installHref?.replaceAll('&amp;', '&');
+      node('open').disabled = /\sdisabled\b/i.test(openTag);
+      node('open').hidden = /\shidden\b/i.test(openTag);
+      const source=[...resultHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]).join('\n');
+      await vm.runInContext(source,context);await tick();
+    },
     async click(id){const item=node(id);if(!item.disabled)await (item.onclick || item.listeners.click)?.();await tick();}};
 }
 async function tick(){for(let i=0;i<3;i++)await new Promise(resolve=>setImmediate(resolve));}
@@ -173,6 +184,29 @@ test('hash change invalidates captured send/copy handlers and pending image resp
   assert.equal(pending.node('prepare-share').disabled,true);assert.equal(pending.node('prepare-share').onclick,null);
 });
 
+test('result markup offers a static Play link before decoding, with no tester detour',()=>{
+  assert.equal(installHref,playHref.replaceAll('&','&amp;'));
+  assert.match(openTag,/\sdisabled\b/i);
+  assert.doesNotMatch(resultHtml,/\shref\s*=\s*["'](?:[^"']*\/)?testers(?:[/?#]|["'])/i);
+});
+
+test('missing, malformed and private cards keep Play available without enabling result navigation',async()=>{
+  for(const token of ['', 'f1.invalid!', encode({...dailyCase(0,0),birthDate:'1985-01-01'})]) {
+    const h=harness(undefined,{token});await h.result();
+    assert.equal(h.node('open').disabled,true);
+    assert.equal(h.node('install').href,playHref);
+    await h.click('open');
+    assert.deepEqual(h.calls.navigation,[]);
+  }
+});
+
+function assertPlayLink(h,info) {
+  assert.equal(h.node('install').href,playHref);
+  const title=h.node('install-title').textContent;
+  assert.match(title,info.kind==='couple'?/궁합/:/운세/);
+  assert.doesNotMatch(title,info.kind==='couple'?/운세/:/궁합/);
+}
+
 test('new cards select the versioned receiver, old cards keep their original receiver, and missing apps return to the same full web result',async()=>{
   const cases = [[dailyCase(0,0,false,true),'result-v2'],[fixtures.longBoundaryCase.info,'result-v2'],
     [coupleCase(35),'result-v2'],...[...fixtures.legacy].map(item=>[item.info,'result'])];
@@ -180,7 +214,11 @@ test('new cards select the versioned receiver, old cards keep their original rec
     const initial=harness(info);const token=initial.window.DalgeulFortuneCard.webToken(info,initial.window.DalgeulResultLink.pack(info));
     for(const userAgent of ['Android test','Desktop test']) {
       const h=harness(info,{token,userAgent});await h.result();assert.equal(h.calls.navigation.length,0);
+      assert.equal(h.node('open').disabled,false);
+      assert.equal(h.node('open').hidden,false);
+      assertPlayLink(h,info);
       await h.click('open');assert.equal(h.calls.navigation.length,1);
+      assert.equal(h.node('install').href,playHref);
       const uri=h.calls.navigation[0];const data=uri.match(/[?&]data=([^#&]+)/)[1];
       assert.match(data,/^[A-Za-z0-9_-]{10,9000}$/);assert.deepEqual(decode(data),info);
       if(userAgent.startsWith('Android')) {
@@ -190,6 +228,7 @@ test('new cards select the versioned receiver, old cards keep their original rec
         const browser=harness(info,{token,search:'?view=web',userAgent});
         await browser.result();
         assert.equal(browser.node('open').hidden,true);
+        assertPlayLink(browser,info);
         assert.equal(browser.node('lead').textContent,info.kind==='couple'?info.summary:info.headline);
         assert.equal(browser.calls.navigation.length,0);
       } else assert.ok(uri.startsWith('dalgeul://'+host+'?'));
