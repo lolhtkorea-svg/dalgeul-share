@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'mission.html'
+      - 'weekend.html'
       - 'compose.html'
       - 'config.js'
       - 'share.js'

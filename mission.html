@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>둘이 나누는 질문 · 달결</title>
+<meta property="og:title" content="달결에서 보낸 커플 질문">
+<meta property="og:description" content="둘만의 대화를 시작할 짧은 질문과 미션이 도착했어요.">
+<meta property="og:image" content="https://lolhtkorea-svg.github.io/dalgeul-share/preview.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 80% 5%,#51375b 0,transparent 50%),#151326;color:#fffbf7;font:1rem/1.6 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(100% - 36px,480px);margin:auto;padding:clamp(22px,7vh,68px) 0}
+header,section{display:flex;align-items:center;gap:10px}
+header{font-weight:800;letter-spacing:-.02em;font-size:1.2rem}
+header span{font-size:.87rem;font-weight:500;color:#e0d2ea;margin-left:auto}
+article{margin:22px 0;padding:clamp(20px,6vw,30px);background:linear-gradient(130deg,#30253f,#221e34);border-radius:26px;border:1px solid #675375;box-shadow:0 16px 42px #05031135}
+h1,h2{font-size:.94rem;letter-spacing:-.02em;margin:0;color:#ffda9f}
+h1{display:flex;align-items:center;gap:10px}
+h1::before{content:"";width:1em;height:1em;border-radius:100%;box-shadow:-.32em .18em 0 currentColor;transform:rotate(-25deg);margin:0 2px 4px 6px}
+blockquote{font-size:clamp(1.4rem,5vw,1.8rem);font-weight:720;line-height:1.45;letter-spacing:-.04em;margin:22px 0 28px}
+section{border-top:1px solid #5c4e67;padding-top:20px;align-items:flex-start;flex-direction:column;gap:7px}
+p{margin:0;color:#ebe1fa}
+button,a{display:block;font:inherit;font-weight:700;border-radius:14px;padding:13px 12px;width:100%;cursor:pointer;text-align:center}
+button{border:0;background:#ffe1a9;color:#211532;margin-top:26px}
+a{border:1px solid #78698a;color:#ffeddd;text-decoration:none}
+small{display:block;color:#d2c4df;font-size:.86rem;text-align:center;margin-top:12px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header><img src="preview.png" alt="" width="40" height="40" style="border-radius:12px">달결<span>둘만의 대화</span></header>
+<article>
+<h1>함께 나누는 질문</h1>
+<blockquote id="question">받은 링크가 온전한지 확인해 주세요.</blockquote>
+<section hidden id="mission"><h2>둘이 해 볼 미션</h2><p id="action"></p></section>
+<button type="button" id="copy" hidden>질문 복사하기</button>
+<small role="status" id="note">질문을 보낸 분과 대화방에서 이야기해 보세요.</small>
+</article>
+<a rel="noreferrer" href="https://play.google.com/store/apps/details?id=kr.dalgeul.saju.next&amp;utm_source=mission">Google Play에서 달결 보기</a>
+<small>질문과 미션은 앱 설치 없이 볼 수 있어요.</small>
+</main>
+<script>
+'use strict';
+// Published ids are permanent. Append future questions without reordering.
+const questions = [
+  [
+    "오늘 찍은 사진 한 장씩 골라 그때 기분을 들려주세요.",
+    "오늘 내게 보여 주고 싶었던 장면이 있어?"
+  ],
+  [
+    "다음 산책에 들을 노래를 한 곡씩 골라 보세요.",
+    "우리 둘이 걸을 때 어떤 노래를 틀면 좋을까?"
+  ],
+  [
+    "다음 만남의 첫 10분을 함께 정해 봐요.",
+    "내일 딱 10분만 만날 수 있다면 뭐 할래?"
+  ],
+  [
+    "서로 덕분에 편해졌던 순간을 하나씩 떠올려요.",
+    "내가 무심코 한 일 중에 고마웠던 게 있어?"
+  ],
+  [
+    "지도에서 함께 걷고 싶은 동네를 한 곳씩 골라요.",
+    "먼 여행 대신 한나절 놀러 간다면 어디로 갈까?"
+  ],
+  [
+    "다음에 같이 먹고 싶은 메뉴를 두 개씩 적어 봐요.",
+    "오늘 힘들었던 나를 위해 딱 한 끼를 고른다면?"
+  ],
+  [
+    "두 사람의 첫인상을 세 단어로 말해 봐요.",
+    "처음 만났을 때 나랑 지금이 제일 다른 점은 뭐야?"
+  ],
+  [
+    "각자 잠들기 전 듣고 싶은 말을 먼저 건네요.",
+    "긴 하루 끝에 내가 무슨 말을 해 주면 좋겠어?"
+  ],
+  [
+    "쉬는 날 함께 해 볼 작은 취미를 골라 보세요.",
+    "잘하지 않아도 같이 배우고 싶은 게 있어?"
+  ],
+  [
+    "오늘 서로의 이야기를 3분씩 끊지 않고 들어 봐요.",
+    "요즘 네가 가장 신나게 얘기할 수 있는 건 뭐야?"
+  ],
+  [
+    "휴대폰을 내려두고 따뜻한 차 한 잔을 함께해요.",
+    "내가 미처 몰랐던 요즘 너의 작은 즐거움은 뭐야?"
+  ],
+  [
+    "둘만 아는 웃긴 순간을 하나씩 꺼내 봐요.",
+    "우리 같이 웃다가 배 아팠던 날 기억나?"
+  ],
+  [
+    "시간을 정하지 않는 느긋한 데이트를 상상해요.",
+    "둘 다 일정이 텅 비는 날엔 뭘 제일 먼저 할까?"
+  ],
+  [
+    "다음 만남에 서로의 취향을 하나씩 넣어 봐요.",
+    "요즘 새로 좋아하게 된 장소나 음식이 있어?"
+  ],
+  [
+    "오늘 가장 마음에 든 색을 하나씩 찾아 보내요.",
+    "오늘 네 기분을 색으로 고른다면 어떤 색이야?"
+  ],
+  [
+    "서로에게 어울리는 영화 제목을 만들어 봐요.",
+    "우리 이야기가 영화라면 첫 장면에 뭐가 나올까?"
+  ],
+  [
+    "다음 주 서로 돕고 싶은 일 한 가지를 정해요.",
+    "이번 주에 내가 조금 덜어 줄 수 있는 일이 있을까?"
+  ],
+  [
+    "둘만의 조그만 기념일을 하나 지어 보세요.",
+    "우리 함께한 날 중 다시 기념하고 싶은 날이 있어?"
+  ],
+  [
+    "각자 어릴 때 즐기던 간식을 소개해요.",
+    "학교 끝나고 제일 자주 사 먹던 건 뭐였어?"
+  ],
+  [
+    "오늘 밤 서로의 수고를 구체적으로 칭찬해요.",
+    "오늘 네가 스스로에게 잘했다고 말해 줄 일은 뭐야?"
+  ],
+  [
+    "한 달 안에 해 볼 무료 데이트를 정해 봐요.",
+    "돈을 하나도 안 쓰고 놀려면 우리 뭐 하면 좋을까?"
+  ],
+  [
+    "함께 가 본 곳 중 다시 갈 곳을 하나씩 골라요.",
+    "그때 그곳에 다시 간다면 이번엔 뭘 해 볼까?"
+  ],
+  [
+    "서로 바쁜 날의 연락 방법을 이야기해 봐요.",
+    "바쁜 날엔 짧은 문자랑 자기 전 통화 중 뭐가 더 좋아?"
+  ],
+  [
+    "다음에 나눠 먹고 싶은 디저트를 골라요.",
+    "나랑 반씩 나눠 먹는다면 어떤 디저트가 좋겠어?"
+  ],
+  [
+    "이번 주 둘만의 휴식 시간 20분을 잡아 봐요.",
+    "생각이 많은 날, 조용히 쉬는 것과 산책 중 뭐가 좋아?"
+  ],
+  [
+    "서로가 아끼는 물건과 그 사연을 들려줘요.",
+    "오래돼도 버리지 못하는 물건이 하나 있다면 뭐야?"
+  ],
+  [
+    "다음 데이트의 깜짝 코스를 한 가지씩 준비해요.",
+    "아침 데이트랑 야경 데이트 중 지금 더 끌리는 쪽은?"
+  ],
+  [
+    "한 장의 사진에 붙일 둘만의 제목을 지어 봐요.",
+    "우리 사진 중에 네가 가장 좋아하는 건 어떤 거야?"
+  ],
+  [
+    "둘만 알아들을 수 있는 응원 신호를 정해 봐요.",
+    "중요한 일 직전에 내가 어떻게 응원해 주면 힘이 나?"
+  ],
+  [
+    "서로 한 번씩 상대가 자주 쓰는 말투를 따라 해 봐요.",
+    "나를 떠올리면 제일 먼저 생각나는 말버릇이 있어?"
+  ],
+  [
+    "다음 계절에 꼭 함께할 일을 하나씩 약속해요.",
+    "다음 계절이 오면 나랑 제일 하고 싶은 게 뭐야?"
+  ],
+  [
+    "가까운 곳에서 둘이 가 볼 작은 가게를 찾아봐요.",
+    "우리가 작은 가게를 연다면 뭘 파는 곳이 어울릴까?"
+  ],
+  [
+    "오늘 평소와 다른 표현으로 안부를 전해 보세요.",
+    "오늘 네 하루에 제목을 붙여 준다면 뭐라고 할래?"
+  ],
+  [
+    "서로의 아침을 기분 좋게 해 줄 방법을 찾아요.",
+    "눈 뜨자마자 받으면 반가울 메시지는 어떤 말일까?"
+  ],
+  [
+    "각자 힘을 얻는 습관 한 가지를 나눠 보세요.",
+    "기분 전환이 필요할 때 넌 가장 먼저 뭘 해?"
+  ],
+  [
+    "함께 보낸 하루 중 5분만 골라 이야기해요.",
+    "다시 한 번 느껴 보고 싶은 우리 둘의 순간이 있어?"
+  ]
+];
+const ids = new URLSearchParams(location.search).getAll('id');
+const pair = ids.length === 1 && /^(0|[1-9][0-9]?)$/.test(ids[0]) ? questions[Number(ids[0])] : null;
+const get = id => document.getElementById(id);
+if (pair) {
+  get('mission').hidden = get('copy').hidden = false;
+  get('question').textContent = pair[1];
+  get('action').textContent = pair[0];
+  get('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(pair[1]);
+      get('note').textContent = '복사했어요. 대화방에 붙여넣어 보세요.';
+    } catch {
+      get('note').textContent = '위 질문을 길게 눌러 복사해 주세요.';
+    }
+  });
+} else {
+  get('note').textContent = '메시지에서 링크를 다시 열어 보세요.';
+}
+</script>
+</body>
+</html>

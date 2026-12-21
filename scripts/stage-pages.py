@@ -6,7 +6,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_FILES = (
-    "index.html", "weekend.html", "compose.html", "config.js", "share.js", "privacy.html",
+    "index.html", "mission.html", "weekend.html", "compose.html", "config.js", "share.js", "privacy.html",
     "fortune-card-v1.js", "result-link-v1.js", "preview.png",
     "testers/index.html", "testers/card.jpg", "testers/guide.png", "testers/icon.png",
 )

@@ -17,7 +17,7 @@ test('Pages staging contains only public assets and cannot overwrite an existing
     const files=fs.readdirSync(output,{recursive:true}).filter(file=>fs.statSync(path.join(output,file)).isFile())
       .map(file=>file.split(path.sep).join('/')).sort();
     assert.deepEqual(files,[
-      '.nojekyll','compose.html','config.js','fortune-card-v1.js','index.html','preview.png','privacy.html',
+      '.nojekyll','compose.html','config.js','fortune-card-v1.js','index.html','mission.html','preview.png','privacy.html',
       'result-link-v1.js','share.js','testers/card.jpg','testers/guide.png','testers/icon.png','testers/index.html',
       'weekend.html',
     ]);
